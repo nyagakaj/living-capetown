@@ -1,5 +1,5 @@
 # Builds Nairobi's map and publishes it as a release, so nobody needs to build it at home.
-# Run it by hand: Actions → "Build the Nairobi map" → Run workflow. It takes the newest OpenStreetMap data each time.
+# Run it by hand: Actions → "Build the Nairobi map" → Run workflow. Downloads are kept for the week, so it takes new OpenStreetMap data weekly.
 name: Build the Nairobi map
 on:
   workflow_dispatch:
@@ -16,11 +16,28 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - run: pipx install uv
+      # what was downloaded is kept for the week, so a second run goes straight to building
+      - id: week
+        run: echo "name=nairobi-${{ hashFiles('cities/nairobi/city.json', 'cities/nairobi/bake.json', 'tools/bake/*') }}-$(date -u +%G-%V)" >> "$GITHUB_OUTPUT"
+      - uses: actions/cache/restore@v6
+        with:
+          path: |
+            .geo/nairobi/osm/region.osm.pbf
+            .geo/nairobi/overture
+          key: ${{ steps.week.outputs.name }}-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: ${{ steps.week.outputs.name }}-
       - name: Build
         shell: bash
         run: |
           set -o pipefail
           sh tools/bake.sh 2>&1 | tee bake.log
+      - uses: actions/cache/save@v6
+        if: always() && hashFiles('.geo/nairobi/osm/region.osm.pbf') != ''
+        with:
+          path: |
+            .geo/nairobi/osm/region.osm.pbf
+            .geo/nairobi/overture
+          key: ${{ steps.week.outputs.name }}-${{ github.run_id }}-${{ github.run_attempt }}
       - name: Report the railway
         if: always()
         run: |

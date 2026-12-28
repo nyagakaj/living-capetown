@@ -18,6 +18,8 @@ A map of this size can take well over the 10 minutes the original guide gives. T
 - **In the browser:** on GitHub, **Code → Codespaces → Create codespace on main**. In its terminal, run `sh cities/nairobi/start.sh`, then open port 8787 when offered.
 - **On your computer:** with Node 22.12 or newer, run `sh cities/nairobi/start.sh` and open http://localhost:8787. On Windows, use WSL.
 
+If the build stops because no map extract could be downloaded, choose **Re-run failed jobs**: it gets another machine.
+
 After a new map build, run `git pull` first.
 
 ## Keep the trains right

@@ -1,5 +1,8 @@
 {
  "osm": "https://download.geofabrik.de/africa/kenya-latest.osm.pbf",
+ "osmMirrors": [
+  "https://download.openstreetmap.fr/extracts/africa/kenya-latest.osm.pbf"
+ ],
  "dense": [
   "Dagoretti North constituency",
   "Dagoretti South constituency",
