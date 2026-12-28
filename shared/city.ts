@@ -58,6 +58,8 @@ export interface City {
   labels?: {
     /** names drawn on water and other open ground: [name, x, z, most kilometres of camera distance it shows at] */
     water?: [string, number, number, number][];
+    /** most kilometres of camera distance the names in areas.geojson show at; 13 when left out */
+    areas?: number;
     /** squares worth a label, as a regular expression on the name */
     squares?: string;
   };

@@ -1,0 +1,22 @@
+{
+ "osm": "https://download.geofabrik.de/africa/kenya-latest.osm.pbf",
+ "dense": [
+  "Dagoretti North constituency",
+  "Dagoretti South constituency",
+  "Embakasi Central constituency",
+  "Embakasi East constituency",
+  "Embakasi North constituency",
+  "Embakasi South constituency",
+  "Embakasi West constituency",
+  "Kamukunji constituency",
+  "Kasarani constituency",
+  "Kibra constituency",
+  "Langata constituency",
+  "Makadara constituency",
+  "Mathare constituency",
+  "Roysambu constituency",
+  "Ruaraka constituency",
+  "Starehe constituency",
+  "Westlands constituency"
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "checked": "2026-12-28",
+ "note": "Times are local. A stop is [station, time]. \"days\" are 0 Sunday to 6 Saturday; without it a train is taken to run daily. \"from\"/\"until\" are the first and last dates. \"linkTo\" cuts a train short there while its service is suspended; \"link\" trains run through a suspension. A service with \"hold\" is not shown until the reason is settled and the line is removed.",
+ "services": [
+  {"id": "NCR-EMB", "name": "Embakasi Village commuter", "net": "mgr", "color": "C8102E", "source": "https://businessradar.co.ke/nairobi-commuter-train-schedule/", "trains": [
+   {"id": "EV-out-1", "stops": [["Nairobi Central", "05:45"], ["Makadara", "05:57"], ["Donholm", "06:01"], ["Pipeline", "06:05"], ["Embakasi Village", "06:13"]]},
+   {"id": "EV-out-2", "stops": [["Nairobi Central", "07:10"], ["Makadara", "07:30"], ["Donholm", "07:36"], ["Pipeline", "07:42"], ["Embakasi Village", "07:52"]]},
+   {"id": "EV-out-3", "stops": [["Nairobi Central", "09:30"], ["Makadara", "09:42"], ["Donholm", "09:49"], ["Pipeline", "09:55"], ["Embakasi Village", "10:05"]]},
+   {"id": "EV-out-4", "stops": [["Nairobi Central", "11:00"], ["Makadara", "11:12"], ["Donholm", "11:16"], ["Pipeline", "11:20"], ["Embakasi Village", "11:28"]]},
+   {"id": "EV-out-5", "stops": [["Nairobi Central", "13:30"], ["Makadara", "13:42"], ["Donholm", "13:48"], ["Pipeline", "13:54"], ["Embakasi Village", "14:04"]]},
+   {"id": "EV-out-6", "stops": [["Nairobi Central", "18:00"], ["Makadara", "18:12"], ["Donholm", "18:22"], ["Pipeline", "18:32"], ["Embakasi Village", "18:45"]]},
+   {"id": "EV-out-7", "stops": [["Nairobi Central", "18:30"], ["Makadara", "18:42"], ["Donholm", "18:48"], ["Pipeline", "18:54"], ["Embakasi Village", "19:04"]]},
+   {"id": "EV-out-8", "stops": [["Nairobi Central", "20:20"], ["Makadara", "20:32"], ["Donholm", "20:38"], ["Pipeline", "20:44"], ["Embakasi Village", "20:50"]]},
+   {"id": "EV-in-1", "stops": [["Embakasi Village", "06:20"], ["Pipeline", "06:27"], ["Donholm", "06:33"], ["Makadara", "06:39"], ["Nairobi Central", "06:53"]]},
+   {"id": "EV-in-2", "stops": [["Embakasi Village", "07:05"], ["Pipeline", "07:08"], ["Donholm", "07:18"], ["Makadara", "07:28"], ["Nairobi Central", "07:42"]]},
+   {"id": "EV-in-3", "stops": [["Embakasi Village", "08:00"], ["Pipeline", "08:08"], ["Donholm", "08:14"], ["Makadara", "08:20"], ["Nairobi Central", "08:34"]]},
+   {"id": "EV-in-4", "stops": [["Embakasi Village", "10:15"], ["Pipeline", "10:23"], ["Donholm", "10:29"], ["Makadara", "10:35"], ["Nairobi Central", "10:49"]]},
+   {"id": "EV-in-5", "stops": [["Embakasi Village", "12:10"], ["Pipeline", "12:18"], ["Donholm", "12:24"], ["Makadara", "12:30"], ["Nairobi Central", "12:44"]]},
+   {"id": "EV-in-6", "stops": [["Embakasi Village", "14:20"], ["Pipeline", "14:28"], ["Donholm", "14:34"], ["Makadara", "14:40"], ["Nairobi Central", "14:54"]]},
+   {"id": "EV-in-7", "stops": [["Embakasi Village", "19:15"], ["Pipeline", "19:23"], ["Donholm", "19:29"], ["Makadara", "19:35"], ["Nairobi Central", "19:49"]]}
+  ]},
+  {"id": "NCR-SYO", "name": "Syokimau commuter and SGR link", "net": "mgr", "color": "1F5FAE", "source": "https://businessradar.co.ke/nairobi-commuter-train-schedule/", "trains": [
+   {"id": "SY-out-1", "stops": [["Nairobi Central", "06:40"], ["Makadara", "06:47"], ["Imara Daima", "06:57"], ["Nairobi Terminus", "07:03"], ["Syokimau", "07:10"]], "linkTo": "Nairobi Terminus"},
+   {"id": "SY-out-2", "stops": [["Nairobi Central", "09:35"], ["Makadara", "09:47"], ["Imara Daima", "09:57"], ["Nairobi Terminus", "10:05"], ["Syokimau", "10:12"]]},
+   {"id": "SY-out-3", "stops": [["Nairobi Central", "12:50"], ["Makadara", "13:12"], ["Imara Daima", "13:22"], ["Nairobi Terminus", "13:28"], ["Syokimau", "13:35"]], "linkTo": "Nairobi Terminus"},
+   {"id": "SY-out-4", "stops": [["Nairobi Central", "17:30"], ["Makadara", "17:42"], ["Imara Daima", "17:56"], ["Nairobi Terminus", "18:06"], ["Syokimau", "18:13"]]},
+   {"id": "SY-out-5", "stops": [["Nairobi Central", "18:20"], ["Makadara", "18:32"], ["Imara Daima", "18:42"], ["Nairobi Terminus", "18:48"], ["Syokimau", "18:55"]]},
+   {"id": "SY-out-6", "stops": [["Nairobi Central", "20:10"], ["Makadara", "20:22"], ["Imara Daima", "20:32"], ["Nairobi Terminus", "20:46"], ["Syokimau", "21:00"]], "linkTo": "Nairobi Terminus"},
+   {"id": "SY-in-1", "stops": [["Syokimau", "07:15"], ["Nairobi Central", "07:50"]]},
+   {"id": "SY-in-2", "stops": [["Syokimau", "08:50"], ["Nairobi Central", "09:25"]]},
+   {"id": "SY-in-3", "stops": [["Syokimau", "10:40"], ["Nairobi Central", "11:15"]]},
+   {"id": "SY-in-4", "stops": [["Syokimau", "19:05"], ["Nairobi Central", "19:40"]]},
+   {"id": "SY-link-1", "link": true, "stops": [["Nairobi Terminus", "03:50"], ["Nairobi Central", "04:28"]]},
+   {"id": "SY-link-2", "link": true, "stops": [["Nairobi Terminus", "14:30"], ["Nairobi Central", "15:13"]]}
+  ]},
+  {"id": "NCR-RUI", "name": "Ruiru commuter", "net": "mgr", "color": "2A7F4F", "source": "https://businessradar.co.ke/nairobi-commuter-train-schedule/", "trains": [
+   {"id": "RU-out-1", "stops": [["Nairobi Central", "07:40"], ["Makadara", "07:53"], ["Dandora", "08:16"], ["Mwiki", "08:23"], ["Githurai", "08:30"], ["Kahawa West", "08:40"]]},
+   {"id": "RU-out-2", "stops": [["Nairobi Central", "17:40"], ["Makadara", "17:53"], ["Dandora", "18:18"], ["Mwiki", "18:38"], ["Githurai", "18:48"], ["Kahawa West", "18:58"], ["Ruiru", "19:10"]]},
+   {"id": "RU-in-1", "stops": [["Ruiru", "06:00"], ["Kahawa West", "06:20"], ["Githurai", "06:28"], ["Mwiki", "06:38"], ["Dandora", "06:54"], ["Makadara", "07:12"], ["Nairobi Central", "07:25"]]},
+   {"id": "RU-in-2", "stops": [["Kahawa West", "09:00"], ["Githurai", "09:08"], ["Mwiki", "09:18"], ["Dandora", "09:32"], ["Makadara", "09:48"], ["Nairobi Central", "10:00"]]}
+  ]},
+  {"id": "NCR-LUK", "name": "Lukenya commuter", "net": "mgr", "color": "7A2F8F", "source": "https://businessradar.co.ke/nairobi-commuter-train-schedule/", "trains": [
+   {"id": "LK-out-1", "stops": [["Nairobi Central", "17:50"], ["Makadara", "18:05"], ["Imara Daima", "18:22"], ["Embakasi", "18:35"], ["Mlolongo", "18:52"], ["Athi River", "19:00"], ["Lukenya", "19:30"]]},
+   {"id": "LK-in-1", "stops": [["Lukenya", "05:45"], ["Athi River", "06:18"], ["Mlolongo", "06:39"], ["Embakasi", "06:57"], ["Imara Daima", "07:12"], ["Makadara", "07:26"], ["Nairobi Central", "07:40"]]}
+  ]},
+  {"id": "NCR-LIM", "name": "Limuru commuter", "net": "mgr", "color": "D98200", "source": "https://businessradar.co.ke/nairobi-commuter-train-schedule/", "hold": "Kenya Railways revised this service in November 2026 (route, days and fare) and then suspended it. Confirm the current times before showing it.", "trains": [
+   {"id": "LM-out-1", "stops": [["Nairobi Central", "17:20"], ["Kibera", "17:50"], ["Dagoretti", "18:10"], ["Kikuyu", "18:40"], ["Limuru", "19:20"]]},
+   {"id": "LM-in-1", "stops": [["Limuru", "05:50"], ["Kikuyu", "06:27"], ["Dagoretti", "07:00"], ["Kibera", "07:28"], ["Nairobi Central", "07:35"]]}
+  ]},
+  {"id": "SGR-MSA", "name": "Madaraka Express", "net": "sgr", "color": "D9480F", "source": "https://krc.co.ke/wp-content/uploads/2026/01/Madaraka-Express-Passenger-Service-Train-Schedule.pdf", "trains": [
+   {"id": "MX-out-1", "name": "Inter-county", "stops": [["Nairobi Terminus", "08:00"], ["Athi River SGR", "08:19"], ["Emali", "09:27"], ["Kibwezi", "10:14"], ["Mtito Andei", "10:50"], ["Voi", "12:02"], ["Miasenyi", "12:41"], ["Mariakani", "13:27"], ["Mombasa Terminus", "14:00"]]},
+   {"id": "MX-out-2", "name": "Express", "stops": [["Nairobi Terminus", "15:00"], ["Voi", "18:48"], ["Mombasa Terminus", "20:30"]]},
+   {"id": "MX-out-3", "name": "Night express", "stops": [["Nairobi Terminus", "22:00"], ["Voi", "02:05"], ["Mombasa Terminus", "03:55"]]},
+   {"id": "MX-in-1", "name": "Inter-county", "stops": [["Mombasa Terminus", "08:00"], ["Mariakani", "08:26"], ["Miasenyi", "09:12"], ["Voi", "09:49"], ["Mtito Andei", "11:18"], ["Kibwezi", "11:51"], ["Emali", "12:36"], ["Athi River SGR", "13:45"], ["Nairobi Terminus", "14:10"]]},
+   {"id": "MX-in-2", "name": "Express", "stops": [["Mombasa Terminus", "15:00"], ["Voi", "16:38"], ["Nairobi Terminus", "20:18"]]},
+   {"id": "MX-in-3", "name": "Night express", "stops": [["Mombasa Terminus", "22:00"], ["Voi", "23:45"], ["Nairobi Terminus", "03:55"]]},
+   {"id": "MX-out-x", "name": "Festive extra", "from": "2026-12-01", "until": "2027-01-04", "stops": [["Nairobi Terminus", "09:40"], ["Voi", "13:40"], ["Mombasa Terminus", "15:35"]]},
+   {"id": "MX-in-x", "name": "Festive extra", "from": "2026-12-01", "until": "2027-01-04", "stops": [["Mombasa Terminus", "16:30"], ["Voi", "18:20"], ["Nairobi Terminus", "22:55"]]}
+  ]},
+  {"id": "SGR-SUS", "name": "Suswa weekend train", "net": "sgr", "color": "A8641B", "source": "https://krc.co.ke/wp-content/uploads/2026/01/Madaraka-Express-Passenger-Service-Train-Schedule.pdf", "trains": [
+   {"id": "SU-out-1", "days": [5, 6, 0], "stops": [["Nairobi Terminus", "08:50"], ["Ongata Rongai", "09:14"], ["Ngong", "09:39"], ["Maai Mahiu", "10:34"], ["Suswa", "11:10"]]},
+   {"id": "SU-in-1", "days": [5, 6, 0], "stops": [["Suswa", "16:05"], ["Nairobi Terminus", "18:10"]]}
+  ]}
+ ],
+ "suspensions": [
+  {"services": ["NCR-EMB", "NCR-SYO", "NCR-RUI", "NCR-LUK", "NCR-LIM"], "from": "2026-12-21", "until": "2027-01-04", "title": "Commuter trains suspended until 4 January", "detail": "Kenya Railways has suspended trains between Nairobi Central and Limuru, Lukenya, Ruiru, Syokimau and Embakasi Village. Link trains to the SGR terminus still run.", "url": "https://www.the-star.co.ke/news/2026-12-20-nairobi-commuter-train-services-on-five-routes-suspended-until-january"}
+ ],
+ "stations": {
+  "Nairobi Central": {"net": "mgr", "match": ["^Nairobi (Central )?(Railway )?Station$", "^Nairobi Central", "^Nairobi$"], "near": [-1.29165, 36.82856]},
+  "Makadara": {"net": "mgr", "match": ["^Makadara"], "near": [-1.29796, 36.87109]},
+  "Donholm": {"net": "mgr", "match": ["^Donholm"], "near": [-1.30169, 36.88706]},
+  "Pipeline": {"net": "mgr", "match": ["^Pipeline"], "near": [-1.31516, 36.89422]},
+  "Embakasi Village": {"net": "mgr", "match": ["^Embakasi Village"]},
+  "Imara Daima": {"net": "mgr", "match": ["^Imara Daima"]},
+  "Nairobi Terminus": {"net": "any", "match": ["^Nairobi (SGR )?Terminus"], "near": [-1.3554, 36.89802]},
+  "Syokimau": {"net": "mgr", "match": ["^Syokimau"], "near": [-1.36009, 36.9068]},
+  "Embakasi": {"net": "mgr", "match": ["^Embakasi( (Railway|Train))?( Station)?$"]},
+  "Mlolongo": {"net": "mgr", "match": ["^Mlolongo"]},
+  "Athi River": {"net": "mgr", "match": ["^Athi River"]},
+  "Lukenya": {"net": "mgr", "match": ["^Lukenya"]},
+  "Dandora": {"net": "mgr", "match": ["^Dandora"], "near": [-1.25889, 36.89616]},
+  "Mwiki": {"net": "mgr", "match": ["^Mwiki"]},
+  "Githurai": {"net": "mgr", "match": ["^Githurai"]},
+  "Kahawa West": {"net": "mgr", "match": ["^Kahawa"]},
+  "Ruiru": {"net": "mgr", "match": ["^Ruiru"]},
+  "Kibera": {"net": "mgr", "match": ["^Kibera"], "near": [-1.30555, 36.76973]},
+  "Dagoretti": {"net": "mgr", "match": ["^Dagoret+i"]},
+  "Kikuyu": {"net": "mgr", "match": ["^Kikuyu"]},
+  "Limuru": {"net": "mgr", "match": ["^Limuru"]},
+  "Athi River SGR": {"net": "sgr", "match": ["^Athi River"]},
+  "Emali": {"net": "sgr", "match": ["^Emali"]},
+  "Kibwezi": {"net": "sgr", "match": ["^Kibwezi"]},
+  "Mtito Andei": {"net": "sgr", "match": ["^Mtito Andei"]},
+  "Voi": {"net": "sgr", "match": ["^Voi"]},
+  "Miasenyi": {"net": "sgr", "match": ["^Mi[ay]+senyi"]},
+  "Mariakani": {"net": "sgr", "match": ["^Mariakani"]},
+  "Mombasa Terminus": {"net": "sgr", "match": ["^Mombasa (SGR )?Terminus", "^Mombasa.*SGR"]},
+  "Ongata Rongai": {"net": "sgr", "match": ["Rongai"]},
+  "Ngong": {"net": "sgr", "match": ["^Ngong"]},
+  "Maai Mahiu": {"net": "sgr", "match": ["^Ma+i Mahiu"]},
+  "Suswa": {"net": "sgr", "match": ["^Suswa"]}
+ }
+}

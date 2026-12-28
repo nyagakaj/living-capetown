@@ -1,0 +1,50 @@
+# Builds Nairobi's map and publishes it as a release, so nobody needs to build it at home.
+# Run it by hand: Actions → "Build the Nairobi map" → Run workflow. It takes the newest OpenStreetMap data each time.
+name: Build the Nairobi map
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: nairobi-map
+jobs:
+  map:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    env:
+      CITY: nairobi
+    steps:
+      - uses: actions/checkout@v7
+      - run: pipx install uv
+      - name: Build
+        shell: bash
+        run: |
+          set -o pipefail
+          sh tools/bake.sh 2>&1 | tee bake.log
+      - name: Report the railway
+        if: always()
+        run: |
+          { echo '### Railway'; echo '```'; sed -n '/^rail ways/,/Suswa weekend/p' bake.log; echo '```'; echo '### Last lines'; echo '```'; tail -15 bake.log; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+      - name: Keep the log on a branch of its own, so a failed build can be looked into
+        if: always()
+        run: |
+          rm -rf /tmp/log && mkdir /tmp/log && cp bake.log /tmp/log/ 2>/dev/null || echo 'The build did not start.' > /tmp/log/bake.log
+          cd /tmp/log && git init -q -b nairobi-map-log && git add . && git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -qm "Map build log, run $GITHUB_RUN_NUMBER"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/$GITHUB_REPOSITORY" nairobi-map-log
+      - name: Publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          tag=nairobi-map-$(date -u +%Y%m%d-%H%M)
+          # the packer reads the old address first and stops if the file is not there yet
+          [ -f cities/nairobi/tiles.env ] || echo 'CITY_URL=' > cities/nairobi/tiles.env
+          sh tools/pack-city.sh
+          sed -i "s#^CITY_URL=.*#CITY_URL=$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/releases/download/$tag#" cities/nairobi/tiles.env
+          . cities/nairobi/tiles.env
+          gh release create "$tag" "release/$CITY_FILE" --target "$GITHUB_SHA" --title "Nairobi map, $(date -u +%F)" --notes "The baked map of Living Nairobi. Map data (c) OpenStreetMap contributors (ODbL) and Overture Maps."
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add cities/nairobi/tiles.env cities/nairobi/rail.json
+          git commit -m "Nairobi map $tag"
+          git pull --rebase origin "$GITHUB_REF_NAME"
+          git push origin "HEAD:$GITHUB_REF_NAME"

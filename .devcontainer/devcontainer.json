@@ -1,0 +1,8 @@
+{
+  "name": "Living Nairobi",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:22",
+  "containerEnv": { "CITY": "nairobi", "PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD": "1" },
+  "postCreateCommand": "npm ci && sh cities/nairobi/start.sh --prepare",
+  "forwardPorts": [8787],
+  "portsAttributes": { "8787": { "label": "Living Nairobi", "onAutoForward": "openBrowser" } }
+}
