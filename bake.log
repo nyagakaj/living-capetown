@@ -1,0 +1,89 @@
+downloading https://download.geofabrik.de/africa/south-africa-latest.osm.pbf
+covers 14.37..40.27 E, -48.46..-21.78 N
+OpenStreetMap as of 2026-12-28T21:21:02Z, 0 days old
+rail ways 2543 named stations 556
+{'cape': 35059} track nodes
+  Southern Line: 36.1 km, 8 of 8 stations
+  Cape Flats Line: 29.1 km, 8 of 8 stations
+  Central Line, Chris Hani: 58.1 km, 11 of 11 stations
+  Central Line, Nolungile: 50.9 km, 7 of 7 stations
+  not found on the cape track: Mitchells Plain
+  Central Line, Kapteinsklip: 52.4 km, 7 of 8 stations
+  Northern Line, Strand: 55.1 km, 9 of 9 stations
+  Northern Line, Strand via Monte Vista: 55.5 km, 10 of 10 stations
+  Northern Line, Stellenbosch and Du Toit: 51.2 km, 9 of 9 stations
+  Northern Line, Stellenbosch and Du Toit via Monte Vista: 51.6 km, 10 of 10 stations
+  Northern Line, Wellington: 74.0 km, 9 of 9 stations
+  Northern Line, Wellington via Monte Vista: 74.4 km, 10 of 10 stations
+  Northern Line, Malmesbury: 80.6 km, 10 of 10 stations
+  Northern Line, Malmesbury via Monte Vista: 81.0 km, 11 of 11 stations
+  Northern Line, Bellville via Monte Vista: 21.0 km, 6 of 6 stations
+overture release 2026-12-16.0
+overture clipped ok
+clip extent lon 18.307..19.021 lat -34.380..-33.450; frame 18.29..19.01 -34.37..-33.46
+1410954 buildings inside the frame
+HEIGHTS: the City lists 1444950 buildings
+HEIGHTS: 673797 of 1410954 buildings given a measured height, 0 of 723 pages missing
+5000000 8 {'road': 0, 'rail': 0, 'area': 0, 'water': 0, 'waterway': 0, 'pier': 0, 'tree': 181, 'lamp': 2, 'place': 493, 'poi': 432, 'runway': 0, 'barrier': 0, 'named_building': 0, 'osm_building': 0, 'part': 0}
+10000000 13 {'road': 0, 'rail': 0, 'area': 0, 'water': 0, 'waterway': 0, 'pier': 0, 'tree': 490, 'lamp': 6, 'place': 503, 'poi': 560, 'runway': 0, 'barrier': 0, 'named_building': 0, 'osm_building': 0, 'part': 0}
+15000000 19 {'road': 0, 'rail': 0, 'area': 0, 'water': 0, 'waterway': 0, 'pier': 0, 'tree': 17076, 'lamp': 14249, 'place': 536, 'poi': 739, 'runway': 0, 'barrier': 0, 'named_building': 0, 'osm_building': 0, 'part': 0}
+20000000 25 {'road': 0, 'rail': 0, 'area': 0, 'water': 0, 'waterway': 0, 'pier': 0, 'tree': 18502, 'lamp': 15950, 'place': 671, 'poi': 888, 'runway': 0, 'barrier': 0, 'named_building': 0, 'osm_building': 0, 'part': 0}
+25000000 31 {'road': 0, 'rail': 0, 'area': 0, 'water': 0, 'waterway': 0, 'pier': 0, 'tree': 18579, 'lamp': 15950, 'place': 684, 'poi': 962, 'runway': 0, 'barrier': 0, 'named_building': 0, 'osm_building': 0, 'part': 0}
+30000000 36 {'road': 0, 'rail': 0, 'area': 0, 'water': 0, 'waterway': 0, 'pier': 0, 'tree': 18756, 'lamp': 15978, 'place': 690, 'poi': 980, 'runway': 0, 'barrier': 0, 'named_building': 0, 'osm_building': 0, 'part': 0}
+35000000 42 {'road': 0, 'rail': 0, 'area': 0, 'water': 0, 'waterway': 0, 'pier': 0, 'tree': 19899, 'lamp': 15992, 'place': 692, 'poi': 1014, 'runway': 0, 'barrier': 0, 'named_building': 0, 'osm_building': 0, 'part': 0}
+40000000 48 {'road': 0, 'rail': 0, 'area': 0, 'water': 0, 'waterway': 0, 'pier': 0, 'tree': 22311, 'lamp': 16035, 'place': 695, 'poi': 1140, 'runway': 0, 'barrier': 0, 'named_building': 0, 'osm_building': 0, 'part': 0}
+45000000 53 {'road': 0, 'rail': 0, 'area': 0, 'water': 0, 'waterway': 0, 'pier': 0, 'tree': 22483, 'lamp': 16051, 'place': 696, 'poi': 1160, 'runway': 0, 'barrier': 0, 'named_building': 0, 'osm_building': 0, 'part': 0}
+50000000 59 {'road': 0, 'rail': 0, 'area': 0, 'water': 0, 'waterway': 0, 'pier': 0, 'tree': 22885, 'lamp': 16054, 'place': 698, 'poi': 1200, 'runway': 0, 'barrier': 0, 'named_building': 0, 'osm_building': 0, 'part': 0}
+55000000 64 {'road': 0, 'rail': 0, 'area': 0, 'water': 0, 'waterway': 0, 'pier': 0, 'tree': 24393, 'lamp': 16131, 'place': 714, 'poi': 1222, 'runway': 0, 'barrier': 0, 'named_building': 0, 'osm_building': 0, 'part': 0}
+60000000 70 {'road': 0, 'rail': 0, 'area': 0, 'water': 0, 'waterway': 0, 'pier': 0, 'tree': 30167, 'lamp': 16155, 'place': 796, 'poi': 1263, 'runway': 0, 'barrier': 0, 'named_building': 0, 'osm_building': 0, 'part': 0}
+65000000 76 {'road': 0, 'rail': 0, 'area': 0, 'water': 0, 'waterway': 0, 'pier': 0, 'tree': 31857, 'lamp': 16178, 'place': 849, 'poi': 1289, 'runway': 0, 'barrier': 0, 'named_building': 0, 'osm_building': 0, 'part': 0}
+70000000 81 {'road': 0, 'rail': 0, 'area': 0, 'water': 0, 'waterway': 0, 'pier': 0, 'tree': 35224, 'lamp': 16222, 'place': 863, 'poi': 1297, 'runway': 0, 'barrier': 0, 'named_building': 0, 'osm_building': 0, 'part': 0}
+75000000 87 {'road': 0, 'rail': 0, 'area': 0, 'water': 0, 'waterway': 0, 'pier': 0, 'tree': 35806, 'lamp': 16272, 'place': 874, 'poi': 1318, 'runway': 0, 'barrier': 0, 'named_building': 0, 'osm_building': 0, 'part': 0}
+80000000 93 {'road': 0, 'rail': 0, 'area': 0, 'water': 0, 'waterway': 0, 'pier': 0, 'tree': 36789, 'lamp': 16711, 'place': 874, 'poi': 1334, 'runway': 0, 'barrier': 0, 'named_building': 0, 'osm_building': 0, 'part': 0}
+85000000 132 {'road': 112081, 'rail': 1599, 'area': 9797, 'water': 1725, 'waterway': 828, 'pier': 35, 'tree': 39270, 'lamp': 19110, 'place': 908, 'poi': 3587, 'runway': 104, 'barrier': 3557, 'named_building': 2749, 'osm_building': 138876, 'part': 894}
+90000000 192 {'road': 193402, 'rail': 2130, 'area': 22167, 'water': 3748, 'waterway': 1607, 'pier': 42, 'tree': 39270, 'lamp': 19110, 'place': 908, 'poi': 4356, 'runway': 113, 'barrier': 6950, 'named_building': 4007, 'osm_building': 225917, 'part': 1644}
+{'road': 243434, 'rail': 2357, 'area': 35986, 'water': 4634, 'waterway': 2715, 'pier': 75, 'tree': 39270, 'lamp': 19110, 'place': 908, 'poi': 5135, 'runway': 346, 'barrier': 13176, 'named_building': 22733, 'osm_building': 337364, 'part': 2089} 245
+fetching 442 Terrarium z13 tiles for 6800x10200 grid
+dtm10f saved: (10200, 6800) min/max m: -29.0 1594.8
+[   2.7] water 3 3995 piers 54
+[   5.6] height grid (3265, 2177) 1.125 1591.6875
+[   5.9] tidal inland polys 13 ['Soet River', 'Sturrock Drydock', 'Sandvlei', 'Duncan Dock', 'Small Craft Basin', 'Alfred Basin', 'Tanker Basin', 'Ben Schoeman Dock', 'Monwabisi Tidal Pool']
+[   6.1] areas 34224
+[   6.7] roads 241231 rails 2340 runways 346
+[   6.8] bridges 2775 155
+[  11.5] overture buildings 1410954 osm buildings 337364 areas 735
+[  13.6] 0 / 14340 {}
+[  25.7] 500 / 14340 {'bv': 869527, 'mv': 567075, 'trees': 98288, 'lamps': 23258, 'gbase': 539090, 'gover': 1836917, 'fover': 92928}
+[  37.7] 1000 / 14340 {'bv': 1823971, 'mv': 1238826, 'trees': 140990, 'lamps': 48818, 'gbase': 1106302, 'gover': 3568828, 'fover': 164650}
+[  58.1] 1500 / 14340 {'bv': 3893117, 'mv': 2751159, 'trees': 192644, 'lamps': 85275, 'gbase': 1820899, 'gover': 5713772, 'fover': 257663}
+[  77.3] 2000 / 14340 {'bv': 5882117, 'mv': 4235622, 'trees': 288531, 'lamps': 112964, 'gbase': 2458648, 'gover': 7343204, 'fover': 361702}
+[  97.8] 2500 / 14340 {'bv': 7966378, 'mv': 5932692, 'trees': 340156, 'lamps': 135802, 'gbase': 3178353, 'gover': 9018847, 'fover': 480599}
+[ 115.8] 3000 / 14340 {'bv': 9758823, 'mv': 7370535, 'trees': 390994, 'lamps': 154981, 'gbase': 3837186, 'gover': 10361954, 'fover': 587835}
+[ 133.0] 3500 / 14340 {'bv': 11330333, 'mv': 8653488, 'trees': 456576, 'lamps': 169909, 'gbase': 4561221, 'gover': 11787963, 'fover': 587835}
+[ 148.4] 4000 / 14340 {'bv': 12813335, 'mv': 9878202, 'trees': 506634, 'lamps': 182863, 'gbase': 5327941, 'gover': 13185273, 'fover': 689546}
+[ 161.1] 4500 / 14340 {'bv': 13823743, 'mv': 10746129, 'trees': 567417, 'lamps': 191276, 'gbase': 5931352, 'gover': 14053690, 'fover': 791011}
+[ 174.9] 5000 / 14340 {'bv': 15239310, 'mv': 11999862, 'trees': 617088, 'lamps': 198457, 'gbase': 6626207, 'gover': 15030492, 'fover': 791011}
+[ 185.1] 5500 / 14340 {'bv': 15842005, 'mv': 12550596, 'trees': 675959, 'lamps': 201776, 'gbase': 7375797, 'gover': 16047908, 'fover': 902014}
+[ 191.9] 6000 / 14340 {'bv': 16148885, 'mv': 12792000, 'trees': 756131, 'lamps': 203000, 'gbase': 8029441, 'gover': 17003448, 'fover': 902014}
+[ 199.2] 6500 / 14340 {'bv': 16514381, 'mv': 13080867, 'trees': 806253, 'lamps': 205743, 'gbase': 8661077, 'gover': 17813207, 'fover': 1015216}
+[ 204.7] 7000 / 14340 {'bv': 16764552, 'mv': 13287042, 'trees': 840601, 'lamps': 208666, 'gbase': 9289676, 'gover': 18512896, 'fover': 1015216}
+[ 210.3] 7500 / 14340 {'bv': 16934006, 'mv': 13431984, 'trees': 872716, 'lamps': 209476, 'gbase': 9943157, 'gover': 19148250, 'fover': 1099353}
+[ 215.1] 8000 / 14340 {'bv': 17085957, 'mv': 13551642, 'trees': 916369, 'lamps': 210466, 'gbase': 10607829, 'gover': 19793986, 'fover': 1099353}
+[ 220.5] 8500 / 14340 {'bv': 17267006, 'mv': 13700802, 'trees': 959480, 'lamps': 211690, 'gbase': 11263038, 'gover': 20373274, 'fover': 1165003}
+[ 225.1] 9000 / 14340 {'bv': 17436253, 'mv': 13824258, 'trees': 1001596, 'lamps': 213370, 'gbase': 11924960, 'gover': 20945642, 'fover': 1165003}
+[ 230.5] 9500 / 14340 {'bv': 17690369, 'mv': 14017080, 'trees': 1039229, 'lamps': 215549, 'gbase': 12539670, 'gover': 21509725, 'fover': 1225109}
+[ 236.0] 10000 / 14340 {'bv': 18042161, 'mv': 14286492, 'trees': 1079696, 'lamps': 218746, 'gbase': 13139556, 'gover': 22014454, 'fover': 1225109}
+[ 242.9] 10500 / 14340 {'bv': 18461279, 'mv': 14641653, 'trees': 1102741, 'lamps': 221598, 'gbase': 13910213, 'gover': 22573372, 'fover': 1269368}
+[ 247.6] 11000 / 14340 {'bv': 18725846, 'mv': 14865801, 'trees': 1134762, 'lamps': 223162, 'gbase': 14529991, 'gover': 22965025, 'fover': 1302567}
+[ 253.5] 11500 / 14340 {'bv': 18974828, 'mv': 15066513, 'trees': 1176201, 'lamps': 225742, 'gbase': 15371524, 'gover': 23580602, 'fover': 1302567}
+[ 257.8] 12000 / 14340 {'bv': 19119775, 'mv': 15192861, 'trees': 1227707, 'lamps': 225951, 'gbase': 16041580, 'gover': 24006275, 'fover': 1333540}
+[ 264.7] 12500 / 14340 {'bv': 19516235, 'mv': 15549135, 'trees': 1290121, 'lamps': 226005, 'gbase': 16836998, 'gover': 24590620, 'fover': 1359865}
+[ 273.8] 13000 / 14340 {'bv': 20142641, 'mv': 16151289, 'trees': 1360856, 'lamps': 226087, 'gbase': 17630701, 'gover': 25224005, 'fover': 1386264}
+[ 281.8] 13500 / 14340 {'bv': 20555865, 'mv': 16496058, 'trees': 1413645, 'lamps': 226118, 'gbase': 18581153, 'gover': 25997562, 'fover': 1442103}
+[ 287.3] 14000 / 14340 {'bv': 20611647, 'mv': 16548327, 'trees': 1483856, 'lamps': 226118, 'gbase': 19595294, 'gover': 26620495, 'fover': 1467250}
+[ 293.3] done {'bv': 20664969, 'mv': 16599318, 'trees': 1512656, 'lamps': 226142, 'gbase': 20201308, 'gover': 27022545, 'fover': 1489078, 'lv': 1457322} {'g': 5005, 'f': 354, 'b': 3673, 'm': 3673, 'l': 303, 't': 3719}
+2720 4080 0.3063228085351788
+shapes baked: 14 rail routes, 0 bus routes
+converted 16727 of 16727
+city version 79653b668f
+cape-town baked into /home/runner/work/living-capetown/living-capetown/web/public/city
