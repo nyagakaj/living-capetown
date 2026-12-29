@@ -3,7 +3,7 @@ import { bearing, localDate, localTime } from '../../../../server/src/core/adapt
 export interface Train { id: string; name?: string; days?: number[]; from?: string; until?: string; link?: boolean; linkTo?: string; stops: [string, string][] }
 export interface Service { id: string; name: string; color: string; source: string; hold?: string; trains: Train[] }
 export interface Suspension { services: string[]; from: string; until: string; title: string; detail: string; url: string }
-export interface Timetable { checked: string; services: Service[]; suspensions: Suspension[] }
+export interface Timetable { checked: string; services: Service[]; suspensions: Suspension[]; holidays?: string[] }
 export interface Line { length: number; stops: Record<string, number>; line: [lat: number, lon: number, m: number][] }
 export interface Rail { built: string; services: Record<string, Line> }
 export interface Placed { id: string; service: Service; train: Train; lat: number; lon: number; heading: number; speed: number; to: string; next: string; at: number; standing: boolean }
@@ -17,6 +17,7 @@ export const suspended = (tt: Timetable, service: string, date: string) => tt.su
 
 /** The stops a train makes on a date, or undefined if it does not run. */
 export function runs(tt: Timetable, s: Service, t: Train, date: string): [string, string][] | undefined {
+  if (tt.holidays?.includes(date)) return undefined;
   if (s.hold || (t.from && date < t.from) || (t.until && date > t.until)) return undefined;
   if (t.days && !t.days.includes(new Date(date + 'T12:00:00Z').getUTCDay())) return undefined;
   if (!suspended(tt, s.id, date) || t.link) return t.stops;

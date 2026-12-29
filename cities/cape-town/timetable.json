@@ -1,0 +1,739 @@
+{
+ "checked": "2026-12-28",
+ "note": "Times are local. A stop is [station, time]: only the stations read for this map are listed, and trains call at others between them. \"days\" are 0 Sunday to 6 Saturday. \"from\"/\"until\" are the first and last dates. \"route\" is every station the track is traced through, in order out of Cape Town. A suspension hides the services it names, first and last day included. On \"holidays\" Metrorail runs a different timetable, which is not here, so no train is shown.",
+ "services": [
+  {
+   "id": "SOUTH",
+   "name": "Southern Line",
+   "net": "cape",
+   "color": "C8322F",
+   "source": "https://nexttrain.co.za/routes/cape-town-to-simons-town.html",
+   "route": ["Cape Town", "Salt River", "Claremont", "Wynberg", "Retreat", "Muizenberg", "Fish Hoek", "Simon's Town"],
+   "trains": [
+    {"id": "0100-W", "name": "Train 0100", "days": [1, 2, 3, 4, 5], "stops": [["Simon's Town", "04:25"], ["Fish Hoek", "04:45"], ["Muizenberg", "04:54"], ["Retreat", "05:03"], ["Wynberg", "05:18"], ["Claremont", "05:24"], ["Salt River", "05:37"], ["Cape Town", "05:48"]]},
+    {"id": "0102-W", "name": "Train 0102", "days": [1, 2, 3, 4, 5], "stops": [["Fish Hoek", "05:00"], ["Muizenberg", "05:09"], ["Retreat", "05:18"], ["Wynberg", "05:33"], ["Claremont", "05:39"], ["Salt River", "05:52"], ["Cape Town", "06:03"]]},
+    {"id": "0104-W", "name": "Train 0104", "days": [1, 2, 3, 4, 5], "stops": [["Retreat", "05:30"], ["Wynberg", "05:45"], ["Claremont", "05:51"], ["Salt River", "06:04"], ["Cape Town", "06:15"]]},
+    {"id": "0106-W", "name": "Train 0106", "days": [1, 2, 3, 4, 5], "stops": [["Fish Hoek", "05:30"], ["Muizenberg", "05:39"], ["Retreat", "05:48"], ["Wynberg", "06:03"], ["Claremont", "06:09"], ["Salt River", "06:22"], ["Cape Town", "06:33"]]},
+    {"id": "0108-W", "name": "Train 0108", "days": [1, 2, 3, 4, 5], "stops": [["Simon's Town", "05:25"], ["Fish Hoek", "05:45"], ["Muizenberg", "05:54"], ["Retreat", "06:03"], ["Wynberg", "06:18"], ["Claremont", "06:24"], ["Salt River", "06:37"], ["Cape Town", "06:48"]]},
+    {"id": "0110-W", "name": "Train 0110", "days": [1, 2, 3, 4, 5], "stops": [["Retreat", "06:18"], ["Wynberg", "06:33"], ["Claremont", "06:39"], ["Salt River", "06:52"], ["Cape Town", "07:03"]]},
+    {"id": "0112-W", "name": "Train 0112", "days": [1, 2, 3, 4, 5], "stops": [["Fish Hoek", "06:15"], ["Muizenberg", "06:24"], ["Retreat", "06:33"], ["Wynberg", "06:48"], ["Claremont", "06:54"], ["Salt River", "07:07"], ["Cape Town", "07:18"]]},
+    {"id": "0114-W", "name": "Train 0114", "days": [1, 2, 3, 4, 5], "stops": [["Simon's Town", "06:25"], ["Fish Hoek", "06:45"], ["Muizenberg", "06:54"], ["Retreat", "07:03"], ["Wynberg", "07:18"], ["Claremont", "07:24"], ["Salt River", "07:37"], ["Cape Town", "07:48"]]},
+    {"id": "0116-W", "name": "Train 0116", "days": [1, 2, 3, 4, 5], "stops": [["Fish Hoek", "07:00"], ["Muizenberg", "07:09"], ["Retreat", "07:18"], ["Wynberg", "07:33"], ["Claremont", "07:39"], ["Salt River", "07:52"], ["Cape Town", "08:03"]]},
+    {"id": "0118-W", "name": "Train 0118", "days": [1, 2, 3, 4, 5], "stops": [["Fish Hoek", "07:15"], ["Muizenberg", "07:24"], ["Retreat", "07:33"], ["Wynberg", "07:48"], ["Claremont", "07:54"], ["Salt River", "08:07"], ["Cape Town", "08:18"]]},
+    {"id": "0120-W", "name": "Train 0120", "days": [1, 2, 3, 4, 5], "stops": [["Fish Hoek", "07:30"], ["Muizenberg", "07:39"], ["Retreat", "07:48"], ["Wynberg", "08:03"], ["Claremont", "08:09"], ["Salt River", "08:22"], ["Cape Town", "08:33"]]},
+    {"id": "0122-W", "name": "Train 0122", "days": [1, 2, 3, 4, 5], "stops": [["Simon's Town", "07:25"], ["Fish Hoek", "07:45"], ["Muizenberg", "07:54"], ["Retreat", "08:03"], ["Wynberg", "08:18"], ["Claremont", "08:24"], ["Salt River", "08:37"], ["Cape Town", "08:48"]]},
+    {"id": "0124-W", "name": "Train 0124", "days": [1, 2, 3, 4, 5], "stops": [["Retreat", "08:18"], ["Wynberg", "08:33"], ["Claremont", "08:39"], ["Salt River", "08:52"], ["Cape Town", "09:03"]]},
+    {"id": "0126-W", "name": "Train 0126", "days": [1, 2, 3, 4, 5], "stops": [["Fish Hoek", "08:15"], ["Muizenberg", "08:24"], ["Retreat", "08:33"], ["Wynberg", "08:48"], ["Claremont", "08:54"], ["Salt River", "09:07"], ["Cape Town", "09:18"]]},
+    {"id": "0128-W", "name": "Train 0128", "days": [1, 2, 3, 4, 5], "stops": [["Simon's Town", "08:25"], ["Fish Hoek", "08:45"], ["Muizenberg", "08:54"], ["Retreat", "09:03"], ["Wynberg", "09:18"], ["Claremont", "09:24"], ["Salt River", "09:37"], ["Cape Town", "09:48"]]},
+    {"id": "0130-W", "name": "Train 0130", "days": [1, 2, 3, 4, 5], "stops": [["Fish Hoek", "09:00"], ["Muizenberg", "09:09"], ["Retreat", "09:18"], ["Wynberg", "09:33"], ["Claremont", "09:39"], ["Salt River", "09:52"], ["Cape Town", "10:03"]]},
+    {"id": "0132-W", "name": "Train 0132", "days": [1, 2, 3, 4, 5], "stops": [["Retreat", "09:33"], ["Wynberg", "09:48"], ["Claremont", "09:54"], ["Salt River", "10:07"], ["Cape Town", "10:18"]]},
+    {"id": "0134-W", "name": "Train 0134", "days": [1, 2, 3, 4, 5], "stops": [["Fish Hoek", "09:30"], ["Muizenberg", "09:39"], ["Retreat", "09:48"], ["Wynberg", "10:03"], ["Claremont", "10:09"], ["Salt River", "10:22"], ["Cape Town", "10:33"]]},
+    {"id": "0136-W", "name": "Train 0136", "days": [1, 2, 3, 4, 5], "stops": [["Simon's Town", "09:40"], ["Fish Hoek", "10:00"], ["Muizenberg", "10:09"], ["Retreat", "10:18"], ["Wynberg", "10:33"], ["Claremont", "10:39"], ["Salt River", "10:52"], ["Cape Town", "11:03"]]},
+    {"id": "0138-W", "name": "Train 0138", "days": [1, 2, 3, 4, 5], "stops": [["Fish Hoek", "10:35"], ["Muizenberg", "10:44"], ["Retreat", "10:53"], ["Wynberg", "11:08"], ["Claremont", "11:14"], ["Salt River", "11:27"], ["Cape Town", "11:38"]]},
+    {"id": "0140-W", "name": "Train 0140", "days": [1, 2, 3, 4, 5], "stops": [["Simon's Town", "10:40"], ["Fish Hoek", "11:00"], ["Muizenberg", "11:09"], ["Retreat", "11:18"], ["Wynberg", "11:33"], ["Claremont", "11:39"], ["Salt River", "11:52"], ["Cape Town", "12:03"]]},
+    {"id": "0142-W", "name": "Train 0142", "days": [1, 2, 3, 4, 5], "stops": [["Fish Hoek", "11:35"], ["Muizenberg", "11:44"], ["Retreat", "11:53"], ["Wynberg", "12:08"], ["Claremont", "12:14"], ["Salt River", "12:27"], ["Cape Town", "12:38"]]},
+    {"id": "0144-W", "name": "Train 0144", "days": [1, 2, 3, 4, 5], "stops": [["Simon's Town", "11:40"], ["Fish Hoek", "12:00"], ["Muizenberg", "12:09"], ["Retreat", "12:18"], ["Wynberg", "12:33"], ["Claremont", "12:39"], ["Salt River", "12:52"], ["Cape Town", "13:03"]]},
+    {"id": "0146-W", "name": "Train 0146", "days": [1, 2, 3, 4, 5], "stops": [["Fish Hoek", "12:35"], ["Muizenberg", "12:44"], ["Retreat", "12:53"], ["Wynberg", "13:08"], ["Claremont", "13:14"], ["Salt River", "13:27"], ["Cape Town", "13:38"]]},
+    {"id": "0148-W", "name": "Train 0148", "days": [1, 2, 3, 4, 5], "stops": [["Simon's Town", "12:40"], ["Fish Hoek", "13:00"], ["Muizenberg", "13:09"], ["Retreat", "13:18"], ["Wynberg", "13:33"], ["Claremont", "13:39"], ["Salt River", "13:52"], ["Cape Town", "14:03"]]},
+    {"id": "0150-W", "name": "Train 0150", "days": [1, 2, 3, 4, 5], "stops": [["Fish Hoek", "13:35"], ["Muizenberg", "13:44"], ["Retreat", "13:53"], ["Wynberg", "14:08"], ["Claremont", "14:14"], ["Salt River", "14:27"], ["Cape Town", "14:38"]]},
+    {"id": "0152-W", "name": "Train 0152", "days": [1, 2, 3, 4, 5], "stops": [["Simon's Town", "13:40"], ["Fish Hoek", "14:00"], ["Muizenberg", "14:09"], ["Retreat", "14:18"], ["Wynberg", "14:33"], ["Claremont", "14:39"], ["Salt River", "14:52"], ["Cape Town", "15:03"]]},
+    {"id": "0154-W", "name": "Train 0154", "days": [1, 2, 3, 4, 5], "stops": [["Fish Hoek", "14:35"], ["Muizenberg", "14:44"], ["Retreat", "14:53"], ["Wynberg", "15:08"], ["Claremont", "15:14"], ["Salt River", "15:27"], ["Cape Town", "15:38"]]},
+    {"id": "0156-W", "name": "Train 0156", "days": [1, 2, 3, 4, 5], "stops": [["Simon's Town", "14:40"], ["Fish Hoek", "15:00"], ["Muizenberg", "15:09"], ["Retreat", "15:18"], ["Wynberg", "15:33"], ["Claremont", "15:39"], ["Salt River", "15:52"], ["Cape Town", "16:03"]]},
+    {"id": "0158-W", "name": "Train 0158", "days": [1, 2, 3, 4, 5], "stops": [["Fish Hoek", "15:35"], ["Muizenberg", "15:44"], ["Retreat", "15:53"], ["Wynberg", "16:08"], ["Claremont", "16:14"], ["Salt River", "16:27"], ["Cape Town", "16:38"]]},
+    {"id": "0160-W", "name": "Train 0160", "days": [1, 2, 3, 4, 5], "stops": [["Simon's Town", "15:40"], ["Fish Hoek", "16:00"], ["Muizenberg", "16:09"], ["Retreat", "16:18"], ["Wynberg", "16:33"], ["Claremont", "16:39"], ["Salt River", "16:52"], ["Cape Town", "17:03"]]},
+    {"id": "0162-W", "name": "Train 0162", "days": [1, 2, 3, 4, 5], "stops": [["Fish Hoek", "16:30"], ["Muizenberg", "16:39"], ["Retreat", "16:48"], ["Wynberg", "17:03"], ["Claremont", "17:09"], ["Salt River", "17:22"], ["Cape Town", "17:33"]]},
+    {"id": "0164-W", "name": "Train 0164", "days": [1, 2, 3, 4, 5], "stops": [["Fish Hoek", "16:45"], ["Muizenberg", "16:54"], ["Retreat", "17:03"], ["Wynberg", "17:18"], ["Claremont", "17:24"], ["Salt River", "17:37"], ["Cape Town", "17:48"]]},
+    {"id": "0166-W", "name": "Train 0166", "days": [1, 2, 3, 4, 5], "stops": [["Simon's Town", "16:40"], ["Fish Hoek", "17:00"], ["Muizenberg", "17:09"], ["Retreat", "17:18"], ["Wynberg", "17:33"], ["Claremont", "17:39"], ["Salt River", "17:52"], ["Cape Town", "18:03"]]},
+    {"id": "0168-W", "name": "Train 0168", "days": [1, 2, 3, 4, 5], "stops": [["Fish Hoek", "17:15"], ["Muizenberg", "17:24"], ["Retreat", "17:33"], ["Wynberg", "17:48"], ["Claremont", "17:54"], ["Salt River", "18:07"], ["Cape Town", "18:18"]]},
+    {"id": "0170-W", "name": "Train 0170", "days": [1, 2, 3, 4, 5], "stops": [["Fish Hoek", "17:30"], ["Muizenberg", "17:39"], ["Retreat", "17:48"], ["Wynberg", "18:03"], ["Claremont", "18:09"], ["Salt River", "18:22"], ["Cape Town", "18:33"]]},
+    {"id": "0172-W", "name": "Train 0172", "days": [1, 2, 3, 4, 5], "stops": [["Fish Hoek", "17:45"], ["Muizenberg", "17:54"], ["Retreat", "18:03"], ["Wynberg", "18:18"], ["Claremont", "18:24"], ["Salt River", "18:37"], ["Cape Town", "18:48"]]},
+    {"id": "0174-W", "name": "Train 0174", "days": [1, 2, 3, 4, 5], "stops": [["Fish Hoek", "18:00"], ["Muizenberg", "18:09"], ["Retreat", "18:18"], ["Wynberg", "18:33"], ["Claremont", "18:39"], ["Salt River", "18:52"], ["Cape Town", "19:03"]]},
+    {"id": "0176-W", "name": "Train 0176", "days": [1, 2, 3, 4, 5], "stops": [["Simon's Town", "17:55"], ["Fish Hoek", "18:15"], ["Muizenberg", "18:24"], ["Retreat", "18:33"], ["Wynberg", "18:48"], ["Claremont", "18:54"], ["Salt River", "19:07"], ["Cape Town", "19:18"]]},
+    {"id": "0178-W", "name": "Train 0178", "days": [1, 2, 3, 4, 5], "stops": [["Fish Hoek", "18:30"], ["Muizenberg", "18:39"], ["Retreat", "18:48"], ["Wynberg", "19:03"], ["Claremont", "19:09"], ["Salt River", "19:22"], ["Cape Town", "19:33"]]},
+    {"id": "0180-W", "name": "Train 0180", "days": [1, 2, 3, 4, 5], "stops": [["Fish Hoek", "18:45"], ["Muizenberg", "18:54"], ["Retreat", "19:03"], ["Wynberg", "19:18"], ["Claremont", "19:24"], ["Salt River", "19:37"], ["Cape Town", "19:48"]]},
+    {"id": "0182-W", "name": "Train 0182", "days": [1, 2, 3, 4, 5], "stops": [["Simon's Town", "18:55"], ["Fish Hoek", "19:15"], ["Muizenberg", "19:24"], ["Retreat", "19:33"], ["Wynberg", "19:48"], ["Claremont", "19:54"], ["Salt River", "20:07"], ["Cape Town", "20:18"]]},
+    {"id": "0101-W", "name": "Train 0101", "days": [1, 2, 3, 4, 5], "stops": [["Retreat", "05:25"], ["Muizenberg", "05:35"], ["Fish Hoek", "05:44"], ["Simon's Town", "06:09"]]},
+    {"id": "0103-W", "name": "Train 0103", "days": [1, 2, 3, 4, 5], "stops": [["Retreat", "05:39"], ["Muizenberg", "05:49"], ["Fish Hoek", "06:03"]]},
+    {"id": "0105-W", "name": "Train 0105", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "05:15"], ["Salt River", "05:21"], ["Claremont", "05:35"], ["Wynberg", "05:41"], ["Retreat", "05:53"]]},
+    {"id": "0107-W", "name": "Train 0107", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "05:30"], ["Salt River", "05:36"], ["Claremont", "05:50"], ["Wynberg", "05:56"], ["Retreat", "06:08"], ["Muizenberg", "06:19"], ["Fish Hoek", "06:33"]]},
+    {"id": "0109-W", "name": "Train 0109", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "05:45"], ["Salt River", "05:51"], ["Claremont", "06:05"], ["Wynberg", "06:11"], ["Retreat", "06:23"], ["Muizenberg", "06:34"], ["Fish Hoek", "06:48"], ["Simon's Town", "07:13"]]},
+    {"id": "0111-W", "name": "Train 0111", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "06:00"], ["Salt River", "06:06"], ["Claremont", "06:20"], ["Wynberg", "06:26"], ["Retreat", "06:38"], ["Muizenberg", "06:49"], ["Fish Hoek", "07:03"]]},
+    {"id": "0113-W", "name": "Train 0113", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "06:15"], ["Salt River", "06:21"], ["Claremont", "06:35"], ["Wynberg", "06:41"], ["Retreat", "06:53"], ["Muizenberg", "07:04"], ["Fish Hoek", "07:18"]]},
+    {"id": "0115-W", "name": "Train 0115", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "06:45"], ["Salt River", "06:51"], ["Claremont", "07:05"], ["Wynberg", "07:11"], ["Retreat", "07:23"], ["Muizenberg", "07:34"], ["Fish Hoek", "07:48"], ["Simon's Town", "08:13"]]},
+    {"id": "0117-W", "name": "Train 0117", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "07:00"], ["Salt River", "07:06"], ["Claremont", "07:20"], ["Wynberg", "07:26"], ["Retreat", "07:38"], ["Muizenberg", "07:49"], ["Fish Hoek", "08:03"]]},
+    {"id": "0119-W", "name": "Train 0119", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "07:15"], ["Salt River", "07:21"], ["Claremont", "07:35"], ["Wynberg", "07:41"], ["Retreat", "07:53"]]},
+    {"id": "0121-W", "name": "Train 0121", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "07:30"], ["Salt River", "07:36"], ["Claremont", "07:50"], ["Wynberg", "07:56"], ["Retreat", "08:08"], ["Muizenberg", "08:19"], ["Fish Hoek", "08:33"]]},
+    {"id": "0123-W", "name": "Train 0123", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "07:45"], ["Salt River", "07:51"], ["Claremont", "08:05"], ["Wynberg", "08:11"], ["Retreat", "08:23"], ["Muizenberg", "08:34"], ["Fish Hoek", "08:48"], ["Simon's Town", "09:13"]]},
+    {"id": "0125-W", "name": "Train 0125", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "08:05"], ["Salt River", "08:11"], ["Claremont", "08:25"], ["Wynberg", "08:31"], ["Retreat", "08:43"], ["Muizenberg", "08:54"], ["Fish Hoek", "09:08"]]},
+    {"id": "0127-W", "name": "Train 0127", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "08:30"], ["Salt River", "08:36"], ["Claremont", "08:50"], ["Wynberg", "08:56"], ["Retreat", "09:14"]]},
+    {"id": "0129-W", "name": "Train 0129", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "09:00"], ["Salt River", "09:06"], ["Claremont", "09:20"], ["Wynberg", "09:26"], ["Retreat", "09:38"], ["Muizenberg", "09:49"], ["Fish Hoek", "10:03"], ["Simon's Town", "10:28"]]},
+    {"id": "0131-W", "name": "Train 0131", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "09:20"], ["Salt River", "09:26"], ["Claremont", "09:40"], ["Wynberg", "09:46"], ["Retreat", "09:58"], ["Muizenberg", "10:09"], ["Fish Hoek", "10:23"]]},
+    {"id": "0133-W", "name": "Train 0133", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "10:00"], ["Salt River", "10:06"], ["Claremont", "10:20"], ["Wynberg", "10:26"], ["Retreat", "10:38"], ["Muizenberg", "10:49"], ["Fish Hoek", "11:03"], ["Simon's Town", "11:28"]]},
+    {"id": "0135-W", "name": "Train 0135", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "10:20"], ["Salt River", "10:26"], ["Claremont", "10:40"], ["Wynberg", "10:46"], ["Retreat", "10:58"], ["Muizenberg", "11:09"], ["Fish Hoek", "11:23"]]},
+    {"id": "0137-W", "name": "Train 0137", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "11:00"], ["Salt River", "11:06"], ["Claremont", "11:20"], ["Wynberg", "11:26"], ["Retreat", "11:38"], ["Muizenberg", "11:49"], ["Fish Hoek", "12:03"], ["Simon's Town", "12:28"]]},
+    {"id": "0139-W", "name": "Train 0139", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "11:20"], ["Salt River", "11:26"], ["Claremont", "11:40"], ["Wynberg", "11:46"], ["Retreat", "11:58"], ["Muizenberg", "12:09"], ["Fish Hoek", "12:23"]]},
+    {"id": "0141-W", "name": "Train 0141", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "12:00"], ["Salt River", "12:06"], ["Claremont", "12:20"], ["Wynberg", "12:26"], ["Retreat", "12:38"], ["Muizenberg", "12:49"], ["Fish Hoek", "13:03"], ["Simon's Town", "13:28"]]},
+    {"id": "0143-W", "name": "Train 0143", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "12:20"], ["Salt River", "12:26"], ["Claremont", "12:40"], ["Wynberg", "12:46"], ["Retreat", "12:58"], ["Muizenberg", "13:09"], ["Fish Hoek", "13:23"]]},
+    {"id": "0145-W", "name": "Train 0145", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "13:00"], ["Salt River", "13:06"], ["Claremont", "13:20"], ["Wynberg", "13:26"], ["Retreat", "13:38"], ["Muizenberg", "13:49"], ["Fish Hoek", "14:03"], ["Simon's Town", "14:28"]]},
+    {"id": "0147-W", "name": "Train 0147", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "13:20"], ["Salt River", "13:26"], ["Claremont", "13:40"], ["Wynberg", "13:46"], ["Retreat", "13:58"], ["Muizenberg", "14:09"], ["Fish Hoek", "14:23"]]},
+    {"id": "0149-W", "name": "Train 0149", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "14:00"], ["Salt River", "14:06"], ["Claremont", "14:20"], ["Wynberg", "14:26"], ["Retreat", "14:38"], ["Muizenberg", "14:49"], ["Fish Hoek", "15:03"], ["Simon's Town", "15:28"]]},
+    {"id": "0151-W", "name": "Train 0151", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "14:20"], ["Salt River", "14:26"], ["Claremont", "14:40"], ["Wynberg", "14:46"], ["Retreat", "14:58"], ["Muizenberg", "15:09"], ["Fish Hoek", "15:23"]]},
+    {"id": "0153-W", "name": "Train 0153", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "15:00"], ["Salt River", "15:06"], ["Claremont", "15:20"], ["Wynberg", "15:26"], ["Retreat", "15:38"], ["Muizenberg", "15:49"], ["Fish Hoek", "16:03"], ["Simon's Town", "16:28"]]},
+    {"id": "0155-W", "name": "Train 0155", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "15:15"], ["Salt River", "15:21"], ["Claremont", "15:35"], ["Wynberg", "15:41"], ["Retreat", "15:53"], ["Muizenberg", "16:04"], ["Fish Hoek", "16:18"]]},
+    {"id": "0157-W", "name": "Train 0157", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "15:30"], ["Salt River", "15:36"], ["Claremont", "15:50"], ["Wynberg", "15:56"], ["Retreat", "16:08"], ["Muizenberg", "16:19"], ["Fish Hoek", "16:33"]]},
+    {"id": "0159-W", "name": "Train 0159", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "15:45"], ["Salt River", "15:51"], ["Claremont", "16:05"], ["Wynberg", "16:11"], ["Retreat", "16:23"], ["Muizenberg", "16:34"], ["Fish Hoek", "16:48"]]},
+    {"id": "0161-W", "name": "Train 0161", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "16:00"], ["Salt River", "16:06"], ["Claremont", "16:20"], ["Wynberg", "16:26"], ["Retreat", "16:38"], ["Muizenberg", "16:49"], ["Fish Hoek", "17:03"], ["Simon's Town", "17:28"]]},
+    {"id": "0163-W", "name": "Train 0163", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "16:15"], ["Salt River", "16:21"], ["Claremont", "16:35"], ["Wynberg", "16:41"], ["Retreat", "16:53"], ["Muizenberg", "17:04"], ["Fish Hoek", "17:18"]]},
+    {"id": "0165-W", "name": "Train 0165", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "16:30"], ["Salt River", "16:36"], ["Claremont", "16:50"], ["Wynberg", "16:56"], ["Retreat", "17:08"], ["Muizenberg", "17:19"], ["Fish Hoek", "17:33"]]},
+    {"id": "0167-W", "name": "Train 0167", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "16:45"], ["Salt River", "16:51"], ["Claremont", "17:05"], ["Wynberg", "17:11"], ["Retreat", "17:23"], ["Muizenberg", "17:34"], ["Fish Hoek", "17:48"]]},
+    {"id": "0169-W", "name": "Train 0169", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "17:00"], ["Salt River", "17:06"], ["Claremont", "17:20"], ["Wynberg", "17:26"], ["Retreat", "17:38"], ["Muizenberg", "17:49"], ["Fish Hoek", "18:03"]]},
+    {"id": "0171-W", "name": "Train 0171", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "17:15"], ["Salt River", "17:21"], ["Claremont", "17:35"], ["Wynberg", "17:41"], ["Retreat", "17:53"], ["Muizenberg", "18:04"], ["Fish Hoek", "18:18"], ["Simon's Town", "18:43"]]},
+    {"id": "0173-W", "name": "Train 0173", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "17:30"], ["Salt River", "17:36"], ["Claremont", "17:50"], ["Wynberg", "17:56"], ["Retreat", "18:08"], ["Muizenberg", "18:19"], ["Fish Hoek", "18:33"]]},
+    {"id": "0175-W", "name": "Train 0175", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "17:45"], ["Salt River", "17:51"], ["Claremont", "18:05"], ["Wynberg", "18:11"], ["Retreat", "18:23"], ["Muizenberg", "18:34"], ["Fish Hoek", "18:48"]]},
+    {"id": "0177-W", "name": "Train 0177", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "18:00"], ["Salt River", "18:06"], ["Claremont", "18:20"], ["Wynberg", "18:26"], ["Retreat", "18:38"], ["Muizenberg", "18:49"], ["Fish Hoek", "19:03"]]},
+    {"id": "0179-W", "name": "Train 0179", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "18:15"], ["Salt River", "18:21"], ["Claremont", "18:35"], ["Wynberg", "18:41"], ["Retreat", "18:53"], ["Muizenberg", "19:04"], ["Fish Hoek", "19:18"], ["Simon's Town", "19:43"]]},
+    {"id": "0181-W", "name": "Train 0181", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "18:30"], ["Salt River", "18:36"], ["Claremont", "18:50"], ["Wynberg", "18:56"], ["Retreat", "19:08"]]},
+    {"id": "0183-W", "name": "Train 0183", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "18:45"], ["Salt River", "18:51"], ["Claremont", "19:05"], ["Wynberg", "19:11"], ["Retreat", "19:23"], ["Muizenberg", "19:34"], ["Fish Hoek", "19:48"]]},
+    {"id": "0185-W", "name": "Train 0185", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "19:00"], ["Salt River", "19:06"], ["Claremont", "19:20"], ["Wynberg", "19:26"], ["Retreat", "19:38"], ["Muizenberg", "19:49"], ["Fish Hoek", "20:03"]]},
+    {"id": "0100-S", "name": "Train 0100", "days": [6], "stops": [["Fish Hoek", "04:45"], ["Muizenberg", "04:53"], ["Retreat", "05:02"], ["Wynberg", "05:17"], ["Claremont", "05:23"], ["Salt River", "05:36"], ["Cape Town", "05:48"]]},
+    {"id": "0200-S", "name": "Train 0200", "days": [6], "stops": [["Simon's Town", "05:25"], ["Fish Hoek", "05:45"]]},
+    {"id": "0102-S", "name": "Train 0102", "days": [6], "stops": [["Fish Hoek", "05:55"], ["Muizenberg", "06:03"], ["Retreat", "06:12"], ["Wynberg", "06:27"], ["Claremont", "06:33"], ["Salt River", "06:46"], ["Cape Town", "06:58"]]},
+    {"id": "0202-S", "name": "Train 0202", "days": [6], "stops": [["Simon's Town", "06:45"], ["Fish Hoek", "07:05"]]},
+    {"id": "0104-S", "name": "Train 0104", "days": [6], "stops": [["Fish Hoek", "06:45"], ["Muizenberg", "06:53"], ["Retreat", "07:02"], ["Wynberg", "07:17"], ["Claremont", "07:23"], ["Salt River", "07:36"], ["Cape Town", "07:48"]]},
+    {"id": "0106-S", "name": "Train 0106", "days": [6], "stops": [["Fish Hoek", "07:15"], ["Muizenberg", "07:23"], ["Retreat", "07:32"], ["Wynberg", "07:47"], ["Claremont", "07:53"], ["Salt River", "08:06"], ["Cape Town", "08:18"]]},
+    {"id": "0108-S", "name": "Train 0108", "days": [6], "stops": [["Fish Hoek", "07:55"], ["Muizenberg", "08:03"], ["Retreat", "08:12"], ["Wynberg", "08:27"], ["Claremont", "08:33"], ["Salt River", "08:46"], ["Cape Town", "08:58"]]},
+    {"id": "0204-S", "name": "Train 0204", "days": [6], "stops": [["Simon's Town", "07:45"], ["Fish Hoek", "08:05"]]},
+    {"id": "0110-S", "name": "Train 0110", "days": [6], "stops": [["Fish Hoek", "08:35"], ["Muizenberg", "08:43"], ["Retreat", "08:52"], ["Wynberg", "09:07"], ["Claremont", "09:13"], ["Salt River", "09:26"], ["Cape Town", "09:38"]]},
+    {"id": "0206-S", "name": "Train 0206", "days": [6], "stops": [["Simon's Town", "08:45"], ["Fish Hoek", "09:05"]]},
+    {"id": "0112-S", "name": "Train 0112", "days": [6], "stops": [["Fish Hoek", "09:15"], ["Muizenberg", "09:23"], ["Retreat", "09:32"], ["Wynberg", "09:47"], ["Claremont", "09:53"], ["Salt River", "10:06"], ["Cape Town", "10:18"]]},
+    {"id": "0208-S", "name": "Train 0208", "days": [6], "stops": [["Simon's Town", "09:45"], ["Fish Hoek", "10:05"]]},
+    {"id": "0114-S", "name": "Train 0114", "days": [6], "stops": [["Fish Hoek", "10:15"], ["Muizenberg", "10:23"], ["Retreat", "10:32"], ["Wynberg", "10:47"], ["Claremont", "10:53"], ["Salt River", "11:06"], ["Cape Town", "11:18"]]},
+    {"id": "0210-S", "name": "Train 0210", "days": [6], "stops": [["Simon's Town", "10:45"], ["Fish Hoek", "11:05"]]},
+    {"id": "0116-S", "name": "Train 0116", "days": [6], "stops": [["Fish Hoek", "11:15"], ["Muizenberg", "11:23"], ["Retreat", "11:32"], ["Wynberg", "11:47"], ["Claremont", "11:53"], ["Salt River", "12:06"], ["Cape Town", "12:18"]]},
+    {"id": "0212-S", "name": "Train 0212", "days": [6], "stops": [["Simon's Town", "11:45"], ["Fish Hoek", "12:05"]]},
+    {"id": "0214-S", "name": "Train 0214", "days": [6], "stops": [["Simon's Town", "12:45"], ["Fish Hoek", "13:05"]]},
+    {"id": "0118-S", "name": "Train 0118", "days": [6], "stops": [["Fish Hoek", "12:15"], ["Muizenberg", "12:23"], ["Retreat", "12:32"], ["Wynberg", "12:47"], ["Claremont", "12:53"], ["Salt River", "13:06"], ["Cape Town", "13:18"]]},
+    {"id": "0122-S", "name": "Train 0122", "days": [6], "stops": [["Fish Hoek", "13:30"], ["Muizenberg", "13:38"], ["Retreat", "13:47"], ["Wynberg", "14:02"], ["Claremont", "14:08"], ["Salt River", "14:21"], ["Cape Town", "14:33"]]},
+    {"id": "0120-S", "name": "Train 0120", "days": [6], "stops": [["Simon's Town", "13:45"], ["Fish Hoek", "14:05"], ["Muizenberg", "14:14"], ["Retreat", "14:23"], ["Wynberg", "14:38"], ["Claremont", "14:44"], ["Salt River", "14:57"], ["Cape Town", "15:08"]]},
+    {"id": "0124-S", "name": "Train 0124", "days": [6], "stops": [["Fish Hoek", "14:45"], ["Muizenberg", "14:53"], ["Retreat", "15:02"], ["Wynberg", "15:17"], ["Claremont", "15:23"], ["Salt River", "15:36"], ["Cape Town", "15:48"]]},
+    {"id": "0126-S", "name": "Train 0126", "days": [6], "stops": [["Simon's Town", "15:43"], ["Fish Hoek", "16:03"], ["Muizenberg", "16:12"], ["Retreat", "16:21"], ["Wynberg", "16:36"], ["Claremont", "16:42"], ["Salt River", "16:55"], ["Cape Town", "17:06"]]},
+    {"id": "0128-S", "name": "Train 0128", "days": [6], "stops": [["Simon's Town", "16:50"], ["Fish Hoek", "17:10"], ["Muizenberg", "17:19"], ["Retreat", "17:28"], ["Wynberg", "17:43"], ["Claremont", "17:49"], ["Salt River", "18:02"], ["Cape Town", "18:13"]]},
+    {"id": "0130-S", "name": "Train 0130", "days": [6], "stops": [["Fish Hoek", "17:40"], ["Muizenberg", "17:48"], ["Retreat", "17:57"], ["Wynberg", "18:12"], ["Claremont", "18:18"], ["Salt River", "18:31"], ["Cape Town", "18:43"]]},
+    {"id": "0101-S", "name": "Train 0101", "days": [6], "stops": [["Cape Town", "05:30"], ["Salt River", "05:40"], ["Claremont", "05:54"], ["Wynberg", "06:00"], ["Retreat", "06:13"], ["Muizenberg", "06:23"], ["Fish Hoek", "06:33"]]},
+    {"id": "0103-S", "name": "Train 0103", "days": [6], "stops": [["Cape Town", "06:00"], ["Salt River", "06:10"], ["Claremont", "06:24"], ["Wynberg", "06:30"], ["Retreat", "06:43"], ["Muizenberg", "06:53"], ["Fish Hoek", "07:03"]]},
+    {"id": "0105-S", "name": "Train 0105", "days": [6], "stops": [["Cape Town", "06:40"], ["Salt River", "06:50"], ["Claremont", "07:04"], ["Wynberg", "07:10"], ["Retreat", "07:23"], ["Muizenberg", "07:33"], ["Fish Hoek", "07:43"]]},
+    {"id": "0107-S", "name": "Train 0107", "days": [6], "stops": [["Cape Town", "07:20"], ["Salt River", "07:30"], ["Claremont", "07:44"], ["Wynberg", "07:50"], ["Retreat", "08:03"], ["Muizenberg", "08:13"], ["Fish Hoek", "08:23"]]},
+    {"id": "0109-S", "name": "Train 0109", "days": [6], "stops": [["Cape Town", "08:00"], ["Salt River", "08:10"], ["Claremont", "08:24"], ["Wynberg", "08:30"], ["Retreat", "08:43"], ["Muizenberg", "08:53"], ["Fish Hoek", "09:03"]]},
+    {"id": "0111-S", "name": "Train 0111", "days": [6], "stops": [["Cape Town", "09:00"], ["Salt River", "09:10"], ["Claremont", "09:24"], ["Wynberg", "09:30"], ["Retreat", "09:43"], ["Muizenberg", "09:53"], ["Fish Hoek", "10:03"]]},
+    {"id": "0113-S", "name": "Train 0113", "days": [6], "stops": [["Cape Town", "10:00"], ["Salt River", "10:10"], ["Claremont", "10:24"], ["Wynberg", "10:30"], ["Retreat", "10:43"], ["Muizenberg", "10:53"], ["Fish Hoek", "11:03"]]},
+    {"id": "0115-S", "name": "Train 0115", "days": [6], "stops": [["Cape Town", "11:00"], ["Salt River", "11:10"], ["Claremont", "11:24"], ["Wynberg", "11:30"], ["Retreat", "11:43"], ["Muizenberg", "11:53"], ["Fish Hoek", "12:03"]]},
+    {"id": "0117-S", "name": "Train 0117", "days": [6], "stops": [["Cape Town", "12:00"], ["Salt River", "12:10"], ["Claremont", "12:24"], ["Wynberg", "12:30"], ["Retreat", "12:43"], ["Muizenberg", "12:53"], ["Fish Hoek", "13:03"]]},
+    {"id": "0119-S", "name": "Train 0119", "days": [6], "stops": [["Cape Town", "13:30"], ["Salt River", "13:40"], ["Claremont", "13:54"], ["Wynberg", "14:00"], ["Retreat", "14:13"], ["Muizenberg", "14:23"], ["Fish Hoek", "14:33"]]},
+    {"id": "0121-S", "name": "Train 0121", "days": [6], "stops": [["Cape Town", "14:10"], ["Salt River", "14:20"], ["Claremont", "14:34"], ["Wynberg", "14:40"], ["Retreat", "14:53"], ["Muizenberg", "15:03"], ["Fish Hoek", "15:13"], ["Simon's Town", "15:33"]]},
+    {"id": "0123-S", "name": "Train 0123", "days": [6], "stops": [["Cape Town", "15:15"], ["Salt River", "15:25"], ["Claremont", "15:39"], ["Wynberg", "15:45"], ["Retreat", "15:58"], ["Muizenberg", "16:08"], ["Fish Hoek", "16:18"], ["Simon's Town", "16:38"]]},
+    {"id": "0125-S", "name": "Train 0125", "days": [6], "stops": [["Cape Town", "16:00"], ["Salt River", "16:10"], ["Claremont", "16:24"], ["Wynberg", "16:30"], ["Retreat", "16:43"], ["Muizenberg", "16:53"], ["Fish Hoek", "17:03"]]},
+    {"id": "0127-S", "name": "Train 0127", "days": [6], "stops": [["Cape Town", "16:25"], ["Salt River", "16:35"], ["Claremont", "16:49"], ["Wynberg", "16:55"], ["Retreat", "17:08"], ["Muizenberg", "17:18"], ["Fish Hoek", "17:28"]]}
+   ]
+  },
+  {
+   "id": "FLATS",
+   "name": "Cape Flats Line",
+   "net": "cape",
+   "color": "2F8F5B",
+   "source": "https://nexttrain.co.za/routes/cape-town-to-retreat.html",
+   "route": ["Cape Town", "Salt River", "Maitland", "Athlone", "Lansdowne", "Ottery", "Heathfield", "Retreat"],
+   "trains": [
+    {"id": "0500-W", "name": "Train 0500", "days": [1, 2, 3, 4, 5], "stops": [["Retreat", "05:13"], ["Heathfield", "05:16"], ["Ottery", "05:22"], ["Lansdowne", "05:27"], ["Athlone", "05:32"], ["Maitland", "05:42"], ["Salt River", "05:46"], ["Cape Town", "05:53"]]},
+    {"id": "0502-W", "name": "Train 0502", "days": [1, 2, 3, 4, 5], "stops": [["Retreat", "05:55"], ["Heathfield", "05:58"], ["Ottery", "06:04"], ["Lansdowne", "06:09"], ["Athlone", "06:14"], ["Maitland", "06:24"], ["Salt River", "06:28"], ["Cape Town", "06:35"]]},
+    {"id": "0504-W", "name": "Train 0504", "days": [1, 2, 3, 4, 5], "stops": [["Heathfield", "06:23"], ["Ottery", "06:29"], ["Lansdowne", "06:34"], ["Athlone", "06:39"], ["Maitland", "06:49"], ["Salt River", "06:53"], ["Cape Town", "07:00"]]},
+    {"id": "0506-W", "name": "Train 0506", "days": [1, 2, 3, 4, 5], "stops": [["Heathfield", "06:45"], ["Ottery", "06:51"], ["Lansdowne", "06:56"], ["Athlone", "07:01"], ["Maitland", "07:11"], ["Salt River", "07:15"], ["Cape Town", "07:22"]]},
+    {"id": "0508-W", "name": "Train 0508", "days": [1, 2, 3, 4, 5], "stops": [["Heathfield", "07:32"], ["Ottery", "07:38"], ["Lansdowne", "07:43"], ["Athlone", "07:48"], ["Maitland", "07:58"], ["Salt River", "08:02"], ["Cape Town", "08:09"]]},
+    {"id": "0510-W", "name": "Train 0510", "days": [1, 2, 3, 4, 5], "stops": [["Heathfield", "08:00"], ["Ottery", "08:06"], ["Lansdowne", "08:11"], ["Athlone", "08:16"], ["Maitland", "08:26"], ["Salt River", "08:30"], ["Cape Town", "08:37"]]},
+    {"id": "0512-W", "name": "Train 0512", "days": [1, 2, 3, 4, 5], "stops": [["Heathfield", "08:25"], ["Ottery", "08:31"], ["Lansdowne", "08:36"], ["Athlone", "08:41"], ["Maitland", "08:51"], ["Salt River", "08:55"], ["Cape Town", "09:02"]]},
+    {"id": "0514-W", "name": "Train 0514", "days": [1, 2, 3, 4, 5], "stops": [["Heathfield", "08:50"], ["Ottery", "08:56"], ["Lansdowne", "09:01"], ["Athlone", "09:06"], ["Maitland", "09:16"], ["Salt River", "09:20"], ["Cape Town", "09:27"]]},
+    {"id": "0516-W", "name": "Train 0516", "days": [1, 2, 3, 4, 5], "stops": [["Heathfield", "09:30"], ["Ottery", "09:36"], ["Lansdowne", "09:41"], ["Athlone", "09:46"], ["Maitland", "09:56"], ["Salt River", "10:00"], ["Cape Town", "10:07"]]},
+    {"id": "0518-W", "name": "Train 0518", "days": [1, 2, 3, 4, 5], "stops": [["Heathfield", "10:00"], ["Ottery", "10:06"], ["Lansdowne", "10:11"], ["Athlone", "10:16"], ["Maitland", "10:26"], ["Salt River", "10:30"], ["Cape Town", "10:37"]]},
+    {"id": "0520-W", "name": "Train 0520", "days": [1, 2, 3, 4, 5], "stops": [["Retreat", "10:40"], ["Heathfield", "10:43"], ["Ottery", "10:49"], ["Lansdowne", "10:54"], ["Athlone", "10:59"], ["Maitland", "11:09"], ["Salt River", "11:13"], ["Cape Town", "11:20"]]},
+    {"id": "0522-W", "name": "Train 0522", "days": [1, 2, 3, 4, 5], "stops": [["Retreat", "11:35"], ["Heathfield", "11:38"], ["Ottery", "11:44"], ["Lansdowne", "11:49"], ["Athlone", "11:54"], ["Maitland", "12:04"], ["Salt River", "12:08"], ["Cape Town", "12:15"]]},
+    {"id": "0524-W", "name": "Train 0524", "days": [1, 2, 3, 4, 5], "stops": [["Retreat", "12:25"], ["Heathfield", "12:28"], ["Ottery", "12:34"], ["Lansdowne", "12:39"], ["Athlone", "12:44"], ["Maitland", "12:54"], ["Salt River", "12:58"], ["Cape Town", "13:05"]]},
+    {"id": "0526-W", "name": "Train 0526", "days": [1, 2, 3, 4, 5], "stops": [["Retreat", "13:45"], ["Heathfield", "13:48"], ["Ottery", "13:54"], ["Lansdowne", "13:59"], ["Athlone", "14:04"], ["Maitland", "14:14"], ["Salt River", "14:18"], ["Cape Town", "14:25"]]},
+    {"id": "0528-W", "name": "Train 0528", "days": [1, 2, 3, 4, 5], "stops": [["Retreat", "14:30"], ["Heathfield", "14:33"], ["Ottery", "14:39"], ["Lansdowne", "14:44"], ["Athlone", "14:49"], ["Maitland", "14:59"], ["Salt River", "15:03"], ["Cape Town", "15:10"]]},
+    {"id": "0530-W", "name": "Train 0530", "days": [1, 2, 3, 4, 5], "stops": [["Heathfield", "15:35"], ["Ottery", "15:41"], ["Lansdowne", "15:46"], ["Athlone", "15:51"], ["Maitland", "16:01"], ["Salt River", "16:05"], ["Cape Town", "16:12"]]},
+    {"id": "0532-W", "name": "Train 0532", "days": [1, 2, 3, 4, 5], "stops": [["Heathfield", "16:05"], ["Ottery", "16:11"], ["Lansdowne", "16:16"], ["Athlone", "16:21"], ["Maitland", "16:31"], ["Salt River", "16:35"], ["Cape Town", "16:42"]]},
+    {"id": "0534-W", "name": "Train 0534", "days": [1, 2, 3, 4, 5], "stops": [["Heathfield", "16:35"], ["Ottery", "16:41"], ["Lansdowne", "16:46"], ["Athlone", "16:51"], ["Maitland", "17:01"], ["Salt River", "17:05"], ["Cape Town", "17:12"]]},
+    {"id": "0536-W", "name": "Train 0536", "days": [1, 2, 3, 4, 5], "stops": [["Heathfield", "17:15"], ["Ottery", "17:21"], ["Lansdowne", "17:26"], ["Athlone", "17:31"], ["Maitland", "17:41"], ["Salt River", "17:45"], ["Cape Town", "17:52"]]},
+    {"id": "0538-W", "name": "Train 0538", "days": [1, 2, 3, 4, 5], "stops": [["Heathfield", "17:35"], ["Ottery", "17:41"], ["Lansdowne", "17:46"], ["Athlone", "17:51"], ["Maitland", "18:01"], ["Salt River", "18:05"], ["Cape Town", "18:12"]]},
+    {"id": "0540-W", "name": "Train 0540", "days": [1, 2, 3, 4, 5], "stops": [["Heathfield", "18:25"], ["Ottery", "18:31"], ["Lansdowne", "18:36"], ["Athlone", "18:41"], ["Maitland", "18:51"], ["Salt River", "18:55"], ["Cape Town", "19:02"]]},
+    {"id": "0501-W", "name": "Train 0501", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "05:00"], ["Salt River", "05:06"], ["Maitland", "05:10"], ["Athlone", "05:21"], ["Lansdowne", "05:25"], ["Ottery", "05:30"], ["Heathfield", "05:38"]]},
+    {"id": "0503-W", "name": "Train 0503", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "05:40"], ["Salt River", "05:46"], ["Maitland", "05:50"], ["Athlone", "06:01"], ["Lansdowne", "06:05"], ["Ottery", "06:10"], ["Heathfield", "06:18"]]},
+    {"id": "0505-W", "name": "Train 0505", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "06:30"], ["Salt River", "06:36"], ["Maitland", "06:40"], ["Athlone", "06:51"], ["Lansdowne", "06:55"], ["Ottery", "07:00"], ["Heathfield", "07:08"]]},
+    {"id": "0507-W", "name": "Train 0507", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "06:48"], ["Salt River", "06:54"], ["Maitland", "06:58"], ["Athlone", "07:09"], ["Lansdowne", "07:13"], ["Ottery", "07:18"], ["Heathfield", "07:26"]]},
+    {"id": "0509-W", "name": "Train 0509", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "07:30"], ["Salt River", "07:36"], ["Maitland", "07:40"], ["Athlone", "07:51"], ["Lansdowne", "07:55"], ["Ottery", "08:00"], ["Heathfield", "08:08"]]},
+    {"id": "0511-W", "name": "Train 0511", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "07:50"], ["Salt River", "07:56"], ["Maitland", "08:00"], ["Athlone", "08:11"], ["Lansdowne", "08:15"], ["Ottery", "08:20"], ["Heathfield", "08:28"]]},
+    {"id": "0513-W", "name": "Train 0513", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "08:35"], ["Salt River", "08:41"], ["Maitland", "08:45"], ["Athlone", "08:56"], ["Lansdowne", "09:00"], ["Ottery", "09:05"], ["Heathfield", "09:13"]]},
+    {"id": "0515-W", "name": "Train 0515", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "09:00"], ["Salt River", "09:06"], ["Maitland", "09:10"], ["Athlone", "09:21"], ["Lansdowne", "09:25"], ["Ottery", "09:30"], ["Heathfield", "09:38"]]},
+    {"id": "0517-W", "name": "Train 0517", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "09:45"], ["Salt River", "09:51"], ["Maitland", "09:55"], ["Athlone", "10:06"], ["Lansdowne", "10:10"], ["Ottery", "10:15"], ["Heathfield", "10:23"], ["Retreat", "10:25"]]},
+    {"id": "0519-W", "name": "Train 0519", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "10:45"], ["Salt River", "10:51"], ["Maitland", "10:55"], ["Athlone", "11:06"], ["Lansdowne", "11:10"], ["Ottery", "11:15"], ["Heathfield", "11:23"], ["Retreat", "11:25"]]},
+    {"id": "0521-W", "name": "Train 0521", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "11:35"], ["Salt River", "11:41"], ["Maitland", "11:45"], ["Athlone", "11:56"], ["Lansdowne", "12:00"], ["Ottery", "12:05"], ["Heathfield", "12:13"], ["Retreat", "12:15"]]},
+    {"id": "0523-W", "name": "Train 0523", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "12:35"], ["Salt River", "12:41"], ["Maitland", "12:45"], ["Athlone", "12:56"], ["Lansdowne", "13:00"], ["Ottery", "13:05"], ["Heathfield", "13:13"], ["Retreat", "13:15"]]},
+    {"id": "0525-W", "name": "Train 0525", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "13:35"], ["Salt River", "13:41"], ["Maitland", "13:45"], ["Athlone", "13:56"], ["Lansdowne", "14:00"], ["Ottery", "14:05"], ["Heathfield", "14:13"], ["Retreat", "14:15"]]},
+    {"id": "0527-W", "name": "Train 0527", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "14:45"], ["Salt River", "14:51"], ["Maitland", "14:55"], ["Athlone", "15:06"], ["Lansdowne", "15:10"], ["Ottery", "15:15"], ["Heathfield", "15:23"], ["Retreat", "15:25"]]},
+    {"id": "0529-W", "name": "Train 0529", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "15:15"], ["Salt River", "15:21"], ["Maitland", "15:25"], ["Athlone", "15:36"], ["Lansdowne", "15:40"], ["Ottery", "15:45"], ["Heathfield", "15:53"]]},
+    {"id": "0531-W", "name": "Train 0531", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "15:45"], ["Salt River", "15:51"], ["Maitland", "15:55"], ["Athlone", "16:06"], ["Lansdowne", "16:10"], ["Ottery", "16:15"], ["Heathfield", "16:23"]]},
+    {"id": "0533-W", "name": "Train 0533", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "16:15"], ["Salt River", "16:21"], ["Maitland", "16:25"], ["Athlone", "16:36"], ["Lansdowne", "16:40"], ["Ottery", "16:45"], ["Heathfield", "16:53"]]},
+    {"id": "0535-W", "name": "Train 0535", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "16:35"], ["Salt River", "16:41"], ["Maitland", "16:45"], ["Athlone", "16:56"], ["Lansdowne", "17:00"], ["Ottery", "17:05"], ["Heathfield", "17:13"]]},
+    {"id": "0537-W", "name": "Train 0537", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "17:05"], ["Salt River", "17:11"], ["Maitland", "17:15"], ["Athlone", "17:26"], ["Lansdowne", "17:30"], ["Ottery", "17:35"], ["Heathfield", "17:43"]]},
+    {"id": "0539-W", "name": "Train 0539", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "17:35"], ["Salt River", "17:41"], ["Maitland", "17:45"], ["Athlone", "17:56"], ["Lansdowne", "18:00"], ["Ottery", "18:05"], ["Heathfield", "18:13"]]},
+    {"id": "0541-W", "name": "Train 0541", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "18:05"], ["Salt River", "18:11"], ["Maitland", "18:15"], ["Athlone", "18:26"], ["Lansdowne", "18:30"], ["Ottery", "18:35"], ["Heathfield", "18:43"], ["Retreat", "18:45"]]},
+    {"id": "0543-W", "name": "Train 0543", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "18:45"], ["Salt River", "18:51"], ["Maitland", "18:55"], ["Athlone", "19:06"], ["Lansdowne", "19:10"], ["Ottery", "19:15"], ["Heathfield", "19:23"], ["Retreat", "19:25"]]},
+    {"id": "0500-S", "name": "Train 0500", "days": [6], "stops": [["Retreat", "05:15"], ["Heathfield", "05:18"], ["Ottery", "05:24"], ["Lansdowne", "05:29"], ["Athlone", "05:34"], ["Maitland", "05:44"], ["Salt River", "05:48"], ["Cape Town", "06:00"]]},
+    {"id": "0502-S", "name": "Train 0502", "days": [6], "stops": [["Retreat", "06:22"], ["Heathfield", "06:25"], ["Ottery", "06:31"], ["Lansdowne", "06:36"], ["Athlone", "06:41"], ["Maitland", "06:51"], ["Salt River", "06:55"], ["Cape Town", "07:07"]]},
+    {"id": "0504-S", "name": "Train 0504", "days": [6], "stops": [["Retreat", "07:40"], ["Heathfield", "07:43"], ["Ottery", "07:49"], ["Lansdowne", "07:54"], ["Athlone", "07:59"], ["Maitland", "08:09"], ["Salt River", "08:13"], ["Cape Town", "08:25"]]},
+    {"id": "0506-S", "name": "Train 0506", "days": [6], "stops": [["Retreat", "08:22"], ["Heathfield", "08:25"], ["Ottery", "08:31"], ["Lansdowne", "08:36"], ["Athlone", "08:41"], ["Maitland", "08:51"], ["Salt River", "08:55"], ["Cape Town", "09:07"]]},
+    {"id": "0508-S", "name": "Train 0508", "days": [6], "stops": [["Retreat", "09:40"], ["Heathfield", "09:43"], ["Ottery", "09:49"], ["Lansdowne", "09:54"], ["Athlone", "09:59"], ["Maitland", "10:09"], ["Salt River", "10:13"], ["Cape Town", "10:25"]]},
+    {"id": "0510-S", "name": "Train 0510", "days": [6], "stops": [["Retreat", "10:40"], ["Heathfield", "10:43"], ["Ottery", "10:49"], ["Lansdowne", "10:54"], ["Athlone", "10:59"], ["Maitland", "11:09"], ["Salt River", "11:13"], ["Cape Town", "11:25"]]},
+    {"id": "0512-S", "name": "Train 0512", "days": [6], "stops": [["Retreat", "11:40"], ["Heathfield", "11:43"], ["Ottery", "11:49"], ["Lansdowne", "11:54"], ["Athlone", "11:59"], ["Maitland", "12:09"], ["Salt River", "12:13"], ["Cape Town", "12:25"]]},
+    {"id": "0514-S", "name": "Train 0514", "days": [6], "stops": [["Retreat", "12:40"], ["Heathfield", "12:43"], ["Ottery", "12:49"], ["Lansdowne", "12:54"], ["Athlone", "12:59"], ["Maitland", "13:09"], ["Salt River", "13:13"], ["Cape Town", "13:25"]]},
+    {"id": "0501-S", "name": "Train 0501", "days": [6], "stops": [["Cape Town", "05:20"], ["Salt River", "05:26"], ["Maitland", "05:30"], ["Athlone", "05:41"], ["Lansdowne", "05:45"], ["Ottery", "05:50"], ["Heathfield", "05:58"], ["Retreat", "06:00"]]},
+    {"id": "0503-S", "name": "Train 0503", "days": [6], "stops": [["Cape Town", "06:25"], ["Salt River", "06:31"], ["Maitland", "06:35"], ["Athlone", "06:46"], ["Lansdowne", "06:50"], ["Ottery", "06:55"], ["Heathfield", "07:03"], ["Retreat", "07:05"]]},
+    {"id": "0505-S", "name": "Train 0505", "days": [6], "stops": [["Cape Town", "07:30"], ["Salt River", "07:36"], ["Maitland", "07:40"], ["Athlone", "07:51"], ["Lansdowne", "07:55"], ["Ottery", "08:00"], ["Heathfield", "08:08"], ["Retreat", "08:10"]]},
+    {"id": "0507-S", "name": "Train 0507", "days": [6], "stops": [["Cape Town", "08:35"], ["Salt River", "08:41"], ["Maitland", "08:45"], ["Athlone", "08:56"], ["Lansdowne", "09:00"], ["Ottery", "09:05"], ["Heathfield", "09:13"], ["Retreat", "09:15"]]},
+    {"id": "0509-S", "name": "Train 0509", "days": [6], "stops": [["Cape Town", "09:35"], ["Salt River", "09:41"], ["Maitland", "09:45"], ["Athlone", "09:56"], ["Lansdowne", "10:00"], ["Ottery", "10:05"], ["Heathfield", "10:13"], ["Retreat", "10:15"]]},
+    {"id": "0511-S", "name": "Train 0511", "days": [6], "stops": [["Cape Town", "10:50"], ["Salt River", "10:56"], ["Maitland", "11:00"], ["Athlone", "11:11"], ["Lansdowne", "11:15"], ["Ottery", "11:20"], ["Heathfield", "11:28"], ["Retreat", "11:30"]]},
+    {"id": "0513-S", "name": "Train 0513", "days": [6], "stops": [["Cape Town", "11:50"], ["Salt River", "11:56"], ["Maitland", "12:00"], ["Athlone", "12:11"], ["Lansdowne", "12:15"], ["Ottery", "12:20"], ["Heathfield", "12:28"], ["Retreat", "12:30"]]},
+    {"id": "0515-S", "name": "Train 0515", "days": [6], "stops": [["Cape Town", "13:15"], ["Salt River", "13:21"], ["Maitland", "13:25"], ["Athlone", "13:36"], ["Lansdowne", "13:40"], ["Ottery", "13:45"], ["Heathfield", "13:53"], ["Retreat", "13:55"]]}
+   ]
+  },
+  {
+   "id": "CHR",
+   "name": "Central Line, Chris Hani",
+   "net": "cape",
+   "color": "E08A1E",
+   "source": "https://nexttrain.co.za/routes/cape-town-to-chris-hani.html",
+   "route": ["Cape Town", "Esplanade", "Ysterplaat", "Mutual", "Langa", "Bonteheuwel", "Nyanga", "Philippi", "Nolungile", "Khayelitsha", "Chris Hani"],
+   "trains": [
+    {"id": "9900-W", "name": "Train 9900", "days": [1, 2, 3, 4, 5], "stops": [["Chris Hani", "04:55"], ["Khayelitsha", "05:02"], ["Nolungile", "05:10"], ["Philippi", "05:22"], ["Nyanga", "05:26"], ["Bonteheuwel", "05:32"], ["Langa", "05:35"], ["Cape Town", "06:10"]]},
+    {"id": "9902-W", "name": "Train 9902", "days": [1, 2, 3, 4, 5], "stops": [["Chris Hani", "06:12"], ["Khayelitsha", "06:19"], ["Nolungile", "06:27"], ["Philippi", "06:39"], ["Nyanga", "06:43"], ["Bonteheuwel", "06:49"], ["Langa", "06:52"], ["Cape Town", "07:27"]]},
+    {"id": "9904-W", "name": "Train 9904", "days": [1, 2, 3, 4, 5], "stops": [["Chris Hani", "07:30"], ["Khayelitsha", "07:37"], ["Nolungile", "07:45"], ["Philippi", "07:57"], ["Nyanga", "08:01"], ["Bonteheuwel", "08:07"], ["Langa", "08:10"], ["Cape Town", "08:40"]]},
+    {"id": "9906-W", "name": "Train 9906", "days": [1, 2, 3, 4, 5], "stops": [["Chris Hani", "08:42"], ["Khayelitsha", "08:49"], ["Nolungile", "08:57"], ["Philippi", "09:09"], ["Nyanga", "09:13"], ["Bonteheuwel", "09:19"], ["Langa", "09:22"], ["Cape Town", "10:02"]]},
+    {"id": "9908-W", "name": "Train 9908", "days": [1, 2, 3, 4, 5], "stops": [["Chris Hani", "10:22"], ["Khayelitsha", "10:29"], ["Nolungile", "10:37"], ["Philippi", "10:49"], ["Nyanga", "10:53"], ["Bonteheuwel", "10:59"], ["Langa", "11:02"], ["Cape Town", "11:38"]]},
+    {"id": "9910-W", "name": "Train 9910", "days": [1, 2, 3, 4, 5], "stops": [["Chris Hani", "11:45"], ["Khayelitsha", "11:52"], ["Nolungile", "12:00"], ["Philippi", "12:12"], ["Nyanga", "12:16"], ["Bonteheuwel", "12:22"], ["Langa", "12:25"], ["Cape Town", "13:00"]]},
+    {"id": "9912-W", "name": "Train 9912", "days": [1, 2, 3, 4, 5], "stops": [["Chris Hani", "13:10"], ["Khayelitsha", "13:17"], ["Nolungile", "13:25"], ["Philippi", "13:37"], ["Nyanga", "13:41"], ["Bonteheuwel", "13:47"], ["Langa", "13:50"], ["Cape Town", "14:25"]]},
+    {"id": "9914-W", "name": "Train 9914", "days": [1, 2, 3, 4, 5], "stops": [["Chris Hani", "15:02"], ["Khayelitsha", "15:09"], ["Nolungile", "15:17"], ["Philippi", "15:29"], ["Nyanga", "15:33"], ["Bonteheuwel", "15:39"], ["Langa", "15:42"], ["Cape Town", "16:17"]]},
+    {"id": "9916-W", "name": "Train 9916", "days": [1, 2, 3, 4, 5], "stops": [["Chris Hani", "16:25"], ["Khayelitsha", "16:32"], ["Nolungile", "16:40"], ["Philippi", "16:52"], ["Nyanga", "16:56"], ["Bonteheuwel", "17:02"], ["Langa", "17:05"], ["Cape Town", "17:40"]]},
+    {"id": "9918-W", "name": "Train 9918", "days": [1, 2, 3, 4, 5], "stops": [["Chris Hani", "17:40"], ["Khayelitsha", "17:47"], ["Nolungile", "17:55"], ["Philippi", "18:07"], ["Nyanga", "18:11"], ["Bonteheuwel", "18:17"], ["Langa", "18:20"], ["Cape Town", "18:55"]]},
+    {"id": "9920-W", "name": "Train 9920", "days": [1, 2, 3, 4, 5], "stops": [["Chris Hani", "19:10"], ["Khayelitsha", "19:17"], ["Nolungile", "19:25"], ["Philippi", "19:37"], ["Nyanga", "19:41"], ["Bonteheuwel", "19:47"], ["Langa", "19:50"], ["Cape Town", "20:25"]]},
+    {"id": "9901-W", "name": "Train 9901", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "04:48"], ["Langa", "05:20"], ["Bonteheuwel", "05:22"], ["Nyanga", "05:29"], ["Philippi", "05:35"], ["Nolungile", "05:47"], ["Khayelitsha", "05:55"], ["Chris Hani", "06:02"]]},
+    {"id": "9903-W", "name": "Train 9903", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "06:05"], ["Langa", "06:37"], ["Bonteheuwel", "06:39"], ["Nyanga", "06:46"], ["Philippi", "06:52"], ["Nolungile", "07:04"], ["Khayelitsha", "07:12"], ["Chris Hani", "07:19"]]},
+    {"id": "9905-W", "name": "Train 9905", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "07:20"], ["Langa", "07:52"], ["Bonteheuwel", "07:54"], ["Nyanga", "08:01"], ["Philippi", "08:07"], ["Nolungile", "08:19"], ["Khayelitsha", "08:27"], ["Chris Hani", "08:31"]]},
+    {"id": "9907-W", "name": "Train 9907", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "09:00"], ["Langa", "09:32"], ["Bonteheuwel", "09:34"], ["Nyanga", "09:41"], ["Philippi", "09:47"], ["Nolungile", "09:59"], ["Khayelitsha", "10:07"], ["Chris Hani", "10:14"]]},
+    {"id": "9909-W", "name": "Train 9909", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "10:20"], ["Langa", "10:52"], ["Bonteheuwel", "10:54"], ["Nyanga", "11:01"], ["Philippi", "11:07"], ["Nolungile", "11:19"], ["Khayelitsha", "11:27"], ["Chris Hani", "11:31"]]},
+    {"id": "9911-W", "name": "Train 9911", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "11:40"], ["Langa", "12:12"], ["Bonteheuwel", "12:14"], ["Nyanga", "12:21"], ["Philippi", "12:27"], ["Nolungile", "12:39"], ["Khayelitsha", "12:47"], ["Chris Hani", "12:54"]]},
+    {"id": "9913-W", "name": "Train 9913", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "13:25"], ["Langa", "13:57"], ["Bonteheuwel", "13:59"], ["Nyanga", "14:06"], ["Philippi", "14:12"], ["Nolungile", "14:24"], ["Khayelitsha", "14:32"], ["Chris Hani", "14:39"]]},
+    {"id": "9915-W", "name": "Train 9915", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "15:00"], ["Langa", "15:32"], ["Bonteheuwel", "15:34"], ["Nyanga", "15:41"], ["Philippi", "15:47"], ["Nolungile", "15:59"], ["Khayelitsha", "16:07"], ["Chris Hani", "16:11"]]},
+    {"id": "9917-W", "name": "Train 9917", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "16:15"], ["Langa", "16:47"], ["Bonteheuwel", "16:49"], ["Nyanga", "16:56"], ["Philippi", "17:02"], ["Nolungile", "17:14"], ["Khayelitsha", "17:22"], ["Chris Hani", "17:29"]]},
+    {"id": "9919-W", "name": "Train 9919", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "17:35"], ["Langa", "18:07"], ["Bonteheuwel", "18:09"], ["Nyanga", "18:16"], ["Philippi", "18:22"], ["Nolungile", "18:34"], ["Khayelitsha", "18:42"], ["Chris Hani", "18:49"]]},
+    {"id": "9921-W", "name": "Train 9921", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "19:15"], ["Langa", "19:47"], ["Bonteheuwel", "19:49"], ["Nyanga", "19:56"], ["Philippi", "19:59"], ["Nolungile", "20:11"], ["Khayelitsha", "20:19"], ["Chris Hani", "20:26"]]},
+    {"id": "9900-S", "name": "Train 9900", "days": [6], "stops": [["Chris Hani", "05:10"], ["Khayelitsha", "05:17"], ["Nolungile", "05:25"], ["Philippi", "05:37"], ["Nyanga", "05:41"], ["Bonteheuwel", "05:46"], ["Langa", "05:49"], ["Cape Town", "06:25"]]},
+    {"id": "9902-S", "name": "Train 9902", "days": [6], "stops": [["Chris Hani", "06:50"], ["Khayelitsha", "06:57"], ["Nolungile", "07:05"], ["Philippi", "07:17"], ["Nyanga", "07:21"], ["Bonteheuwel", "07:27"], ["Langa", "07:30"], ["Cape Town", "08:05"]]},
+    {"id": "9904-S", "name": "Train 9904", "days": [6], "stops": [["Chris Hani", "08:12"], ["Khayelitsha", "08:19"], ["Nolungile", "08:27"], ["Philippi", "08:39"], ["Nyanga", "08:43"], ["Bonteheuwel", "08:49"], ["Langa", "08:52"], ["Cape Town", "09:27"]]},
+    {"id": "9906-S", "name": "Train 9906", "days": [6], "stops": [["Chris Hani", "09:40"], ["Khayelitsha", "09:47"], ["Nolungile", "09:55"], ["Philippi", "10:07"], ["Nyanga", "10:11"], ["Bonteheuwel", "10:17"], ["Langa", "10:20"], ["Cape Town", "10:55"]]},
+    {"id": "9908-S", "name": "Train 9908", "days": [6], "stops": [["Chris Hani", "10:55"], ["Khayelitsha", "11:02"], ["Nolungile", "11:10"], ["Philippi", "11:22"], ["Nyanga", "11:26"], ["Bonteheuwel", "11:32"], ["Langa", "11:35"], ["Cape Town", "12:10"]]},
+    {"id": "9910-S", "name": "Train 9910", "days": [6], "stops": [["Chris Hani", "12:10"], ["Khayelitsha", "12:17"], ["Nolungile", "12:25"], ["Philippi", "12:37"], ["Nyanga", "12:41"], ["Bonteheuwel", "12:47"], ["Langa", "12:50"], ["Cape Town", "13:25"]]},
+    {"id": "9912-S", "name": "Train 9912", "days": [6], "stops": [["Chris Hani", "14:30"], ["Khayelitsha", "14:37"], ["Nolungile", "14:45"], ["Philippi", "14:57"], ["Nyanga", "15:01"], ["Bonteheuwel", "15:07"], ["Langa", "15:10"], ["Cape Town", "15:45"]]},
+    {"id": "9901-S", "name": "Train 9901", "days": [6], "stops": [["Cape Town", "05:30"], ["Langa", "06:02"], ["Bonteheuwel", "06:04"], ["Nyanga", "06:11"], ["Philippi", "06:14"], ["Nolungile", "06:26"], ["Khayelitsha", "06:34"], ["Chris Hani", "06:41"]]},
+    {"id": "9903-S", "name": "Train 9903", "days": [6], "stops": [["Cape Town", "06:50"], ["Langa", "07:22"], ["Bonteheuwel", "07:24"], ["Nyanga", "07:31"], ["Philippi", "07:34"], ["Nolungile", "07:46"], ["Khayelitsha", "07:54"], ["Chris Hani", "08:01"]]},
+    {"id": "9905-S", "name": "Train 9905", "days": [6], "stops": [["Cape Town", "08:15"], ["Langa", "08:47"], ["Bonteheuwel", "08:49"], ["Nyanga", "08:56"], ["Philippi", "08:59"], ["Nolungile", "09:11"], ["Khayelitsha", "09:19"], ["Chris Hani", "09:26"]]},
+    {"id": "9907-S", "name": "Train 9907", "days": [6], "stops": [["Cape Town", "09:30"], ["Langa", "10:02"], ["Bonteheuwel", "10:04"], ["Nyanga", "10:11"], ["Philippi", "10:14"], ["Nolungile", "10:26"], ["Khayelitsha", "10:34"], ["Chris Hani", "10:41"]]},
+    {"id": "9909-S", "name": "Train 9909", "days": [6], "stops": [["Cape Town", "10:50"], ["Langa", "11:22"], ["Bonteheuwel", "11:24"], ["Nyanga", "11:31"], ["Philippi", "11:37"], ["Nolungile", "11:49"], ["Khayelitsha", "11:57"], ["Chris Hani", "12:01"]]},
+    {"id": "9911-S", "name": "Train 9911", "days": [6], "stops": [["Cape Town", "13:10"], ["Langa", "13:42"], ["Bonteheuwel", "13:44"], ["Nyanga", "13:51"], ["Philippi", "13:54"], ["Nolungile", "14:06"], ["Khayelitsha", "14:14"], ["Chris Hani", "14:21"]]},
+    {"id": "9400-W", "name": "Train 9400", "days": [1, 2, 3, 4, 5], "stops": [["Nolungile", "04:40"], ["Philippi", "04:52"], ["Nyanga", "04:56"], ["Bonteheuwel", "05:02"], ["Langa", "05:05"], ["Cape Town", "05:40"]]},
+    {"id": "9402-W", "name": "Train 9402", "days": [1, 2, 3, 4, 5], "stops": [["Nolungile", "05:25"], ["Philippi", "05:37"], ["Nyanga", "05:41"], ["Bonteheuwel", "05:47"], ["Langa", "05:50"], ["Cape Town", "06:25"]]},
+    {"id": "9420-W", "name": "Train 9420", "days": [1, 2, 3, 4, 5], "stops": [["Nolungile", "06:11"], ["Philippi", "06:23"], ["Nyanga", "06:27"], ["Bonteheuwel", "06:33"], ["Langa", "06:36"], ["Cape Town", "07:11"]]},
+    {"id": "9404-W", "name": "Train 9404", "days": [1, 2, 3, 4, 5], "stops": [["Nolungile", "07:13"], ["Philippi", "07:25"], ["Nyanga", "07:29"], ["Bonteheuwel", "07:35"], ["Langa", "07:38"], ["Cape Town", "08:13"]]},
+    {"id": "9406-W", "name": "Train 9406", "days": [1, 2, 3, 4, 5], "stops": [["Nolungile", "08:20"], ["Philippi", "08:32"], ["Nyanga", "08:36"], ["Bonteheuwel", "08:42"], ["Langa", "08:45"], ["Cape Town", "09:20"]]},
+    {"id": "9408-W", "name": "Train 9408", "days": [1, 2, 3, 4, 5], "stops": [["Nolungile", "09:32"], ["Philippi", "09:44"], ["Nyanga", "09:48"], ["Bonteheuwel", "09:54"], ["Langa", "09:57"], ["Cape Town", "10:32"]]},
+    {"id": "9410-W", "name": "Train 9410", "days": [1, 2, 3, 4, 5], "stops": [["Nolungile", "13:05"], ["Philippi", "13:17"], ["Nyanga", "13:21"], ["Bonteheuwel", "13:27"], ["Langa", "13:30"], ["Cape Town", "14:05"]]},
+    {"id": "9412-W", "name": "Train 9412", "days": [1, 2, 3, 4, 5], "stops": [["Nolungile", "15:20"], ["Philippi", "15:32"], ["Nyanga", "15:36"], ["Bonteheuwel", "15:42"], ["Langa", "15:45"], ["Cape Town", "16:20"]]},
+    {"id": "9414-W", "name": "Train 9414", "days": [1, 2, 3, 4, 5], "stops": [["Nolungile", "17:00"], ["Philippi", "17:12"], ["Nyanga", "17:16"], ["Bonteheuwel", "17:22"], ["Langa", "17:25"], ["Cape Town", "18:00"]]},
+    {"id": "9416-W", "name": "Train 9416", "days": [1, 2, 3, 4, 5], "stops": [["Nolungile", "18:32"], ["Philippi", "18:44"], ["Nyanga", "18:48"], ["Bonteheuwel", "18:54"], ["Langa", "18:57"], ["Cape Town", "19:32"]]},
+    {"id": "9703-W", "name": "Train 9703", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "03:35"], ["Langa", "04:07"], ["Bonteheuwel", "04:09"], ["Nyanga", "04:16"], ["Philippi", "04:22"], ["Nolungile", "04:31"]]},
+    {"id": "9401-W", "name": "Train 9401", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "05:50"], ["Langa", "06:22"], ["Bonteheuwel", "06:24"], ["Nyanga", "06:31"], ["Philippi", "06:37"], ["Nolungile", "06:49"]]},
+    {"id": "9403-W", "name": "Train 9403", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "07:05"], ["Langa", "07:37"], ["Bonteheuwel", "07:39"], ["Nyanga", "07:46"], ["Philippi", "07:52"], ["Nolungile", "08:04"]]},
+    {"id": "9405-W", "name": "Train 9405", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "08:23"], ["Langa", "08:55"], ["Bonteheuwel", "08:57"], ["Nyanga", "09:04"], ["Philippi", "09:10"], ["Nolungile", "09:22"]]},
+    {"id": "9407-W", "name": "Train 9407", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "11:55"], ["Langa", "12:27"], ["Bonteheuwel", "12:29"], ["Nyanga", "12:36"], ["Philippi", "12:42"], ["Nolungile", "12:54"]]},
+    {"id": "9409-W", "name": "Train 9409", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "14:10"], ["Langa", "14:42"], ["Bonteheuwel", "14:44"], ["Nyanga", "14:51"], ["Philippi", "14:54"], ["Nolungile", "15:10"]]},
+    {"id": "9411-W", "name": "Train 9411", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "15:35"], ["Langa", "16:07"], ["Bonteheuwel", "16:09"], ["Nyanga", "16:16"], ["Philippi", "16:22"], ["Nolungile", "16:34"]]},
+    {"id": "9413-W", "name": "Train 9413", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "17:23"], ["Langa", "17:55"], ["Bonteheuwel", "17:57"], ["Nyanga", "18:04"], ["Philippi", "18:10"], ["Nolungile", "18:22"]]},
+    {"id": "9415-W", "name": "Train 9415", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "18:10"], ["Langa", "18:42"], ["Bonteheuwel", "18:44"], ["Nyanga", "18:51"], ["Philippi", "18:57"], ["Nolungile", "19:10"]]},
+    {"id": "9400-S", "name": "Train 9400", "days": [6], "stops": [["Nolungile", "04:40"], ["Philippi", "04:52"], ["Nyanga", "04:56"], ["Bonteheuwel", "05:02"], ["Langa", "05:05"], ["Cape Town", "05:40"]]},
+    {"id": "9402-S", "name": "Train 9402", "days": [6], "stops": [["Nolungile", "06:12"], ["Philippi", "06:24"], ["Nyanga", "06:28"], ["Bonteheuwel", "06:34"], ["Langa", "06:37"], ["Cape Town", "07:12"]]},
+    {"id": "9404-S", "name": "Train 9404", "days": [6], "stops": [["Nolungile", "07:35"], ["Philippi", "07:47"], ["Nyanga", "07:51"], ["Bonteheuwel", "07:57"], ["Langa", "08:00"], ["Cape Town", "08:35"]]},
+    {"id": "9406-S", "name": "Train 9406", "days": [6], "stops": [["Nolungile", "08:55"], ["Philippi", "09:07"], ["Nyanga", "09:11"], ["Bonteheuwel", "09:17"], ["Langa", "09:20"], ["Cape Town", "09:56"]]},
+    {"id": "9408-S", "name": "Train 9408", "days": [6], "stops": [["Nolungile", "13:05"], ["Philippi", "13:17"], ["Nyanga", "13:21"], ["Bonteheuwel", "13:27"], ["Langa", "13:30"], ["Cape Town", "14:05"]]},
+    {"id": "9401-S", "name": "Train 9401", "days": [6], "stops": [["Cape Town", "05:02"], ["Langa", "05:34"], ["Bonteheuwel", "05:36"], ["Nyanga", "05:43"], ["Philippi", "05:46"], ["Nolungile", "05:58"]]},
+    {"id": "9403-S", "name": "Train 9403", "days": [6], "stops": [["Cape Town", "06:20"], ["Langa", "06:52"], ["Bonteheuwel", "06:54"], ["Nyanga", "07:01"], ["Philippi", "07:04"], ["Nolungile", "07:16"]]},
+    {"id": "9405-S", "name": "Train 9405", "days": [6], "stops": [["Cape Town", "07:45"], ["Langa", "08:17"], ["Bonteheuwel", "08:19"], ["Nyanga", "08:26"], ["Philippi", "08:29"], ["Nolungile", "08:41"]]},
+    {"id": "9407-S", "name": "Train 9407", "days": [6], "stops": [["Cape Town", "12:00"], ["Langa", "12:32"], ["Bonteheuwel", "12:34"], ["Nyanga", "12:41"], ["Philippi", "12:44"], ["Nolungile", "12:56"]]}
+   ]
+  },
+  {
+   "id": "NOL-S",
+   "name": "Central Line, Nolungile",
+   "net": "cape",
+   "color": "E08A1E",
+   "source": "https://nexttrain.co.za/routes/cape-town-to-nolungile.html",
+   "route": ["Cape Town", "Salt River", "Langa", "Bonteheuwel", "Nyanga", "Philippi", "Nolungile"],
+   "trains": [
+    {"id": "9301-W", "name": "Train 9301", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "05:12"], ["Langa", "05:34"], ["Bonteheuwel", "05:36"], ["Nyanga", "05:43"], ["Philippi", "05:49"], ["Nolungile", "06:01"]]}
+   ]
+  },
+  {
+   "id": "KAP",
+   "name": "Central Line, Kapteinsklip",
+   "net": "cape",
+   "color": "D9A514",
+   "source": "https://nexttrain.co.za/routes/cape-town-to-kapteinsklip.html",
+   "route": ["Cape Town", "Salt River", "Langa", "Bonteheuwel", "Nyanga", "Philippi", "Mitchells Plain", "Kapteinsklip"],
+   "trains": [
+    {"id": "9500-W", "name": "Train 9500", "days": [1, 2, 3, 4, 5], "stops": [["Kapteinsklip", "04:40"], ["Mitchells Plain", "04:48"], ["Philippi", "05:00"], ["Nyanga", "05:04"], ["Bonteheuwel", "05:10"], ["Langa", "05:13"], ["Salt River", "05:27"], ["Cape Town", "05:38"]]},
+    {"id": "9502-W", "name": "Train 9502", "days": [1, 2, 3, 4, 5], "stops": [["Kapteinsklip", "05:55"], ["Mitchells Plain", "06:03"], ["Philippi", "06:15"], ["Nyanga", "06:19"], ["Bonteheuwel", "06:25"], ["Langa", "06:28"], ["Salt River", "06:42"], ["Cape Town", "06:53"]]},
+    {"id": "9504-W", "name": "Train 9504", "days": [1, 2, 3, 4, 5], "stops": [["Kapteinsklip", "07:10"], ["Mitchells Plain", "07:18"], ["Philippi", "07:30"], ["Nyanga", "07:34"], ["Bonteheuwel", "07:40"], ["Langa", "07:43"], ["Salt River", "07:57"], ["Cape Town", "08:08"]]},
+    {"id": "9506-W", "name": "Train 9506", "days": [1, 2, 3, 4, 5], "stops": [["Kapteinsklip", "08:20"], ["Mitchells Plain", "08:28"], ["Philippi", "08:40"], ["Nyanga", "08:44"], ["Bonteheuwel", "08:50"], ["Langa", "08:53"], ["Salt River", "09:07"], ["Cape Town", "09:18"]]},
+    {"id": "9508-W", "name": "Train 9508", "days": [1, 2, 3, 4, 5], "stops": [["Philippi", "09:50"], ["Nyanga", "09:54"], ["Bonteheuwel", "10:00"], ["Langa", "10:03"], ["Salt River", "10:17"], ["Cape Town", "10:28"]]},
+    {"id": "9510-W", "name": "Train 9510", "days": [1, 2, 3, 4, 5], "stops": [["Kapteinsklip", "10:50"], ["Mitchells Plain", "10:58"], ["Philippi", "11:10"], ["Nyanga", "11:14"], ["Bonteheuwel", "11:20"], ["Langa", "11:23"], ["Salt River", "11:37"], ["Cape Town", "11:48"]]},
+    {"id": "9512-W", "name": "Train 9512", "days": [1, 2, 3, 4, 5], "stops": [["Kapteinsklip", "13:20"], ["Mitchells Plain", "13:28"], ["Philippi", "13:40"], ["Nyanga", "13:44"], ["Bonteheuwel", "13:50"], ["Langa", "13:53"], ["Salt River", "14:07"], ["Cape Town", "14:18"]]},
+    {"id": "9514-W", "name": "Train 9514", "days": [1, 2, 3, 4, 5], "stops": [["Kapteinsklip", "15:35"], ["Mitchells Plain", "15:43"], ["Philippi", "15:55"], ["Nyanga", "15:59"], ["Bonteheuwel", "16:05"], ["Langa", "16:08"], ["Salt River", "16:22"], ["Cape Town", "16:33"]]},
+    {"id": "9516-W", "name": "Train 9516", "days": [1, 2, 3, 4, 5], "stops": [["Kapteinsklip", "16:47"], ["Mitchells Plain", "16:55"], ["Philippi", "17:07"], ["Nyanga", "17:11"], ["Bonteheuwel", "17:17"], ["Langa", "17:20"], ["Salt River", "17:34"], ["Cape Town", "17:45"]]},
+    {"id": "9518-W", "name": "Train 9518", "days": [1, 2, 3, 4, 5], "stops": [["Kapteinsklip", "18:03"], ["Mitchells Plain", "18:11"], ["Philippi", "18:23"], ["Nyanga", "18:27"], ["Bonteheuwel", "18:33"], ["Langa", "18:36"], ["Salt River", "18:50"], ["Cape Town", "19:01"]]},
+    {"id": "9520-W", "name": "Train 9520", "days": [1, 2, 3, 4, 5], "stops": [["Kapteinsklip", "19:05"], ["Mitchells Plain", "19:13"], ["Philippi", "19:25"], ["Nyanga", "19:29"], ["Bonteheuwel", "19:35"], ["Langa", "19:38"], ["Salt River", "19:52"], ["Cape Town", "20:03"]]},
+    {"id": "9522-W", "name": "Train 9522", "days": [1, 2, 3, 4, 5], "stops": [["Kapteinsklip", "19:55"], ["Mitchells Plain", "19:58"], ["Philippi", "20:05"], ["Nyanga", "20:09"], ["Bonteheuwel", "20:15"], ["Langa", "20:18"], ["Salt River", "20:32"], ["Cape Town", "20:43"]]},
+    {"id": "9501-W", "name": "Train 9501", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "04:40"], ["Salt River", "04:46"], ["Langa", "05:02"], ["Bonteheuwel", "05:04"], ["Nyanga", "05:11"], ["Philippi", "05:17"], ["Mitchells Plain", "05:32"], ["Kapteinsklip", "05:37"]]},
+    {"id": "9503-W", "name": "Train 9503", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "05:55"], ["Salt River", "06:01"], ["Langa", "06:17"], ["Bonteheuwel", "06:19"], ["Nyanga", "06:26"], ["Philippi", "06:32"], ["Mitchells Plain", "06:47"], ["Kapteinsklip", "06:52"]]},
+    {"id": "9505-W", "name": "Train 9505", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "07:12"], ["Salt River", "07:18"], ["Langa", "07:34"], ["Bonteheuwel", "07:36"], ["Nyanga", "07:43"], ["Philippi", "07:49"], ["Mitchells Plain", "08:04"], ["Kapteinsklip", "08:09"]]},
+    {"id": "9507-W", "name": "Train 9507", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "08:20"], ["Salt River", "08:26"], ["Langa", "08:42"], ["Bonteheuwel", "08:44"], ["Nyanga", "08:51"], ["Philippi", "08:57"], ["Mitchells Plain", "09:12"], ["Kapteinsklip", "09:17"]]},
+    {"id": "9509-W", "name": "Train 9509", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "09:25"], ["Salt River", "09:31"], ["Langa", "09:47"], ["Bonteheuwel", "09:49"], ["Nyanga", "09:56"], ["Philippi", "10:02"], ["Mitchells Plain", "10:17"], ["Kapteinsklip", "10:22"]]},
+    {"id": "9511-W", "name": "Train 9511", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "12:10"], ["Salt River", "12:16"], ["Langa", "12:32"], ["Bonteheuwel", "12:34"], ["Nyanga", "12:41"], ["Philippi", "12:47"], ["Mitchells Plain", "13:02"], ["Kapteinsklip", "13:07"]]},
+    {"id": "9513-W", "name": "Train 9513", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "14:28"], ["Salt River", "14:34"], ["Langa", "14:50"], ["Bonteheuwel", "14:52"], ["Nyanga", "14:59"], ["Philippi", "15:05"], ["Mitchells Plain", "15:20"], ["Kapteinsklip", "15:25"]]},
+    {"id": "9515-W", "name": "Train 9515", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "15:30"], ["Salt River", "15:36"], ["Langa", "15:52"], ["Bonteheuwel", "15:54"], ["Nyanga", "16:01"], ["Philippi", "16:07"], ["Mitchells Plain", "16:22"], ["Kapteinsklip", "16:27"]]},
+    {"id": "9517-W", "name": "Train 9517", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "16:50"], ["Salt River", "16:56"], ["Langa", "17:12"], ["Bonteheuwel", "17:14"], ["Nyanga", "17:21"], ["Philippi", "17:27"], ["Mitchells Plain", "17:42"], ["Kapteinsklip", "17:47"]]},
+    {"id": "9519-W", "name": "Train 9519", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "17:55"], ["Salt River", "18:01"], ["Langa", "18:17"], ["Bonteheuwel", "18:19"], ["Nyanga", "18:26"], ["Philippi", "18:32"], ["Mitchells Plain", "18:47"], ["Kapteinsklip", "18:52"]]},
+    {"id": "9521-W", "name": "Train 9521", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "19:13"], ["Salt River", "19:19"], ["Langa", "19:35"], ["Bonteheuwel", "19:37"], ["Nyanga", "19:44"], ["Philippi", "19:50"], ["Mitchells Plain", "20:05"], ["Kapteinsklip", "20:10"]]},
+    {"id": "9500-S", "name": "Train 9500", "days": [6], "stops": [["Kapteinsklip", "04:45"], ["Mitchells Plain", "04:53"], ["Philippi", "05:05"], ["Nyanga", "05:09"], ["Bonteheuwel", "05:15"], ["Langa", "05:18"], ["Salt River", "05:32"], ["Cape Town", "05:43"]]},
+    {"id": "9502-S", "name": "Train 9502", "days": [6], "stops": [["Kapteinsklip", "06:37"], ["Mitchells Plain", "06:45"], ["Philippi", "06:57"], ["Nyanga", "07:01"], ["Bonteheuwel", "07:07"], ["Langa", "07:10"], ["Salt River", "07:24"], ["Cape Town", "07:35"]]},
+    {"id": "9504-S", "name": "Train 9504", "days": [6], "stops": [["Kapteinsklip", "07:45"], ["Mitchells Plain", "07:53"], ["Philippi", "08:05"], ["Nyanga", "08:09"], ["Bonteheuwel", "08:15"], ["Langa", "08:18"], ["Salt River", "08:32"], ["Cape Town", "08:43"]]},
+    {"id": "9506-S", "name": "Train 9506", "days": [6], "stops": [["Kapteinsklip", "09:00"], ["Mitchells Plain", "09:08"], ["Philippi", "09:20"], ["Nyanga", "09:24"], ["Bonteheuwel", "09:30"], ["Langa", "09:33"], ["Salt River", "09:47"], ["Cape Town", "09:58"]]},
+    {"id": "9508-S", "name": "Train 9508", "days": [6], "stops": [["Kapteinsklip", "10:17"], ["Mitchells Plain", "10:25"], ["Philippi", "10:37"], ["Nyanga", "10:41"], ["Bonteheuwel", "10:47"], ["Langa", "10:50"], ["Salt River", "11:04"], ["Cape Town", "11:15"]]},
+    {"id": "9510-S", "name": "Train 9510", "days": [6], "stops": [["Kapteinsklip", "11:40"], ["Mitchells Plain", "11:48"], ["Philippi", "12:00"], ["Nyanga", "12:04"], ["Bonteheuwel", "12:10"], ["Langa", "12:13"], ["Salt River", "12:27"], ["Cape Town", "12:38"]]},
+    {"id": "9512-S", "name": "Train 9512", "days": [6], "stops": [["Kapteinsklip", "12:40"], ["Mitchells Plain", "12:48"], ["Philippi", "13:00"], ["Nyanga", "13:04"], ["Bonteheuwel", "13:10"], ["Langa", "13:13"], ["Salt River", "13:27"], ["Cape Town", "13:38"]]},
+    {"id": "9514-S", "name": "Train 9514", "days": [6], "stops": [["Kapteinsklip", "14:05"], ["Mitchells Plain", "14:13"], ["Philippi", "14:25"], ["Nyanga", "14:29"], ["Bonteheuwel", "14:35"], ["Langa", "14:38"], ["Salt River", "14:52"], ["Cape Town", "15:03"]]},
+    {"id": "9501-S", "name": "Train 9501", "days": [6], "stops": [["Cape Town", "05:30"], ["Salt River", "05:36"], ["Langa", "05:52"], ["Bonteheuwel", "05:54"], ["Nyanga", "06:01"], ["Philippi", "06:07"], ["Mitchells Plain", "06:22"], ["Kapteinsklip", "06:27"]]},
+    {"id": "9503-S", "name": "Train 9503", "days": [6], "stops": [["Cape Town", "06:35"], ["Salt River", "06:41"], ["Langa", "06:57"], ["Bonteheuwel", "06:59"], ["Nyanga", "07:06"], ["Philippi", "07:12"], ["Mitchells Plain", "07:27"], ["Kapteinsklip", "07:32"]]},
+    {"id": "9505-S", "name": "Train 9505", "days": [6], "stops": [["Cape Town", "07:45"], ["Salt River", "07:51"], ["Langa", "08:07"], ["Bonteheuwel", "08:09"], ["Nyanga", "08:16"], ["Philippi", "08:22"], ["Mitchells Plain", "08:37"], ["Kapteinsklip", "08:42"]]},
+    {"id": "9507-S", "name": "Train 9507", "days": [6], "stops": [["Cape Town", "09:10"], ["Salt River", "09:16"], ["Langa", "09:32"], ["Bonteheuwel", "09:34"], ["Nyanga", "09:41"], ["Philippi", "09:47"], ["Mitchells Plain", "10:02"], ["Kapteinsklip", "10:07"]]},
+    {"id": "9509-S", "name": "Train 9509", "days": [6], "stops": [["Cape Town", "10:20"], ["Salt River", "10:26"], ["Langa", "10:42"], ["Bonteheuwel", "10:44"], ["Nyanga", "10:51"], ["Philippi", "10:57"], ["Mitchells Plain", "11:12"], ["Kapteinsklip", "11:17"]]},
+    {"id": "9511-S", "name": "Train 9511", "days": [6], "stops": [["Cape Town", "11:30"], ["Salt River", "11:36"], ["Langa", "11:52"], ["Bonteheuwel", "11:54"], ["Nyanga", "12:01"], ["Philippi", "12:07"], ["Mitchells Plain", "12:22"], ["Kapteinsklip", "12:27"]]},
+    {"id": "9513-S", "name": "Train 9513", "days": [6], "stops": [["Cape Town", "12:55"], ["Salt River", "13:01"], ["Langa", "13:17"], ["Bonteheuwel", "13:19"], ["Nyanga", "13:26"], ["Philippi", "13:32"], ["Mitchells Plain", "13:47"], ["Kapteinsklip", "13:52"]]}
+   ]
+  },
+  {
+   "id": "STR",
+   "name": "Northern Line, Strand",
+   "net": "cape",
+   "color": "2B63B0",
+   "source": "https://nexttrain.co.za/routes/cape-town-to-strand.html",
+   "route": ["Cape Town", "Salt River", "Maitland", "Goodwood", "Bellville", "Kuils River", "Eerste River", "Somerset West", "Strand"],
+   "trains": [
+    {"id": "3202-W", "name": "Train 3202", "days": [1, 2, 3, 4, 5], "stops": [["Strand", "05:55"], ["Somerset West", "06:06"], ["Eerste River", "06:21"], ["Kuils River", "06:37"], ["Bellville", "06:47"], ["Goodwood", "07:05"], ["Maitland", "07:17"], ["Salt River", "07:22"], ["Cape Town", "07:27"]]},
+    {"id": "3204-W", "name": "Train 3204", "days": [1, 2, 3, 4, 5], "stops": [["Strand", "06:23"], ["Somerset West", "06:34"], ["Eerste River", "06:49"], ["Kuils River", "07:05"], ["Bellville", "07:20"], ["Goodwood", "07:33"], ["Maitland", "07:45"], ["Salt River", "07:50"], ["Cape Town", "07:55"]]},
+    {"id": "3208-W", "name": "Train 3208", "days": [1, 2, 3, 4, 5], "stops": [["Strand", "08:55"], ["Somerset West", "09:06"], ["Eerste River", "09:21"], ["Kuils River", "09:37"], ["Bellville", "09:44"]]},
+    {"id": "3210-W", "name": "Train 3210", "days": [1, 2, 3, 4, 5], "stops": [["Strand", "10:10"], ["Somerset West", "10:21"], ["Eerste River", "10:36"], ["Kuils River", "10:52"], ["Bellville", "11:01"]]},
+    {"id": "3212-W", "name": "Train 3212", "days": [1, 2, 3, 4, 5], "stops": [["Strand", "11:15"], ["Somerset West", "11:26"], ["Eerste River", "11:41"], ["Kuils River", "11:57"], ["Bellville", "12:07"], ["Goodwood", "12:25"], ["Maitland", "12:37"], ["Salt River", "12:42"], ["Cape Town", "12:47"]]},
+    {"id": "3214-W", "name": "Train 3214", "days": [1, 2, 3, 4, 5], "stops": [["Strand", "12:35"], ["Somerset West", "12:46"], ["Eerste River", "13:01"], ["Kuils River", "13:17"], ["Bellville", "13:27"], ["Goodwood", "13:45"], ["Maitland", "13:57"], ["Salt River", "14:02"], ["Cape Town", "14:07"]]},
+    {"id": "3216-W", "name": "Train 3216", "days": [1, 2, 3, 4, 5], "stops": [["Strand", "13:40"], ["Somerset West", "13:51"], ["Eerste River", "14:06"], ["Kuils River", "14:22"], ["Bellville", "14:32"], ["Goodwood", "14:50"], ["Maitland", "15:02"], ["Salt River", "15:07"], ["Cape Town", "15:12"]]},
+    {"id": "3218-W", "name": "Train 3218", "days": [1, 2, 3, 4, 5], "stops": [["Strand", "15:20"], ["Somerset West", "15:31"], ["Eerste River", "15:46"], ["Kuils River", "16:02"], ["Bellville", "16:12"], ["Goodwood", "16:30"], ["Maitland", "16:42"], ["Salt River", "16:47"], ["Cape Town", "16:52"]]},
+    {"id": "3220-W", "name": "Train 3220", "days": [1, 2, 3, 4, 5], "stops": [["Strand", "16:30"], ["Somerset West", "16:41"], ["Eerste River", "16:56"], ["Kuils River", "17:12"], ["Bellville", "17:22"], ["Goodwood", "17:40"], ["Maitland", "17:52"], ["Salt River", "17:57"], ["Cape Town", "18:02"]]},
+    {"id": "3222-W", "name": "Train 3222", "days": [1, 2, 3, 4, 5], "stops": [["Strand", "17:55"], ["Somerset West", "18:06"], ["Eerste River", "18:21"], ["Kuils River", "18:37"], ["Bellville", "18:47"], ["Goodwood", "19:05"], ["Maitland", "19:17"], ["Salt River", "19:22"], ["Cape Town", "19:27"]]},
+    {"id": "3201-W", "name": "Train 3201", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "05:55"], ["Salt River", "06:00"], ["Maitland", "06:05"], ["Goodwood", "06:17"], ["Bellville", "06:36"], ["Kuils River", "06:45"], ["Eerste River", "07:01"], ["Somerset West", "07:14"], ["Strand", "07:25"]]},
+    {"id": "3205-W", "name": "Train 3205", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "08:25"], ["Salt River", "08:30"], ["Maitland", "08:35"], ["Goodwood", "08:47"], ["Bellville", "09:06"], ["Kuils River", "09:15"], ["Eerste River", "09:31"], ["Somerset West", "09:44"], ["Strand", "09:55"]]},
+    {"id": "3207-W", "name": "Train 3207", "days": [1, 2, 3, 4, 5], "stops": [["Bellville", "10:15"], ["Kuils River", "10:24"], ["Eerste River", "10:40"], ["Somerset West", "10:53"], ["Strand", "11:04"]]},
+    {"id": "3209-W", "name": "Train 3209", "days": [1, 2, 3, 4, 5], "stops": [["Bellville", "11:25"], ["Kuils River", "11:34"], ["Eerste River", "11:50"], ["Somerset West", "12:03"], ["Strand", "12:14"]]},
+    {"id": "3211-W", "name": "Train 3211", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "12:00"], ["Salt River", "12:05"], ["Maitland", "12:10"], ["Goodwood", "12:22"], ["Bellville", "12:41"], ["Kuils River", "12:50"], ["Eerste River", "13:06"], ["Somerset West", "13:19"], ["Strand", "13:30"]]},
+    {"id": "3213-W", "name": "Train 3213", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "13:30"], ["Salt River", "13:35"], ["Maitland", "13:40"], ["Goodwood", "13:52"], ["Bellville", "14:11"], ["Kuils River", "14:20"], ["Eerste River", "14:36"], ["Somerset West", "14:49"], ["Strand", "15:00"]]},
+    {"id": "3217-W", "name": "Train 3217", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "15:55"], ["Salt River", "16:00"], ["Maitland", "16:05"], ["Goodwood", "16:17"], ["Bellville", "16:36"], ["Kuils River", "16:45"], ["Eerste River", "17:01"], ["Somerset West", "17:14"], ["Strand", "17:25"]]},
+    {"id": "3219-W", "name": "Train 3219", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "17:20"], ["Salt River", "17:25"], ["Maitland", "17:30"], ["Goodwood", "17:42"], ["Bellville", "18:01"], ["Kuils River", "18:10"], ["Eerste River", "18:26"], ["Somerset West", "18:39"], ["Strand", "18:50"]]},
+    {"id": "3221-W", "name": "Train 3221", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "18:10"], ["Salt River", "18:15"], ["Maitland", "18:20"], ["Goodwood", "18:32"], ["Bellville", "18:51"], ["Kuils River", "19:00"], ["Eerste River", "19:16"], ["Somerset West", "19:29"], ["Strand", "19:40"]]},
+    {"id": "3200-S", "name": "Train 3200", "days": [6], "stops": [["Strand", "05:15"], ["Somerset West", "05:28"], ["Eerste River", "06:00"]]},
+    {"id": "3202-S", "name": "Train 3202", "days": [6], "stops": [["Strand", "07:10"], ["Somerset West", "07:23"], ["Eerste River", "07:55"]]},
+    {"id": "3204-S", "name": "Train 3204", "days": [6], "stops": [["Strand", "09:10"], ["Somerset West", "09:23"], ["Eerste River", "09:55"]]},
+    {"id": "3206-S", "name": "Train 3206", "days": [6], "stops": [["Strand", "11:10"], ["Somerset West", "11:23"], ["Eerste River", "11:55"]]},
+    {"id": "3208-S", "name": "Train 3208", "days": [6], "stops": [["Strand", "13:00"], ["Somerset West", "13:13"], ["Eerste River", "13:45"]]},
+    {"id": "3210-S", "name": "Train 3210", "days": [6], "stops": [["Strand", "14:50"], ["Somerset West", "15:03"], ["Eerste River", "15:35"], ["Kuils River", "15:57"], ["Bellville", "16:11"], ["Goodwood", "16:29"], ["Maitland", "16:45"], ["Salt River", "16:50"], ["Cape Town", "17:00"]]},
+    {"id": "3201-S", "name": "Train 3201", "days": [6], "stops": [["Eerste River", "06:10"], ["Somerset West", "06:42"], ["Strand", "06:55"]]},
+    {"id": "3203-S", "name": "Train 3203", "days": [6], "stops": [["Eerste River", "08:05"], ["Somerset West", "08:37"], ["Strand", "08:50"]]},
+    {"id": "3205-S", "name": "Train 3205", "days": [6], "stops": [["Eerste River", "10:05"], ["Somerset West", "10:37"], ["Strand", "10:50"]]},
+    {"id": "3207-S", "name": "Train 3207", "days": [6], "stops": [["Eerste River", "12:05"], ["Somerset West", "12:37"], ["Strand", "12:50"]]},
+    {"id": "3209-S", "name": "Train 3209", "days": [6], "stops": [["Eerste River", "13:55"], ["Somerset West", "14:27"], ["Strand", "14:40"]]},
+    {"id": "2300-W", "name": "Train 2300", "days": [1, 2, 3, 4, 5], "stops": [["Eerste River", "04:55"], ["Kuils River", "05:11"], ["Bellville", "05:21"], ["Goodwood", "05:39"], ["Maitland", "05:51"], ["Salt River", "05:56"], ["Cape Town", "06:01"]]},
+    {"id": "2300-S", "name": "Train 2300", "days": [6], "stops": [["Eerste River", "06:12"], ["Kuils River", "06:34"], ["Bellville", "06:48"], ["Goodwood", "07:06"], ["Maitland", "07:22"], ["Salt River", "07:27"], ["Cape Town", "07:37"]]},
+    {"id": "2302-S", "name": "Train 2302", "days": [6], "stops": [["Eerste River", "08:12"], ["Kuils River", "08:34"], ["Bellville", "08:48"], ["Goodwood", "09:06"], ["Maitland", "09:22"], ["Salt River", "09:27"], ["Cape Town", "09:37"]]},
+    {"id": "2304-S", "name": "Train 2304", "days": [6], "stops": [["Eerste River", "10:10"], ["Kuils River", "10:32"], ["Bellville", "10:46"], ["Goodwood", "11:04"], ["Maitland", "11:20"], ["Salt River", "11:25"], ["Cape Town", "11:35"]]},
+    {"id": "2306-S", "name": "Train 2306", "days": [6], "stops": [["Eerste River", "12:10"], ["Kuils River", "12:32"], ["Bellville", "12:46"], ["Goodwood", "13:04"], ["Maitland", "13:20"], ["Salt River", "13:25"], ["Cape Town", "13:35"]]},
+    {"id": "2301-S", "name": "Train 2301", "days": [6], "stops": [["Cape Town", "06:05"], ["Salt River", "06:11"], ["Maitland", "06:17"], ["Goodwood", "06:31"], ["Bellville", "06:56"], ["Kuils River", "07:08"], ["Eerste River", "07:31"]]},
+    {"id": "2303-S", "name": "Train 2303", "days": [6], "stops": [["Cape Town", "08:10"], ["Salt River", "08:16"], ["Maitland", "08:22"], ["Goodwood", "08:36"], ["Bellville", "09:01"], ["Kuils River", "09:13"], ["Eerste River", "09:36"]]},
+    {"id": "2305-S", "name": "Train 2305", "days": [6], "stops": [["Cape Town", "10:20"], ["Salt River", "10:26"], ["Maitland", "10:32"], ["Goodwood", "10:46"], ["Bellville", "11:11"], ["Kuils River", "11:23"], ["Eerste River", "11:46"]]},
+    {"id": "2307-S", "name": "Train 2307", "days": [6], "stops": [["Cape Town", "12:10"], ["Salt River", "12:16"], ["Maitland", "12:22"], ["Goodwood", "12:36"], ["Bellville", "13:01"], ["Kuils River", "13:13"], ["Eerste River", "13:36"]]}
+   ]
+  },
+  {
+   "id": "STR-MV",
+   "name": "Northern Line, Strand via Monte Vista",
+   "net": "cape",
+   "color": "5A8FD0",
+   "source": "https://nexttrain.co.za/routes/cape-town-to-strand.html",
+   "route": ["Cape Town", "Esplanade", "Ysterplaat", "Century City", "Monte Vista", "Bellville", "Kuils River", "Eerste River", "Somerset West", "Strand"],
+   "trains": [
+    {"id": "3200-W", "name": "Train 3200", "days": [1, 2, 3, 4, 5], "stops": [["Strand", "04:55"], ["Somerset West", "05:06"], ["Eerste River", "05:21"], ["Kuils River", "05:37"], ["Bellville", "05:46"], ["Monte Vista", "06:06"], ["Century City", "06:18"], ["Cape Town", "06:42"]]},
+    {"id": "3206-W", "name": "Train 3206", "days": [1, 2, 3, 4, 5], "stops": [["Strand", "07:40"], ["Somerset West", "07:51"], ["Eerste River", "08:06"], ["Kuils River", "08:22"], ["Bellville", "08:31"], ["Monte Vista", "08:51"], ["Century City", "09:03"], ["Cape Town", "09:26"]]},
+    {"id": "3203-W", "name": "Train 3203", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "06:55"], ["Century City", "07:18"], ["Monte Vista", "07:30"], ["Bellville", "07:51"], ["Kuils River", "08:00"], ["Eerste River", "08:16"], ["Somerset West", "08:29"], ["Strand", "08:40"]]},
+    {"id": "3215-W", "name": "Train 3215", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "14:30"], ["Century City", "14:53"], ["Monte Vista", "15:05"], ["Bellville", "15:26"], ["Kuils River", "15:35"], ["Eerste River", "15:51"], ["Somerset West", "16:04"], ["Strand", "16:15"]]},
+    {"id": "2302-W", "name": "Train 2302", "days": [1, 2, 3, 4, 5], "stops": [["Eerste River", "07:30"], ["Kuils River", "07:46"], ["Bellville", "07:56"], ["Monte Vista", "08:16"], ["Century City", "08:28"], ["Cape Town", "08:51"]]},
+    {"id": "2301-W", "name": "Train 2301", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "05:15"], ["Century City", "05:38"], ["Monte Vista", "05:50"], ["Bellville", "06:10"], ["Kuils River", "06:19"], ["Eerste River", "06:35"]]}
+   ]
+  },
+  {
+   "id": "DUT",
+   "name": "Northern Line, Stellenbosch and Du Toit",
+   "net": "cape",
+   "color": "2B63B0",
+   "source": "https://nexttrain.co.za/routes/eerste-river-to-du-toit.html",
+   "route": ["Cape Town", "Salt River", "Maitland", "Goodwood", "Bellville", "Kuils River", "Eerste River", "Stellenbosch", "Du Toit"],
+   "trains": [
+    {"id": "3400-W", "name": "Train 3400", "days": [1, 2, 3, 4, 5], "stops": [["Du Toit", "05:32"], ["Stellenbosch", "05:34"], ["Eerste River", "05:55"], ["Kuils River", "06:11"], ["Bellville", "06:26"], ["Cape Town", "07:06"]]},
+    {"id": "3406-W", "name": "Train 3406", "days": [1, 2, 3, 4, 5], "stops": [["Du Toit", "09:35"], ["Stellenbosch", "09:37"], ["Eerste River", "09:58"], ["Kuils River", "10:14"], ["Bellville", "10:24"], ["Cape Town", "11:04"]]},
+    {"id": "3408-W", "name": "Train 3408", "days": [1, 2, 3, 4, 5], "stops": [["Du Toit", "11:45"], ["Stellenbosch", "11:47"], ["Eerste River", "12:08"], ["Kuils River", "12:24"], ["Bellville", "12:34"], ["Cape Town", "13:14"]]},
+    {"id": "3410-W", "name": "Train 3410", "days": [1, 2, 3, 4, 5], "stops": [["Du Toit", "14:30"], ["Stellenbosch", "14:32"], ["Eerste River", "14:53"], ["Kuils River", "15:09"], ["Bellville", "15:21"], ["Cape Town", "16:01"]]},
+    {"id": "3412-W", "name": "Train 3412", "days": [1, 2, 3, 4, 5], "stops": [["Du Toit", "17:05"], ["Stellenbosch", "17:07"], ["Eerste River", "17:28"], ["Kuils River", "17:44"], ["Bellville", "17:54"], ["Cape Town", "18:34"]]},
+    {"id": "3401-W", "name": "Train 3401", "days": [1, 2, 3, 4, 5], "stops": [["Bellville", "04:30"], ["Kuils River", "04:39"], ["Eerste River", "04:55"], ["Stellenbosch", "05:16"], ["Du Toit", "05:18"]]},
+    {"id": "3403-W", "name": "Train 3403", "days": [1, 2, 3, 4, 5], "stops": [["Bellville", "05:35"], ["Kuils River", "05:44"], ["Eerste River", "06:00"], ["Stellenbosch", "06:21"], ["Du Toit", "06:23"]]},
+    {"id": "3407-W", "name": "Train 3407", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "07:45"], ["Bellville", "08:26"], ["Kuils River", "08:35"], ["Eerste River", "08:51"], ["Stellenbosch", "09:12"], ["Du Toit", "09:14"]]},
+    {"id": "3409-W", "name": "Train 3409", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "09:55"], ["Bellville", "10:36"], ["Kuils River", "10:45"], ["Eerste River", "11:01"], ["Stellenbosch", "11:22"], ["Du Toit", "11:24"]]},
+    {"id": "3411-W", "name": "Train 3411", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "12:30"], ["Bellville", "13:11"], ["Kuils River", "13:20"], ["Eerste River", "13:36"], ["Stellenbosch", "13:57"], ["Du Toit", "13:59"]]},
+    {"id": "3413-W", "name": "Train 3413", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "15:00"], ["Bellville", "15:41"], ["Kuils River", "15:50"], ["Eerste River", "16:06"], ["Stellenbosch", "16:27"], ["Du Toit", "16:29"]]},
+    {"id": "3417-W", "name": "Train 3417", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "17:45"], ["Bellville", "18:26"], ["Kuils River", "18:35"], ["Eerste River", "18:51"], ["Stellenbosch", "19:12"], ["Du Toit", "19:14"]]}
+   ]
+  },
+  {
+   "id": "DUT-MV",
+   "name": "Northern Line, Stellenbosch and Du Toit via Monte Vista",
+   "net": "cape",
+   "color": "5A8FD0",
+   "source": "https://nexttrain.co.za/routes/eerste-river-to-du-toit.html",
+   "route": ["Cape Town", "Esplanade", "Ysterplaat", "Century City", "Monte Vista", "Bellville", "Kuils River", "Eerste River", "Stellenbosch", "Du Toit"],
+   "trains": [
+    {"id": "3402-W", "name": "Train 3402", "days": [1, 2, 3, 4, 5], "stops": [["Du Toit", "06:42"], ["Stellenbosch", "06:44"], ["Eerste River", "07:05"], ["Kuils River", "07:21"], ["Bellville", "07:31"], ["Monte Vista", "07:51"], ["Century City", "08:03"], ["Cape Town", "08:26"]]},
+    {"id": "3404-W", "name": "Train 3404", "days": [1, 2, 3, 4, 5], "stops": [["Du Toit", "08:12"], ["Stellenbosch", "08:14"], ["Eerste River", "08:35"], ["Kuils River", "08:51"], ["Bellville", "09:01"], ["Monte Vista", "09:21"], ["Century City", "09:33"], ["Cape Town", "09:56"]]},
+    {"id": "3414-W", "name": "Train 3414", "days": [1, 2, 3, 4, 5], "stops": [["Du Toit", "18:25"], ["Stellenbosch", "18:27"], ["Eerste River", "18:48"], ["Kuils River", "19:04"], ["Bellville", "19:13"], ["Monte Vista", "19:34"], ["Century City", "19:46"], ["Cape Town", "20:09"]]},
+    {"id": "3405-W", "name": "Train 3405", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "06:15"], ["Century City", "06:38"], ["Monte Vista", "06:50"], ["Bellville", "07:11"], ["Kuils River", "07:20"], ["Eerste River", "07:36"], ["Stellenbosch", "07:57"], ["Du Toit", "07:59"]]},
+    {"id": "3415-W", "name": "Train 3415", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "16:20"], ["Century City", "16:43"], ["Monte Vista", "16:55"], ["Bellville", "17:15"], ["Kuils River", "17:24"], ["Eerste River", "17:40"], ["Stellenbosch", "18:01"], ["Du Toit", "18:03"]]}
+   ]
+  },
+  {
+   "id": "WEL",
+   "name": "Northern Line, Wellington",
+   "net": "cape",
+   "color": "2B63B0",
+   "source": "https://nexttrain.co.za/routes/cape-town-to-wellington.html",
+   "route": ["Cape Town", "Salt River", "Maitland", "Goodwood", "Bellville", "Brackenfell", "Kraaifontein", "Paarl", "Wellington"],
+   "trains": [
+    {"id": "2500-W", "name": "Train 2500", "days": [1, 2, 3, 4, 5], "stops": [["Kraaifontein", "04:30"], ["Brackenfell", "04:40"], ["Bellville", "04:56"], ["Goodwood", "05:14"], ["Maitland", "05:26"], ["Salt River", "05:31"], ["Cape Town", "05:36"]]},
+    {"id": "2506-W", "name": "Train 2506", "days": [1, 2, 3, 4, 5], "stops": [["Kraaifontein", "07:45"], ["Brackenfell", "07:55"], ["Bellville", "08:11"], ["Goodwood", "08:29"], ["Maitland", "08:41"], ["Salt River", "08:46"], ["Cape Town", "08:51"]]},
+    {"id": "2508-W", "name": "Train 2508", "days": [1, 2, 3, 4, 5], "stops": [["Kraaifontein", "09:00"], ["Brackenfell", "09:10"], ["Bellville", "09:26"], ["Goodwood", "09:44"], ["Maitland", "09:56"], ["Salt River", "10:01"], ["Cape Town", "10:06"]]},
+    {"id": "2510-W", "name": "Train 2510", "days": [1, 2, 3, 4, 5], "stops": [["Kraaifontein", "10:25"], ["Brackenfell", "10:35"], ["Bellville", "10:51"], ["Goodwood", "11:09"], ["Maitland", "11:21"], ["Salt River", "11:26"], ["Cape Town", "11:31"]]},
+    {"id": "2512-W", "name": "Train 2512", "days": [1, 2, 3, 4, 5], "stops": [["Kraaifontein", "11:05"], ["Brackenfell", "11:15"], ["Bellville", "11:31"], ["Goodwood", "11:49"], ["Maitland", "12:01"], ["Salt River", "12:06"], ["Cape Town", "12:11"]]},
+    {"id": "2514-W", "name": "Train 2514", "days": [1, 2, 3, 4, 5], "stops": [["Kraaifontein", "12:40"], ["Brackenfell", "12:50"], ["Bellville", "13:06"], ["Goodwood", "13:24"], ["Maitland", "13:36"], ["Salt River", "13:41"], ["Cape Town", "13:46"]]},
+    {"id": "2516-W", "name": "Train 2516", "days": [1, 2, 3, 4, 5], "stops": [["Kraaifontein", "14:30"], ["Brackenfell", "14:40"], ["Bellville", "14:55"], ["Goodwood", "15:14"], ["Maitland", "15:26"], ["Salt River", "15:31"], ["Cape Town", "15:36"]]},
+    {"id": "2520-W", "name": "Train 2520", "days": [1, 2, 3, 4, 5], "stops": [["Kraaifontein", "16:10"], ["Brackenfell", "16:20"], ["Bellville", "16:36"], ["Goodwood", "16:54"], ["Maitland", "17:06"], ["Salt River", "17:11"], ["Cape Town", "17:16"]]},
+    {"id": "2501-W", "name": "Train 2501", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "04:45"], ["Salt River", "04:50"], ["Maitland", "04:55"], ["Goodwood", "05:07"], ["Bellville", "05:26"], ["Brackenfell", "05:42"], ["Kraaifontein", "05:51"]]},
+    {"id": "2503-W", "name": "Train 2503", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "06:20"], ["Salt River", "06:25"], ["Maitland", "06:30"], ["Goodwood", "06:42"], ["Bellville", "07:01"], ["Brackenfell", "07:17"], ["Kraaifontein", "07:26"]]},
+    {"id": "2505-W", "name": "Train 2505", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "07:20"], ["Salt River", "07:25"], ["Maitland", "07:30"], ["Goodwood", "07:42"], ["Bellville", "08:01"], ["Brackenfell", "08:17"], ["Kraaifontein", "08:26"]]},
+    {"id": "2507-W", "name": "Train 2507", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "08:55"], ["Salt River", "09:00"], ["Maitland", "09:05"], ["Goodwood", "09:17"], ["Bellville", "09:36"], ["Brackenfell", "09:52"], ["Kraaifontein", "10:01"]]},
+    {"id": "2509-W", "name": "Train 2509", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "09:25"], ["Salt River", "09:30"], ["Maitland", "09:35"], ["Goodwood", "09:47"], ["Bellville", "10:06"], ["Brackenfell", "10:22"], ["Kraaifontein", "10:31"]]},
+    {"id": "2511-W", "name": "Train 2511", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "11:10"], ["Salt River", "11:15"], ["Maitland", "11:20"], ["Goodwood", "11:32"], ["Bellville", "11:51"], ["Brackenfell", "12:07"], ["Kraaifontein", "12:16"]]},
+    {"id": "2513-W", "name": "Train 2513", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "12:55"], ["Salt River", "13:00"], ["Maitland", "13:05"], ["Goodwood", "13:17"], ["Bellville", "13:36"], ["Brackenfell", "13:52"], ["Kraaifontein", "14:01"]]},
+    {"id": "2517-W", "name": "Train 2517", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "14:30"], ["Salt River", "14:35"], ["Maitland", "14:40"], ["Goodwood", "14:52"], ["Bellville", "15:11"], ["Brackenfell", "15:27"], ["Kraaifontein", "15:36"]]},
+    {"id": "2519-W", "name": "Train 2519", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "16:25"], ["Salt River", "16:30"], ["Maitland", "16:35"], ["Goodwood", "16:47"], ["Bellville", "17:06"], ["Brackenfell", "17:22"], ["Kraaifontein", "17:31"]]},
+    {"id": "2521-W", "name": "Train 2521", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "18:45"], ["Salt River", "18:50"], ["Maitland", "18:55"], ["Goodwood", "19:07"], ["Bellville", "19:26"], ["Brackenfell", "19:42"], ["Kraaifontein", "19:51"]]},
+    {"id": "2500-S", "name": "Train 2500", "days": [6], "stops": [["Kraaifontein", "05:25"], ["Brackenfell", "05:35"], ["Bellville", "05:51"], ["Goodwood", "06:09"], ["Maitland", "06:25"], ["Salt River", "06:30"], ["Cape Town", "06:40"]]},
+    {"id": "2502-S", "name": "Train 2502", "days": [6], "stops": [["Kraaifontein", "07:10"], ["Brackenfell", "07:20"], ["Bellville", "07:36"], ["Goodwood", "07:54"], ["Maitland", "08:10"], ["Salt River", "08:15"], ["Cape Town", "08:25"]]},
+    {"id": "2504-S", "name": "Train 2504", "days": [6], "stops": [["Kraaifontein", "09:25"], ["Brackenfell", "09:35"], ["Bellville", "09:36"], ["Goodwood", "09:54"], ["Maitland", "10:10"], ["Salt River", "10:15"], ["Cape Town", "10:25"]]},
+    {"id": "2506-S", "name": "Train 2506", "days": [6], "stops": [["Kraaifontein", "11:10"], ["Brackenfell", "11:20"], ["Bellville", "11:36"], ["Goodwood", "11:54"], ["Maitland", "12:10"], ["Salt River", "12:15"], ["Cape Town", "12:25"]]},
+    {"id": "2501-S", "name": "Train 2501", "days": [6], "stops": [["Cape Town", "05:20"], ["Salt River", "05:26"], ["Maitland", "05:32"], ["Goodwood", "05:46"], ["Bellville", "06:11"], ["Brackenfell", "06:27"], ["Kraaifontein", "06:36"]]},
+    {"id": "2503-S", "name": "Train 2503", "days": [6], "stops": [["Cape Town", "07:00"], ["Salt River", "07:06"], ["Maitland", "07:12"], ["Goodwood", "07:26"], ["Bellville", "07:51"], ["Brackenfell", "08:07"], ["Kraaifontein", "08:16"]]},
+    {"id": "2505-S", "name": "Train 2505", "days": [6], "stops": [["Cape Town", "09:00"], ["Salt River", "09:06"], ["Maitland", "09:12"], ["Goodwood", "09:26"], ["Bellville", "09:51"], ["Brackenfell", "10:07"], ["Kraaifontein", "10:16"]]},
+    {"id": "2507-S", "name": "Train 2507", "days": [6], "stops": [["Cape Town", "11:05"], ["Salt River", "11:11"], ["Maitland", "11:17"], ["Goodwood", "11:31"], ["Bellville", "11:56"], ["Brackenfell", "12:12"], ["Kraaifontein", "12:21"]]},
+    {"id": "3500-W", "name": "Train 3500", "days": [1, 2, 3, 4, 5], "stops": [["Wellington", "04:15"], ["Paarl", "04:56"], ["Kraaifontein", "05:35"], ["Brackenfell", "05:45"], ["Bellville", "06:01"], ["Goodwood", "06:19"], ["Maitland", "06:31"], ["Salt River", "06:36"], ["Cape Town", "06:41"]]},
+    {"id": "3502-W", "name": "Train 3502", "days": [1, 2, 3, 4, 5], "stops": [["Wellington", "06:00"], ["Paarl", "06:41"], ["Kraaifontein", "07:20"], ["Brackenfell", "07:30"], ["Bellville", "07:46"], ["Goodwood", "08:04"], ["Maitland", "08:16"], ["Salt River", "08:21"], ["Cape Town", "08:26"]]},
+    {"id": "3504-W", "name": "Train 3504", "days": [1, 2, 3, 4, 5], "stops": [["Wellington", "07:08"], ["Paarl", "07:41"], ["Kraaifontein", "08:20"], ["Brackenfell", "08:30"], ["Bellville", "08:46"], ["Goodwood", "09:04"], ["Maitland", "09:16"], ["Salt River", "09:21"], ["Cape Town", "09:26"]]},
+    {"id": "3506-W", "name": "Train 3506", "days": [1, 2, 3, 4, 5], "stops": [["Wellington", "08:10"], ["Paarl", "08:51"], ["Kraaifontein", "09:30"], ["Brackenfell", "09:40"], ["Bellville", "09:56"], ["Goodwood", "10:14"], ["Maitland", "10:26"], ["Salt River", "10:31"], ["Cape Town", "10:36"]]},
+    {"id": "3508-W", "name": "Train 3508", "days": [1, 2, 3, 4, 5], "stops": [["Wellington", "10:35"], ["Paarl", "11:16"], ["Kraaifontein", "11:55"], ["Brackenfell", "12:05"], ["Bellville", "12:20"]]},
+    {"id": "3510-W", "name": "Train 3510", "days": [1, 2, 3, 4, 5], "stops": [["Wellington", "14:00"], ["Paarl", "14:41"], ["Kraaifontein", "15:20"], ["Brackenfell", "15:30"], ["Bellville", "15:46"], ["Goodwood", "16:04"], ["Maitland", "16:16"], ["Salt River", "16:21"], ["Cape Town", "16:26"]]},
+    {"id": "3514-W", "name": "Train 3514", "days": [1, 2, 3, 4, 5], "stops": [["Wellington", "16:45"], ["Paarl", "17:26"], ["Kraaifontein", "18:05"], ["Brackenfell", "18:15"], ["Bellville", "18:31"], ["Cape Town", "19:11"]]},
+    {"id": "3516-W", "name": "Train 3516", "days": [1, 2, 3, 4, 5], "stops": [["Wellington", "18:10"], ["Paarl", "18:51"], ["Kraaifontein", "19:30"], ["Brackenfell", "19:40"], ["Bellville", "19:55"]]},
+    {"id": "3501-W", "name": "Train 3501", "days": [1, 2, 3, 4, 5], "stops": [["Bellville", "05:00"], ["Brackenfell", "05:16"], ["Kraaifontein", "05:25"], ["Paarl", "06:04"], ["Wellington", "06:45"]]},
+    {"id": "3503-W", "name": "Train 3503", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "05:20"], ["Salt River", "05:25"], ["Maitland", "05:30"], ["Goodwood", "05:42"], ["Bellville", "06:01"], ["Brackenfell", "06:17"], ["Kraaifontein", "06:26"], ["Paarl", "07:05"], ["Wellington", "07:46"]]},
+    {"id": "3505-W", "name": "Train 3505", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "06:55"], ["Salt River", "07:00"], ["Maitland", "07:05"], ["Goodwood", "07:17"], ["Bellville", "07:36"], ["Brackenfell", "07:52"], ["Kraaifontein", "08:01"], ["Paarl", "08:40"], ["Wellington", "09:21"]]},
+    {"id": "3507-W", "name": "Train 3507", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "10:30"], ["Salt River", "10:35"], ["Maitland", "10:40"], ["Goodwood", "10:52"], ["Bellville", "11:11"], ["Brackenfell", "11:27"], ["Kraaifontein", "11:36"], ["Paarl", "12:15"], ["Wellington", "12:56"]]},
+    {"id": "3509-W", "name": "Train 3509", "days": [1, 2, 3, 4, 5], "stops": [["Bellville", "12:50"], ["Brackenfell", "13:06"], ["Kraaifontein", "13:15"], ["Paarl", "13:54"], ["Wellington", "14:35"]]},
+    {"id": "3511-W", "name": "Train 3511", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "14:00"], ["Salt River", "14:05"], ["Maitland", "14:10"], ["Goodwood", "14:22"], ["Bellville", "14:41"], ["Brackenfell", "14:57"], ["Kraaifontein", "15:06"], ["Paarl", "15:45"], ["Wellington", "16:26"]]},
+    {"id": "3513-W", "name": "Train 3513", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "15:25"], ["Salt River", "15:30"], ["Maitland", "15:35"], ["Goodwood", "15:47"], ["Bellville", "16:06"], ["Brackenfell", "16:22"], ["Kraaifontein", "16:31"], ["Paarl", "17:10"], ["Wellington", "17:51"]]},
+    {"id": "3515-W", "name": "Train 3515", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "16:50"], ["Salt River", "16:55"], ["Maitland", "17:00"], ["Goodwood", "17:12"], ["Bellville", "17:31"], ["Brackenfell", "17:47"], ["Kraaifontein", "17:56"], ["Paarl", "18:35"], ["Wellington", "19:16"]]},
+    {"id": "3501-S", "name": "Train 3501", "days": [6], "stops": [["Bellville", "15:10"], ["Brackenfell", "15:26"], ["Kraaifontein", "15:35"], ["Paarl", "16:16"], ["Wellington", "16:56"]]},
+    {"id": "3503-S", "name": "Train 3503", "days": [6], "stops": [["Bellville", "13:20"], ["Brackenfell", "13:36"], ["Kraaifontein", "13:45"], ["Paarl", "14:26"], ["Wellington", "15:06"]]}
+   ]
+  },
+  {
+   "id": "WEL-MV",
+   "name": "Northern Line, Wellington via Monte Vista",
+   "net": "cape",
+   "color": "5A8FD0",
+   "source": "https://nexttrain.co.za/routes/cape-town-to-wellington.html",
+   "route": ["Cape Town", "Esplanade", "Ysterplaat", "Century City", "Monte Vista", "Bellville", "Brackenfell", "Kraaifontein", "Paarl", "Wellington"],
+   "trains": [
+    {"id": "2504-W", "name": "Train 2504", "days": [1, 2, 3, 4, 5], "stops": [["Kraaifontein", "06:05"], ["Brackenfell", "06:15"], ["Bellville", "06:31"], ["Monte Vista", "06:51"], ["Century City", "07:03"], ["Cape Town", "07:25"]]},
+    {"id": "2522-W", "name": "Train 2522", "days": [1, 2, 3, 4, 5], "stops": [["Kraaifontein", "17:40"], ["Brackenfell", "17:50"], ["Bellville", "18:06"], ["Monte Vista", "18:26"], ["Century City", "18:38"], ["Cape Town", "19:00"]]},
+    {"id": "2508-S", "name": "Train 2508", "days": [6], "stops": [["Kraaifontein", "12:30"], ["Brackenfell", "12:40"], ["Bellville", "12:56"], ["Cape Town", "13:50"]]},
+    {"id": "3512-W", "name": "Train 3512", "days": [1, 2, 3, 4, 5], "stops": [["Wellington", "15:15"], ["Paarl", "15:56"], ["Kraaifontein", "16:35"], ["Brackenfell", "16:45"], ["Bellville", "17:01"], ["Monte Vista", "17:21"], ["Century City", "17:33"], ["Cape Town", "17:56"]]},
+    {"id": "3517-W", "name": "Train 3517", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "18:10"], ["Century City", "18:33"], ["Monte Vista", "18:45"], ["Bellville", "19:06"], ["Brackenfell", "19:22"], ["Kraaifontein", "19:31"], ["Paarl", "20:10"], ["Wellington", "20:51"]]}
+   ]
+  },
+  {
+   "id": "MAL",
+   "name": "Northern Line, Malmesbury",
+   "net": "cape",
+   "color": "2B63B0",
+   "source": "https://nexttrain.co.za/routes/cape-town-to-malmesbury.html",
+   "route": ["Cape Town", "Salt River", "Maitland", "Goodwood", "Bellville", "Brackenfell", "Kraaifontein", "Fisantekraal", "Klipheuwel", "Malmesbury"],
+   "trains": [
+    {"id": "2632-S", "name": "Train 2632", "days": [6], "stops": [["Malmesbury", "05:25"], ["Klipheuwel", "06:07"], ["Fisantekraal", "06:25"], ["Kraaifontein", "06:41"], ["Bellville", "07:07"], ["Cape Town", "07:50"]]},
+    {"id": "2661-S", "name": "Train 2661", "days": [6], "stops": [["Cape Town", "13:50"], ["Bellville", "14:31"], ["Kraaifontein", "15:00"], ["Fisantekraal", "15:10"], ["Klipheuwel", "15:27"], ["Malmesbury", "16:10"]]}
+   ]
+  },
+  {
+   "id": "MAL-MV",
+   "name": "Northern Line, Malmesbury via Monte Vista",
+   "net": "cape",
+   "color": "5A8FD0",
+   "source": "https://nexttrain.co.za/routes/cape-town-to-malmesbury.html",
+   "route": ["Cape Town", "Esplanade", "Ysterplaat", "Century City", "Monte Vista", "Bellville", "Brackenfell", "Kraaifontein", "Fisantekraal", "Klipheuwel", "Malmesbury"],
+   "trains": [
+    {"id": "2630-W", "name": "Train 2630", "days": [1, 2, 3, 4, 5], "stops": [["Malmesbury", "05:25"], ["Klipheuwel", "06:07"], ["Fisantekraal", "06:25"], ["Kraaifontein", "06:41"], ["Bellville", "07:07"], ["Monte Vista", "07:26"], ["Century City", "07:34"], ["Cape Town", "07:50"]]},
+    {"id": "2677-W", "name": "Train 2677", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "17:30"], ["Century City", "17:50"], ["Monte Vista", "17:54"], ["Bellville", "18:11"], ["Kraaifontein", "18:40"], ["Fisantekraal", "18:50"], ["Klipheuwel", "19:07"], ["Malmesbury", "19:50"]]}
+   ]
+  },
+  {
+   "id": "BEL-MV",
+   "name": "Northern Line, Bellville via Monte Vista",
+   "net": "cape",
+   "color": "5A8FD0",
+   "source": "https://nexttrain.co.za/routes/cape-town-to-bellville.html",
+   "route": ["Cape Town", "Esplanade", "Ysterplaat", "Century City", "Monte Vista", "Bellville"],
+   "trains": [
+    {"id": "2800-W", "name": "Train 2800", "days": [1, 2, 3, 4, 5], "stops": [["Bellville", "05:05"], ["Monte Vista", "05:25"], ["Century City", "05:37"], ["Cape Town", "06:00"]]},
+    {"id": "2804-W", "name": "Train 2804", "days": [1, 2, 3, 4, 5], "stops": [["Bellville", "10:05"], ["Monte Vista", "10:25"], ["Century City", "10:37"], ["Cape Town", "11:00"]]},
+    {"id": "2806-W", "name": "Train 2806", "days": [1, 2, 3, 4, 5], "stops": [["Bellville", "11:20"], ["Monte Vista", "11:40"], ["Century City", "11:52"], ["Cape Town", "12:15"]]},
+    {"id": "2808-W", "name": "Train 2808", "days": [1, 2, 3, 4, 5], "stops": [["Bellville", "12:30"], ["Monte Vista", "12:50"], ["Century City", "13:02"], ["Cape Town", "13:25"]]},
+    {"id": "2810-W", "name": "Train 2810", "days": [1, 2, 3, 4, 5], "stops": [["Bellville", "13:40"], ["Monte Vista", "14:00"], ["Century City", "14:12"], ["Cape Town", "14:35"]]},
+    {"id": "2812-W", "name": "Train 2812", "days": [1, 2, 3, 4, 5], "stops": [["Bellville", "15:10"], ["Monte Vista", "15:30"], ["Century City", "15:42"], ["Cape Town", "16:05"]]},
+    {"id": "2814-W", "name": "Train 2814", "days": [1, 2, 3, 4, 5], "stops": [["Bellville", "16:20"], ["Monte Vista", "16:40"], ["Century City", "16:52"], ["Cape Town", "17:15"]]},
+    {"id": "2803-W", "name": "Train 2803", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "08:30"], ["Century City", "08:53"], ["Monte Vista", "09:05"], ["Bellville", "09:25"]]},
+    {"id": "2805-W", "name": "Train 2805", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "10:05"], ["Century City", "10:28"], ["Monte Vista", "10:40"], ["Bellville", "11:00"]]},
+    {"id": "2807-W", "name": "Train 2807", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "11:10"], ["Century City", "11:33"], ["Monte Vista", "11:45"], ["Bellville", "12:05"]]},
+    {"id": "2809-W", "name": "Train 2809", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "12:30"], ["Century City", "12:53"], ["Monte Vista", "13:05"], ["Bellville", "13:25"]]},
+    {"id": "2811-W", "name": "Train 2811", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "13:35"], ["Century City", "13:58"], ["Monte Vista", "14:10"], ["Bellville", "14:30"]]},
+    {"id": "2813-W", "name": "Train 2813", "days": [1, 2, 3, 4, 5], "stops": [["Cape Town", "15:00"], ["Century City", "15:23"], ["Monte Vista", "15:35"], ["Bellville", "15:55"]]}
+   ]
+  }
+ ],
+ "suspensions": [
+  {
+   "services": ["SOUTH", "FLATS", "CHR", "NOL-S", "KAP", "STR", "STR-MV", "DUT", "DUT-MV", "WEL", "WEL-MV", "MAL", "MAL-MV", "BEL-MV"],
+   "from": "2026-12-14",
+   "until": "2027-01-10",
+   "title": "Metrorail runs its summer timetable until 10 January",
+   "detail": "Trains are running, to summer times that are not in this map yet, so none are drawn. The normal timetable, and the trains here, return on Monday 11 January.",
+   "url": "https://www.kaapsetrains.co.za/festive-season/"
+  }
+ ],
+ "holidays": ["2027-03-22", "2027-03-26", "2027-03-29", "2027-04-27", "2027-05-01", "2027-06-16", "2027-08-09", "2027-09-24", "2027-12-16", "2027-12-25", "2027-12-27"],
+ "stations": {
+  "Cape Town": {
+   "net": "cape",
+   "match": ["^Cape[ -]?Town( (Railway|Train|Metrorail|PRASA))?( Station)?$", "^Cape[ -]?Town"]
+  },
+  "Salt River": {
+   "net": "cape",
+   "match": ["^Salt[ -]?River( (Railway|Train|Metrorail|PRASA))?( Station)?$", "^Salt[ -]?River"]
+  },
+  "Claremont": {
+   "net": "cape",
+   "match": ["^Claremont( (Railway|Train|Metrorail|PRASA))?( Station)?$", "^Claremont"]
+  },
+  "Wynberg": {
+   "net": "cape",
+   "match": ["^Wynberg( (Railway|Train|Metrorail|PRASA))?( Station)?$", "^Wynberg"]
+  },
+  "Retreat": {
+   "net": "cape",
+   "match": ["^Retreat( (Railway|Train|Metrorail|PRASA))?( Station)?$", "^Retreat"]
+  },
+  "Muizenberg": {
+   "net": "cape",
+   "match": ["^Muizenberg( (Railway|Train|Metrorail|PRASA))?( Station)?$", "^Muizenberg"]
+  },
+  "Fish Hoek": {
+   "net": "cape",
+   "match": ["^Fish[ -]?Hoek( (Railway|Train|Metrorail|PRASA))?( Station)?$", "^Fish[ -]?Hoek"]
+  },
+  "Simon's Town": {
+   "net": "cape",
+   "match": ["^Simon['’]?s[ -]?Town( (Railway|Train|Metrorail|PRASA))?( Station)?$", "^Simon['’]?s[ -]?Town"]
+  },
+  "Maitland": {
+   "net": "cape",
+   "match": ["^Maitland( (Railway|Train|Metrorail|PRASA))?( Station)?$", "^Maitland"]
+  },
+  "Athlone": {
+   "net": "cape",
+   "match": ["^Athlone( (Railway|Train|Metrorail|PRASA))?( Station)?$", "^Athlone"]
+  },
+  "Lansdowne": {
+   "net": "cape",
+   "match": ["^Lansdowne( (Railway|Train|Metrorail|PRASA))?( Station)?$", "^Lansdowne"]
+  },
+  "Ottery": {
+   "net": "cape",
+   "match": ["^Ottery( (Railway|Train|Metrorail|PRASA))?( Station)?$", "^Ottery"]
+  },
+  "Heathfield": {
+   "net": "cape",
+   "match": ["^Heathfield( (Railway|Train|Metrorail|PRASA))?( Station)?$", "^Heathfield"]
+  },
+  "Esplanade": {
+   "net": "cape",
+   "match": ["^Esplanade( (Railway|Train|Metrorail|PRASA))?( Station)?$", "^Esplanade"]
+  },
+  "Ysterplaat": {
+   "net": "cape",
+   "match": ["^Ysterplaat( (Railway|Train|Metrorail|PRASA))?( Station)?$", "^Ysterplaat"]
+  },
+  "Mutual": {
+   "net": "cape",
+   "match": ["^Mutual( (Railway|Train|Metrorail|PRASA))?( Station)?$", "^Mutual"]
+  },
+  "Langa": {
+   "net": "cape",
+   "match": ["^Langa( (Railway|Train|Metrorail|PRASA))?( Station)?$", "^Langa"]
+  },
+  "Bonteheuwel": {
+   "net": "cape",
+   "match": ["^Bonteheuwel( (Railway|Train|Metrorail|PRASA))?( Station)?$", "^Bonteheuwel"]
+  },
+  "Nyanga": {
+   "net": "cape",
+   "match": ["^Nyanga( (Railway|Train|Metrorail|PRASA))?( Station)?$", "^Nyanga"]
+  },
+  "Philippi": {
+   "net": "cape",
+   "match": ["^Philippi( (Railway|Train|Metrorail|PRASA))?( Station)?$", "^Philippi"]
+  },
+  "Nolungile": {
+   "net": "cape",
+   "match": ["^Nolungile( (Railway|Train|Metrorail|PRASA))?( Station)?$", "^Site C", "^Nolungile"]
+  },
+  "Khayelitsha": {
+   "net": "cape",
+   "match": ["^Khayelitsha( (Railway|Train))?( Station)?$", "^Khayelitsha"]
+  },
+  "Chris Hani": {
+   "net": "cape",
+   "match": ["^Chris[ -]?Hani( (Railway|Train|Metrorail|PRASA))?( Station)?$", "^Chris[ -]?Hani"]
+  },
+  "Mitchells Plain": {
+   "net": "cape",
+   "match": ["^Mitchells[ -]?Plain( (Railway|Train|Metrorail|PRASA))?( Station)?$", "^Mitchells[ -]?Plain"]
+  },
+  "Kapteinsklip": {
+   "net": "cape",
+   "match": ["^Kapteinsklip( (Railway|Train|Metrorail|PRASA))?( Station)?$", "^Kapteinsklip"]
+  },
+  "Goodwood": {
+   "net": "cape",
+   "match": ["^Goodwood( (Railway|Train|Metrorail|PRASA))?( Station)?$", "^Goodwood"]
+  },
+  "Bellville": {
+   "net": "cape",
+   "match": ["^Bellville( (Railway|Train|Metrorail|PRASA))?( Station)?$", "^Bellville"]
+  },
+  "Kuils River": {
+   "net": "cape",
+   "match": ["^Kuils ?(River|rivier)"]
+  },
+  "Eerste River": {
+   "net": "cape",
+   "match": ["^Eerste ?(River|rivier)"]
+  },
+  "Somerset West": {
+   "net": "cape",
+   "match": ["^Somerset[ -]?West( (Railway|Train|Metrorail|PRASA))?( Station)?$", "^Somerset[ -]?West"]
+  },
+  "Strand": {
+   "net": "cape",
+   "match": ["^Strand( (Railway|Train|Metrorail|PRASA))?( Station)?$", "^Strand"]
+  },
+  "Century City": {
+   "net": "cape",
+   "match": ["^Century[ -]?City( (Railway|Train|Metrorail|PRASA))?( Station)?$", "^Century[ -]?City"]
+  },
+  "Monte Vista": {
+   "net": "cape",
+   "match": ["^Monte[ -]?Vista( (Railway|Train|Metrorail|PRASA))?( Station)?$", "^Monte[ -]?Vista"]
+  },
+  "Stellenbosch": {
+   "net": "cape",
+   "match": ["^Stellenbosch( (Railway|Train|Metrorail|PRASA))?( Station)?$", "^Stellenbosch"]
+  },
+  "Du Toit": {
+   "net": "cape",
+   "match": ["^Du ?Toit"]
+  },
+  "Brackenfell": {
+   "net": "cape",
+   "match": ["^Brackenfell( (Railway|Train|Metrorail|PRASA))?( Station)?$", "^Brackenfell"]
+  },
+  "Kraaifontein": {
+   "net": "cape",
+   "match": ["^Kraaifontein( (Railway|Train|Metrorail|PRASA))?( Station)?$", "^Kraaifontein"]
+  },
+  "Paarl": {
+   "net": "cape",
+   "match": ["^Paarl( (Railway|Train|Metrorail|PRASA))?( Station)?$", "^Paarl"]
+  },
+  "Wellington": {
+   "net": "cape",
+   "match": ["^Wellington( (Railway|Train|Metrorail|PRASA))?( Station)?$", "^Wellington"]
+  },
+  "Fisantekraal": {
+   "net": "cape",
+   "match": ["^Fisante?kraal"]
+  },
+  "Klipheuwel": {
+   "net": "cape",
+   "match": ["^Klipheuwel( (Railway|Train|Metrorail|PRASA))?( Station)?$", "^Klipheuwel"]
+  },
+  "Malmesbury": {
+   "net": "cape",
+   "match": ["^Malmesbury( (Railway|Train|Metrorail|PRASA))?( Station)?$", "^Malmesbury"]
+  }
+ }
+}

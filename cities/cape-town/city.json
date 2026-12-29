@@ -1,0 +1,234 @@
+{
+ "v": 1,
+ "id": "cape-town",
+ "name": "Cape Town",
+ "title": "Living Cape Town",
+ "region": "City of Cape Town",
+ "description": "A miniature Cape Town with live flights, ships, weather and the City's own power and water fault reports.",
+ "tz": "Africa/Johannesburg",
+ "center": {
+  "lat": -33.9249,
+  "lon": 18.4241
+ },
+ "bounds": {
+  "south": -34.37,
+  "west": 18.29,
+  "north": -33.46,
+  "east": 19.01
+ },
+ "sea": [
+  -34.6,
+  17.95,
+  -33.3,
+  18.97
+ ],
+ "air": {
+  "lat": -33.95,
+  "lon": 18.55,
+  "nm": 40
+ },
+ "airport": {
+  "icao": "FACT",
+  "iata": "CPT",
+  "name": "Cape Town International",
+  "lat": -33.97403,
+  "lon": 18.604333,
+  "groundM": 45,
+  "geoidM": 31,
+  "runways": [
+   [
+    "01",
+    -33.987701,
+    18.6089,
+    "19",
+    -33.9598,
+    18.6
+   ],
+   [
+    "16",
+    -33.961399,
+    18.5975,
+    "34",
+    -33.972301,
+    18.610399
+   ]
+  ]
+ },
+ "seasons": "evergreen",
+ "units": "metric",
+ "view": {
+  "open": {
+   "x": 0,
+   "z": -300,
+   "dist": 5600,
+   "az": 190,
+   "tilt": 27
+  },
+  "openPhone": {
+   "x": 0,
+   "z": -300,
+   "dist": 7400,
+   "az": 190,
+   "tilt": 30
+  }
+ },
+ "places": [
+  ["The whole city", {"x": 19040, "z": 1670, "dist": 98000, "az": 0, "tilt": 54}],
+  ["City Bowl and Table Mountain", {"x": -660, "z": 790, "dist": 7500, "az": 190, "tilt": 24}],
+  ["Cape Town Station", {"x": 130, "z": -300, "dist": 1900, "az": 20, "tilt": 34}],
+  ["V&A Waterfront", {"x": -330, "z": -2260, "dist": 2600, "az": 20, "tilt": 34}],
+  ["Cape Town Stadium", {"x": -1190, "z": -2370, "dist": 2200, "az": 20, "tilt": 36}],
+  ["Port of Cape Town", {"x": 1930, "z": -1540, "dist": 4200, "az": 20, "tilt": 34}],
+  ["Cape Town airport", {"x": 16460, "z": 5170, "dist": 6500, "az": 20, "tilt": 36}],
+  ["Table Mountain", {"x": -1950, "z": 3620, "dist": 9000, "az": 20, "tilt": 34}],
+  ["Robben Island", {"x": -5310, "z": -13110, "dist": 6000, "az": 20, "tilt": 38}],
+  ["Century City", {"x": 7800, "z": -3590, "dist": 2800, "az": 20, "tilt": 36}],
+  ["Cape Point", {"x": 6090, "z": 47370, "dist": 5500, "az": 20, "tilt": 34}],
+  ["Atlantis", {"x": 5630, "z": -39920, "dist": 7000, "az": 20, "tilt": 40}],
+  ["Athlone", {"x": 7470, "z": 4600, "dist": 3000, "az": 20, "tilt": 38}],
+  ["Bellville", {"x": 19360, "z": -2430, "dist": 2600, "az": 20, "tilt": 38}],
+  ["Belhar", {"x": 19340, "z": 2250, "dist": 6200, "az": 20, "tilt": 38}],
+  ["Bishop Lavis", {"x": 14590, "z": 2530, "dist": 3600, "az": 20, "tilt": 38}],
+  ["Bloubergstrand", {"x": 3440, "z": -13690, "dist": 2600, "az": 20, "tilt": 38}],
+  ["Bo-Kaap", {"x": -1220, "z": -560, "dist": 2600, "az": 20, "tilt": 38}],
+  ["Bonteheuwel", {"x": 11940, "z": 2860, "dist": 4100, "az": 20, "tilt": 38}],
+  ["Brackenfell", {"x": 24070, "z": -4780, "dist": 2600, "az": 20, "tilt": 38}],
+  ["Camps Bay", {"x": -3950, "z": 3410, "dist": 3700, "az": 20, "tilt": 38}],
+  ["Claremont", {"x": 4440, "z": 6550, "dist": 5000, "az": 20, "tilt": 38}],
+  ["Clifton", {"x": -4400, "z": 1500, "dist": 2600, "az": 20, "tilt": 38}],
+  ["Constantia", {"x": 580, "z": 11080, "dist": 7000, "az": 20, "tilt": 38}],
+  ["Crossroads", {"x": 16060, "z": 7370, "dist": 3600, "az": 20, "tilt": 38}],
+  ["Delft", {"x": 18960, "z": 4960, "dist": 3800, "az": 20, "tilt": 38}],
+  ["District Six", {"x": 820, "z": 750, "dist": 2600, "az": 20, "tilt": 38}],
+  ["Dunoon", {"x": 10820, "z": -11940, "dist": 2600, "az": 20, "tilt": 38}],
+  ["Durbanville", {"x": 21100, "z": -10330, "dist": 5900, "az": 20, "tilt": 38}],
+  ["Eerste River", {"x": 27710, "z": 9380, "dist": 3800, "az": 20, "tilt": 38}],
+  ["Elsies River", {"x": 13550, "z": 120, "dist": 2600, "az": 20, "tilt": 38}],
+  ["Fisantekraal", {"x": 27010, "z": -15670, "dist": 2600, "az": 20, "tilt": 38}],
+  ["Fish Hoek", {"x": -570, "z": 23010, "dist": 6200, "az": 20, "tilt": 38}],
+  ["Gardens", {"x": -1390, "z": 1170, "dist": 3000, "az": 20, "tilt": 38}],
+  ["Goodwood", {"x": 11600, "z": -2290, "dist": 2800, "az": 20, "tilt": 38}],
+  ["Gordon's Bay", {"x": 40770, "z": 24360, "dist": 3200, "az": 20, "tilt": 38}],
+  ["Grassy Park", {"x": 6810, "z": 14070, "dist": 4600, "az": 20, "tilt": 38}],
+  ["Green Point", {"x": -1440, "z": -1950, "dist": 3100, "az": 20, "tilt": 38}],
+  ["Gugulethu", {"x": 13360, "z": 6430, "dist": 5400, "az": 20, "tilt": 38}],
+  ["Hanover Park", {"x": 9820, "z": 7810, "dist": 3100, "az": 20, "tilt": 38}],
+  ["Harare", {"x": 23060, "z": 14730, "dist": 2800, "az": 20, "tilt": 38}],
+  ["Hout Bay", {"x": -6440, "z": 11500, "dist": 7000, "az": 20, "tilt": 38}],
+  ["Joe Slovo Park", {"x": 8010, "z": -5730, "dist": 2600, "az": 20, "tilt": 38}],
+  ["Kalk Bay", {"x": 1900, "z": 22420, "dist": 2600, "az": 20, "tilt": 38}],
+  ["Khayelitsha", {"x": 20900, "z": 14210, "dist": 2600, "az": 20, "tilt": 38}],
+  ["Kommetjie", {"x": -7860, "z": 23770, "dist": 4100, "az": 20, "tilt": 38}],
+  ["Kraaifontein", {"x": 26110, "z": -12030, "dist": 4800, "az": 20, "tilt": 38}],
+  ["Langa", {"x": 9850, "z": 2350, "dist": 3700, "az": 20, "tilt": 38}],
+  ["Lavender Hill", {"x": 5900, "z": 16130, "dist": 2600, "az": 20, "tilt": 38}],
+  ["Llandudno", {"x": -7630, "z": 9410, "dist": 2600, "az": 20, "tilt": 38}],
+  ["Lwandle", {"x": 40710, "z": 21710, "dist": 2600, "az": 20, "tilt": 38}],
+  ["Macassar", {"x": 29850, "z": 14390, "dist": 7000, "az": 20, "tilt": 38}],
+  ["Maitland", {"x": 7040, "z": -240, "dist": 5400, "az": 20, "tilt": 38}],
+  ["Mamre", {"x": 4590, "z": -45580, "dist": 3000, "az": 20, "tilt": 38}],
+  ["Manenberg", {"x": 12060, "z": 6740, "dist": 4000, "az": 20, "tilt": 38}],
+  ["Melkbosstrand", {"x": 2290, "z": -22530, "dist": 7000, "az": 20, "tilt": 38}],
+  ["Mfuleni", {"x": 23420, "z": 8490, "dist": 4400, "az": 20, "tilt": 38}],
+  ["Milnerton", {"x": 6730, "z": -7170, "dist": 7000, "az": 20, "tilt": 38}],
+  ["Mitchells Plain", {"x": 18050, "z": 13310, "dist": 2600, "az": 20, "tilt": 38}],
+  ["Mowbray", {"x": 5730, "z": 2680, "dist": 3600, "az": 20, "tilt": 38}],
+  ["Muizenberg", {"x": 5060, "z": 18750, "dist": 6300, "az": 20, "tilt": 38}],
+  ["Newlands", {"x": 2780, "z": 5760, "dist": 4100, "az": 20, "tilt": 38}],
+  ["Noordhoek", {"x": -3920, "z": 19470, "dist": 7000, "az": 20, "tilt": 38}],
+  ["Nyanga", {"x": 14590, "z": 7610, "dist": 3700, "az": 20, "tilt": 38}],
+  ["Observatory", {"x": 4610, "z": 1530, "dist": 4100, "az": 20, "tilt": 38}],
+  ["Ocean View", {"x": -6530, "z": 24910, "dist": 2800, "az": 20, "tilt": 38}],
+  ["Parklands", {"x": 7500, "z": -13160, "dist": 5500, "az": 20, "tilt": 38}],
+  ["Parow", {"x": 14820, "z": -1880, "dist": 2600, "az": 20, "tilt": 38}],
+  ["Philadelphia", {"x": 14580, "z": -28720, "dist": 2600, "az": 20, "tilt": 38}],
+  ["Philippi", {"x": 12810, "z": 11580, "dist": 7000, "az": 20, "tilt": 38}],
+  ["Pinelands", {"x": 7780, "z": 1180, "dist": 5300, "az": 20, "tilt": 38}],
+  ["Rondebosch", {"x": 5010, "z": 4400, "dist": 5700, "az": 20, "tilt": 38}],
+  ["Salt River", {"x": 3910, "z": 310, "dist": 3600, "az": 20, "tilt": 38}],
+  ["Scarborough", {"x": -4380, "z": 30400, "dist": 2600, "az": 20, "tilt": 38}],
+  ["Sea Point", {"x": -3240, "z": -870, "dist": 2700, "az": 20, "tilt": 38}],
+  ["Simon's Town", {"x": -310, "z": 28990, "dist": 7000, "az": 20, "tilt": 38}],
+  ["Sir Lowry's Pass", {"x": 45150, "z": 21660, "dist": 2600, "az": 20, "tilt": 38}],
+  ["Somerset West", {"x": 39980, "z": 17900, "dist": 3600, "az": 20, "tilt": 38}],
+  ["Strand", {"x": 39310, "z": 21710, "dist": 6400, "az": 20, "tilt": 38}],
+  ["Strandfontein", {"x": 14080, "z": 16540, "dist": 7000, "az": 20, "tilt": 38}],
+  ["Table View", {"x": 6730, "z": -10890, "dist": 5700, "az": 20, "tilt": 38}],
+  ["Vrygrond", {"x": 5850, "z": 17660, "dist": 2600, "az": 20, "tilt": 38}],
+  ["Wallacedene", {"x": 29090, "z": -7620, "dist": 3700, "az": 20, "tilt": 38}],
+  ["Woodstock", {"x": 2450, "z": 460, "dist": 3900, "az": 20, "tilt": 38}],
+  ["Wynberg", {"x": 4120, "z": 8900, "dist": 7000, "az": 20, "tilt": 38}],
+  ["Zeekoevlei", {"x": 7670, "z": 14650, "dist": 2600, "az": 20, "tilt": 38}]
+ ],
+ "labels": {
+  "water": [
+   [
+    "Table Bay",
+    1470,
+    -6090,
+    60
+   ],
+   [
+    "False Bay",
+    18110,
+    32730,
+    130
+   ],
+   [
+    "Atlantic Ocean",
+    -10550,
+    13880,
+    130
+   ],
+   [
+    "Hout Bay",
+    -6670,
+    14650,
+    22
+   ]
+  ],
+  "areas": 16
+ },
+ "text": {
+  "searchHint": "Try Langa, Table Mountain or SAA",
+  "layers": {
+   "commuter": "Metrorail, by timetable",
+   "outages": "Power and water faults",
+   "construction": "Roadworks and other city notices"
+  },
+  "credits": [
+   "Aircraft from ",
+   [
+    "adsb.fi",
+    "https://adsb.fi"
+   ],
+   " and ",
+   [
+    "adsb.lol",
+    "https://adsb.lol"
+   ],
+   ". Weather from ",
+   [
+    "Open-Meteo",
+    "https://open-meteo.com"
+   ],
+   ". Faults and planned work, suburbs and measured building heights from the ",
+   [
+    "City of Cape Town",
+    "https://odp-cctegis.opendata.arcgis.com"
+   ],
+   ". Train times from ",
+   [
+    "Next Train",
+    "https://nexttrain.co.za"
+   ],
+   ", which publishes Metrorail's timetables."
+  ],
+  "more": [
+   "Faults are the City's own service alerts, drawn at the area each one names. The City works that area out from the wording, so it can be rough.",
+   "Trains are placed on the track by the clock and the published timetable. No live train positions are published, so a late or cancelled train will not show.",
+   "MyCiTi buses are not shown: MyCiTi does not offer a public feed of where they are."
+  ],
+  "standing": "An independent experiment. Not affiliated with or endorsed by the City of Cape Town, PRASA, Metrorail, Airports Company South Africa or any data provider. Not for navigation, safety or travel decisions."
+ }
+}

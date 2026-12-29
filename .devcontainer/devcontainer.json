@@ -1,8 +1,8 @@
 {
-  "name": "Living Nairobi",
+  "name": "Living Cape Town",
   "image": "mcr.microsoft.com/devcontainers/javascript-node:22",
-  "containerEnv": { "CITY": "nairobi", "PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD": "1" },
-  "postCreateCommand": "npm ci && sh cities/nairobi/start.sh --prepare",
+  "containerEnv": { "CITY": "cape-town", "PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD": "1" },
+  "postCreateCommand": "npm ci && sh cities/cape-town/start.sh --prepare",
   "forwardPorts": [8787],
-  "portsAttributes": { "8787": { "label": "Living Nairobi", "onAutoForward": "openBrowser" } }
+  "portsAttributes": { "8787": { "label": "Living Cape Town", "onAutoForward": "openBrowser" } }
 }

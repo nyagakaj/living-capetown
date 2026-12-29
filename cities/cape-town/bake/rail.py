@@ -6,24 +6,27 @@
 usage: rail.py <region.osm.pbf> <city folder> <misc folder>"""
 import sys, json, re, math, heapq, collections, zipfile, datetime, osmium
 pbf, city, misc = sys.argv[1:4]
+NET = 'cape'
 T = json.load(open(city + '/timetable.json', encoding='utf8'))
 B = json.load(open(city + '/city.json', encoding='utf8'))['bounds']
 def dist(a, b):
     k = math.pi / 180; x = (b[1] - a[1]) * k * math.cos((a[0] + b[0]) / 2 * k); y = (b[0] - a[0]) * k
     return math.hypot(x, y) * 6371008.8
 
+# the extract holds the whole country, and Durban has a Claremont too: only what lies within 40 km or so of the city counts
+PAD = .4
+here = lambda la, lo: B['south'] - PAD < la < B['north'] + PAD and B['west'] - PAD < lo < B['east'] + PAD
 pos, ways, stops = {}, [], []
 class H(osmium.SimpleHandler):
     def node(self, n):
         t = n.tags
-        if 'name' in t and (t.get('railway') in ('station', 'halt', 'stop') or t.get('train') == 'yes'): self.stop(t, (n.location.lat, n.location.lon))
+        if 'name' in t and n.location.valid() and here(n.location.lat, n.location.lon) and (t.get('railway') in ('station', 'halt', 'stop') or t.get('train') == 'yes'): self.stop(t, (n.location.lat, n.location.lon))
     def way(self, w):
         t = w.tags; k = t.get('railway')
         pts = [(n.ref, n.location.lat, n.location.lon) for n in w.nodes if n.location.valid()]
+        if not pts or not here(pts[0][1], pts[0][2]): return
         if k in ('rail', 'narrow_gauge') and len(pts) > 1:
-            name = t.get('name', ''); g = t.get('gauge', '')
-            net = 'sgr' if '1435' in g or re.search(r'standard gauge|\bSGR\b', name, re.I) else 'mgr' if g or name or k == 'narrow_gauge' else ''
-            ways.append((net, 3 if t.get('service') else 1, [p[0] for p in pts]))
+            ways.append((NET, 3 if t.get('service') else 1, [p[0] for p in pts]))
             for r, la, lo in pts: pos[r] = (la, lo)
         elif 'name' in t and pts and (k == 'station' or t.get('train') == 'yes' or t.get('building') == 'train_station'):
             self.stop(t, (sum(p[1] for p in pts) / len(pts), sum(p[2] for p in pts) / len(pts)))
@@ -32,7 +35,7 @@ H().apply_file(pbf, locations=True)
 print('rail ways', len(ways), 'named stations', len(stops), flush=True)
 
 def graph(net):
-    """Track of one gauge. Track with neither gauge nor name counts for both, at a cost, so gaps in the tags do not cut a line."""
+    """The railway as a graph: the largest connected piece of it."""
     A = collections.defaultdict(list)
     for w, c, ns in ways:
         if w and w != net: continue
@@ -50,7 +53,7 @@ def graph(net):
         seen |= comp
         if len(comp) > len(best): best = comp
     return {n: A[n] for n in best}
-G = {n: graph(n) for n in ('mgr', 'sgr')}
+G = {n: graph(n) for n in (NET,)}
 print({k: len(v) for k, v in G.items()}, 'track nodes', flush=True)
 
 def near(net, at):
@@ -64,7 +67,6 @@ def locate(name, net):
         c = [(near(net, at)[1] + (0 if st else 150) + (dist(at, s['near']) if 'near' in s else 0), at) for n, en, at, st in stops if re.search(rx, n, re.I) or re.search(rx, en, re.I)]
         c = [x for x in c if x[0] < (3000 if 'near' in s else 1200)]
         if c: got = min(c)[1]; break
-    if not got and 'near' in s: got = tuple(s['near'])
     n, d = near(net, got) if got else (None, 1e9)
     where[name, net] = n if d < 1200 else None
     if where[name, net] is None: print(f'  not found on the {net} track: {name}', flush=True)
@@ -85,9 +87,7 @@ def path(net, a, b):
 
 out, shapes = {}, {}
 for s in T['services']:
-    # the fullest list of stations stands for the line; shorter trains use part of it
-    names = [x[0] for x in max(s['trains'], key=lambda t: len(t['stops']))['stops']]
-    for t in s['trains']: names += [x[0] for x in t['stops'] if x[0] not in names]
+    names = s['route']  # in order out of Cape Town, so a train by way of Monte Vista is not drawn through Goodwood
     got = [(n, locate(n, s['net'])) for n in names]; got = [x for x in got if x[1] is not None]
     if len(got) < 2: print('no line for', s['name'], flush=True); continue
     line, at, L = [pos[got[0][1]]], {got[0][0]: 0.0}, 0.0

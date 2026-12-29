@@ -1,0 +1,67 @@
+# Builds Cape Town's map and publishes it as a release, so nobody needs to build it at home.
+# Run it by hand: Actions → "Build the Cape Town map" → Run workflow. Downloads are kept for the week, so it takes new OpenStreetMap data weekly.
+name: Build the Cape Town map
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: cape-town-map
+jobs:
+  map:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    env:
+      CITY: cape-town
+    steps:
+      - uses: actions/checkout@v7
+      - run: pipx install uv
+      # what was downloaded is kept for the week, so a second run goes straight to building
+      - id: week
+        run: echo "name=cape-town-${{ hashFiles('cities/cape-town/city.json', 'cities/cape-town/bake.json', 'tools/bake/*') }}-$(date -u +%G-%V)" >> "$GITHUB_OUTPUT"
+      - uses: actions/cache/restore@v6
+        with:
+          path: |
+            .geo/cape-town/osm/region.osm.pbf
+            .geo/cape-town/overture
+          key: ${{ steps.week.outputs.name }}-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: ${{ steps.week.outputs.name }}-
+      - name: Build
+        shell: bash
+        run: |
+          set -o pipefail
+          sh tools/bake.sh 2>&1 | tee bake.log
+      - uses: actions/cache/save@v6
+        if: always() && hashFiles('.geo/cape-town/osm/region.osm.pbf') != ''
+        with:
+          path: |
+            .geo/cape-town/osm/region.osm.pbf
+            .geo/cape-town/overture
+          key: ${{ steps.week.outputs.name }}-${{ github.run_id }}-${{ github.run_attempt }}
+      - name: Report the railway
+        if: always()
+        run: |
+          { echo '### Railway'; echo '```'; sed -n '/^rail ways/,/^HEIGHTS/p' bake.log; grep '^HEIGHTS' bake.log || true; echo '```'; echo '### Last lines'; echo '```'; tail -15 bake.log; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+      - name: Keep the log on a branch of its own, so a failed build can be looked into
+        if: always()
+        run: |
+          rm -rf /tmp/log && mkdir /tmp/log && cp bake.log /tmp/log/ 2>/dev/null || echo 'The build did not start.' > /tmp/log/bake.log
+          cd /tmp/log && git init -q -b cape-town-map-log && git add . && git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -qm "Map build log, run $GITHUB_RUN_NUMBER"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/$GITHUB_REPOSITORY" cape-town-map-log
+      - name: Publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          tag=cape-town-map-$(date -u +%Y%m%d-%H%M)
+          # the packer reads the old address first and stops if the file is not there yet
+          [ -f cities/cape-town/tiles.env ] || echo 'CITY_URL=' > cities/cape-town/tiles.env
+          sh tools/pack-city.sh
+          sed -i "s#^CITY_URL=.*#CITY_URL=$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/releases/download/$tag#" cities/cape-town/tiles.env
+          . cities/cape-town/tiles.env
+          gh release create "$tag" "release/$CITY_FILE" --target "$GITHUB_SHA" --title "Cape Town map, $(date -u +%F)" --notes "The baked map of Living Cape Town. Map data (c) OpenStreetMap contributors (ODbL) and Overture Maps."
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add cities/cape-town/tiles.env cities/cape-town/rail.json
+          git commit -m "Cape Town map $tag"
+          git pull --rebase origin "$GITHUB_REF_NAME"
+          git push origin "HEAD:$GITHUB_REF_NAME"

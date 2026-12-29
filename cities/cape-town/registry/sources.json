@@ -1,0 +1,120 @@
+[
+ {
+  "id": "alerts-cape-town",
+  "name": "City of Cape Town faults",
+  "provider": "City of Cape Town service alerts",
+  "category": "civic",
+  "docs": "https://github.com/cityofcapetown/service-alerts-connector",
+  "endpoint": "https://service-alerts.cct-datascience.xyz/v1.3/service-alerts/current/unplanned",
+  "dataType": "JSON list of unplanned faults: electricity, water, roads and others, each with the outline of the area it affects",
+  "coverage": "The whole metro",
+  "auth": "none",
+  "pricing": "free",
+  "rateLimit": "none stated; asked every 5 minutes",
+  "updateFrequency": "as the City logs faults",
+  "observedLatency": null,
+  "license": "Public feed; the code behind it is MIT. No licence is stated for the alerts themselves: credit the City",
+  "class": "near-real-time",
+  "status": "integrated",
+  "tested": {
+   "at": "2026-12-28",
+   "result": "Answered with current faults when read by hand. The adapter is checked by tests on records of the same shape, and has not yet polled the live feed"
+  },
+  "limitations": "Faults as the City writes them, not meter readings: a small fault may never be listed. The outline is worked out from the wording and can be rough.",
+  "adapter": "cities/cape-town/adapters/civic/alerts.ts"
+ },
+ {
+  "id": "planned-cape-town",
+  "name": "City of Cape Town planned work",
+  "provider": "City of Cape Town service alerts",
+  "category": "civic",
+  "docs": "https://github.com/cityofcapetown/service-alerts-connector",
+  "endpoint": "https://service-alerts.cct-datascience.xyz/v1.3/service-alerts/current/planned",
+  "dataType": "JSON list of planned work, with outlines",
+  "coverage": "The whole metro",
+  "auth": "none",
+  "pricing": "free",
+  "rateLimit": "none stated; asked every 30 minutes",
+  "updateFrequency": "as the City publishes it",
+  "observedLatency": null,
+  "license": "As for the faults feed",
+  "class": "scheduled",
+  "status": "integrated",
+  "tested": {
+   "at": "2026-12-28",
+   "result": "Answered with current work when read by hand. Not yet polled by the adapter"
+  },
+  "limitations": "Work can start late or be called off without the notice changing.",
+  "adapter": "cities/cape-town/adapters/civic/alerts.ts"
+ },
+ {
+  "id": "trains-cape-town",
+  "name": "Metrorail trains",
+  "provider": "Metrorail timetables as published by Next Train, placed by the clock",
+  "category": "transit",
+  "docs": "https://nexttrain.co.za",
+  "endpoint": null,
+  "dataType": "Timetable copied by hand (timetable.json), on track from OpenStreetMap",
+  "coverage": "Southern, Cape Flats, Central and Northern lines",
+  "auth": "none",
+  "pricing": "free",
+  "rateLimit": "no requests are made",
+  "updateFrequency": "by hand, when Metrorail publishes a change",
+  "observedLatency": null,
+  "license": "Published times, used as facts. Track (c) OpenStreetMap contributors, ODbL 1.0. No licence is stated by Metrorail or Next Train: ask before a public launch",
+  "class": "scheduled",
+  "status": "integrated",
+  "tested": {
+   "at": "2026-12-28",
+   "result": "Every train runs forward in time along its line. Placement checked on made-up track; not yet run on the real extract"
+  },
+  "limitations": "Not live: delays and cancellations do not show. Weekday times date from 8 June 2026 (Southern Line 2 February 2026); some Saturday sheets are older, from February 2024 to October 2025. Only main stations are listed. Not drawn: the summer timetable to 10 January 2027, public holidays, the Saturday shuttles from Fish Hoek out to Simon's Town, and Saturday trains 3500 and 3504 from Wellington, whose tables were incomplete.",
+  "adapter": "cities/cape-town/adapters/transit/trains.ts"
+ },
+ {
+  "id": "suburbs-cape-town",
+  "name": "Suburb outlines",
+  "provider": "City of Cape Town official planning suburbs",
+  "category": "geography",
+  "docs": "https://odp-cctegis.opendata.arcgis.com",
+  "endpoint": null,
+  "dataType": "GeoJSON polygons (areas.geojson)",
+  "coverage": "The whole metro",
+  "auth": "none",
+  "pricing": "free",
+  "rateLimit": "no requests are made",
+  "updateFrequency": "by hand",
+  "observedLatency": null,
+  "license": "City of Cape Town open data, by way of OpenUpSA/geojson-to-postgres. Read the City's open data terms before a public launch",
+  "class": "static",
+  "status": "baked",
+  "tested": {
+   "at": "2026-12-28",
+   "result": "778 planning suburbs, with numbered extensions joined, make 735 areas"
+  },
+  "limitations": "Simplified outlines, not a legal boundary. A few names are respelled the way they are commonly written."
+ },
+ {
+  "id": "heights-cape-town",
+  "name": "Measured building heights",
+  "provider": "City of Cape Town, Geomatics Branch",
+  "category": "geography",
+  "docs": "https://citymaps.capetown.gov.za/agsext/rest/services/Theme_Based/ODP_SPLIT_12/FeatureServer/11",
+  "endpoint": null,
+  "dataType": "Building outlines with a mean height from the 2023 LiDAR survey, read once when the map is built",
+  "coverage": "The whole metro",
+  "auth": "none",
+  "pricing": "free",
+  "rateLimit": "2,000 buildings a page, five pages at a time",
+  "updateFrequency": "when the City surveys again",
+  "observedLatency": null,
+  "license": "None stated on the service. Read the City's open data terms before a public launch",
+  "class": "static",
+  "status": "baked",
+  "tested": {
+   "at": "2026-12-28",
+   "result": "Checked on a stand-in for the server. Not yet run against the City's own"
+  },
+  "limitations": "A mean over the roof, so a tower on a podium is flattened. Used only where Overture has no height. If the server does not answer, the map is built without it and the build log says so."
+ }
+]

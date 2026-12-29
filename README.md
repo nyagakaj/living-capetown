@@ -1,3 +1,5 @@
+> **This copy is Living Cape Town.** How to build its map, run it and keep it current: [cities/cape-town](cities/cape-town/README.md). What follows is the engine's own guide.
+
 # Living Boston
 
 **A miniature Boston that runs on the real city's data.** Trains, buses, ships and planes move where they really are.
